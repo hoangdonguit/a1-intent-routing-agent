@@ -1,0 +1,32 @@
+{
+  "status": "proposal_only_no_index_changes",
+  "index_sha256": "aebe0625e7f584fc8fa1215fc03de61c44b262b36993f4d01ccb09794b20071c",
+  "code_files": 470,
+  "results_files": 59,
+  "existing_staged": "D\tdocs/prompts/01-audit.md\nD\tdocs/prompts/02-foundation.md\nD\tdocs/prompts/03-dev-cases.md\nD\tdocs/prompts/04-check-and-handoff.md\nA\tprompts/frr-system-v1.txt\nA\tprompts/manifest.json\nA\tprompts/repair-policy-v2.json\n",
+  "deleted_paths": [
+    "docs/handoff-session-01.md",
+    "docs/session-01.md"
+  ],
+  "kept_local": [
+    "references/",
+    "runs/",
+    "models/",
+    "docs/prompts/",
+    "**/clab-*/"
+  ],
+  "note": "Lists include existing uncommitted work; proposal does not attribute authorship or stage it. Existing staged deletions only remove local work-order prompts from index; preserve disk files. Other existing document deletions are listed as existing changes, not performed by audit.",
+  "verification": {
+    "87_unit_contract_tests": "pass",
+    "full_lab_replay": "verified_8_expected_assertions",
+    "Batfish_only_controls": "4/4",
+    "primary_results_unchanged": true,
+    "index_still_equal_frozen": true,
+    "git_diff_check": "pass",
+    "prepared_plan_exact": "pass",
+    "root_readiness": "verified_euid0",
+    "unit_contract_tests": "91 pass",
+    "live_startup_resume_smoke": "verified_2_scenarios_182_restore_commands"
+  },
+  "latest_audit": "docs/phases/evaluator-resolution-20261113.md"
+}

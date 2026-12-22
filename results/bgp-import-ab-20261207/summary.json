@@ -1,0 +1,39 @@
+{
+  "scope": "native causal AB;not model repair or full acceptance",
+  "deploys": 2,
+  "model_calls": 0,
+  "native_A": {
+    "pass": 55,
+    "fail": 13
+  },
+  "native_B": {
+    "pass": 68,
+    "fail": 0
+  },
+  "baseline13_restored": 13,
+  "direct_peer_causal_rows": 4,
+  "H2_B_validated_directions": 14,
+  "H2_B_advertised_violations": 0,
+  "H2_R4_connected_main_and_BGP": "present A and B;raw source observations retained",
+  "neighbor_detail": "unsupported CLI,original unknown table kept;separate raw-route audit used",
+  "Batfish": {
+    "A_existing": "environment_error",
+    "A_new": "not_run",
+    "B": "not_run",
+    "coverage_guard": "unchanged"
+  },
+  "restore": {
+    "status": "pass",
+    "scope": "destroy sixrouter; leave project labs stopped, no third deploy"
+  },
+  "parent_unchanged": true,
+  "full_acceptance": "not_evaluated",
+  "evidence_tables": {
+    "peers": "results/bgp-import-ab-20261207/peer-prefix-audited.md",
+    "assertions": "results/bgp-import-ab-20261207/assertion-delta.md",
+    "full_raw_hash_audit": "results/bgp-import-ab-20261207/completed.json",
+    "next_model_evidence": "results/bgp-import-ab-20261207/next-model-evidence.json",
+    "diff": "runs/bgp-import-ab-20261207-01/config.diff"
+  },
+  "offline_audit_contract_tests": 3
+}

@@ -1,0 +1,80 @@
+{
+  "version": "bgp-rule-native-pass-review-v1",
+  "primary_updated": false,
+  "lab_tools": {
+    "syntax_checker": "pass",
+    "protocol_scope": "pass",
+    "lab_ping_tester": "pass",
+    "batfish_verifier": "environment_error",
+    "bgp_export_tester": "pass"
+  },
+  "native_h3_checks": [
+    {
+      "device": "R1",
+      "status": "pass"
+    },
+    {
+      "device": "R2",
+      "status": "pass"
+    },
+    {
+      "device": "R3",
+      "status": "pass"
+    },
+    {
+      "device": "R4",
+      "status": "pass"
+    },
+    {
+      "device": "R5",
+      "status": "pass"
+    }
+  ],
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-rule-full-lab-20261124-01/session-1795474470675671846"
+  },
+  "retained_disagreement_ids": [
+    "R2:prefix:192.168.2.0/24",
+    "traffic:0:reachability"
+  ],
+  "export_scope": "not applicable for no-export assertions in BGP01",
+  "full_verified_pass": false,
+  "new_coverage_adaptation_call": {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "new_calls": 1,
+    "metrics": {
+      "input_tokens": 3844,
+      "output_tokens": 356,
+      "api_total_seconds": 59.93389874,
+      "api_load_seconds": 0.001003946,
+      "api_prompt_eval_seconds": 6.710592,
+      "api_eval_seconds": 53.096453
+    },
+    "scope": "origin-only, policy/peer/ASN protected; not standard A2 comparison",
+    "exact_parent_equal": true,
+    "scope_status": "pass",
+    "batfish_status": "environment_error",
+    "conclusion": "no progress; do not replay identical candidate"
+  },
+  "main_grader_sources_unchanged": {
+    "src/a1_intent_routing/verifiers.py": true,
+    "src/a1_intent_routing/batfish.py": true,
+    "src/a1_intent_routing/evaluation.py": true,
+    "src/a1_intent_routing/bgp_export.py": true,
+    "src/a1_intent_routing/bgp_hybrid_eval.py": true
+  },
+  "unit_contract_tests_passed": 158,
+  "new_lab_runs_after_user_replay": 0,
+  "artifact_hashes": {
+    "runs/bgp-rule-full-lab-20261124-01/state.json": "a38d45fcdd7b4ac42f7817281913c23e439e03d241f994979ff19ed4c457d59a",
+    "runs/bgp-rule-full-lab-20261124-01/session-1795474470675671846/A2/result.json": "d2af58c5b2023fca871208733099fe0b6a572b0059881263ca25b86a47d8e047",
+    "runs/bgp-origin-adaptation-20261124-01/plan.json": "90695a34d8fc196d7bd7abea191686e2e89e296fd839f0de0d561a1714d8e0d6",
+    "runs/bgp-origin-adaptation-20261124-01/request.json": "7ffb7d4438c70fd4720b34a4d0772540fde750d5985867685966b10200d9d281",
+    "runs/bgp-origin-adaptation-20261124-01/raw-response.json": "6ed92312d124278f53d575ece7388fc5cfe1917f557b2b0d418bf8c265738e6f",
+    "runs/bgp-origin-adaptation-20261124-01/actions.json": "48099ab6d4dba65de8e82878e005d4077948204af2a6f427ddff9b8e0d515679",
+    "runs/bgp-origin-adaptation-20261124-01/ir.json": "704963bc8c8d886dc3888a3a92fabe0cda87242fb127773853c3ef208ef9afd9",
+    "runs/bgp-origin-adaptation-20261124-01/origin-scope.json": "5e479628d4269ca4553daf5c8db5567cb292685c12ba70b5e85e7b03124210d7",
+    "runs/bgp-origin-adaptation-20261124-01/summary.json": "554579e5834c75cadb5fdcef68b05e39cd47bbe3607bb42e4719a7ab1de59806"
+  }
+}

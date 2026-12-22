@@ -1,0 +1,90 @@
+{
+  "completed": 46,
+  "planned": 72,
+  "pass": 15,
+  "fail": 9,
+  "environment_error": 22,
+  "repair_successes": 6,
+  "repair_scope": "one dev case OSPF02 with3repeats per agent; not6 independent cases",
+  "repair_evidence": [
+    {
+      "trajectory": "dev_ospf_02--A1--0",
+      "observed_statuses": [
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "repairs": 2,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A1--0/round-2/result.json",
+      "sha256": "2939e3dab387a9d6c3a2fe8cf7791eb9bab8edb843e9d857963840c98257e753"
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--0",
+      "observed_statuses": [
+        "fail",
+        "pass"
+      ],
+      "repairs": 1,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A2--0/round-1/result.json",
+      "sha256": "de898b01e574b09b20791a9649a02a90d6985835b5531380b00d9a77682ce3c7"
+    },
+    {
+      "trajectory": "dev_ospf_02--A1--1",
+      "observed_statuses": [
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "repairs": 2,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A1--1/round-2/result.json",
+      "sha256": "5d66b26205390d95d923d3b30924a2a3770145d9545252666853efe280471395"
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--1",
+      "observed_statuses": [
+        "fail",
+        "pass"
+      ],
+      "repairs": 1,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A2--1/round-1/result.json",
+      "sha256": "9424a457db796e245b44d69f94e20ba298919a0488582cf32065abe9fff27193"
+    },
+    {
+      "trajectory": "dev_ospf_02--A1--2",
+      "observed_statuses": [
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "repairs": 2,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A1--2/round-2/result.json",
+      "sha256": "15bc587b58ccacdf2a8bcbee6176fe999fb5062282964115abe3a1e89fd40b7c"
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--2",
+      "observed_statuses": [
+        "fail",
+        "pass"
+      ],
+      "repairs": 1,
+      "full_pass_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_ospf_02--A2--2/round-1/result.json",
+      "sha256": "448e2e8be9b32ae11e302f3e80b3424a0c392e30232a4eea5e5898162686b76e"
+    }
+  ],
+  "bgp01_a2": {
+    "terminal": "context_overflow_before_call",
+    "initials_only": 3,
+    "prompt_tokens": 12070,
+    "reserve_output": 3072,
+    "margin": 64,
+    "context_limit": 12288,
+    "repairs_generated": 0
+  },
+  "bgp02": "retained coverage plus native export failures/disagreements; exact-config operational continuation reviewed, no verdict updates",
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/session-1795500933180197092"
+  },
+  "primary_updated": false,
+  "supervisor_sha256": "8dd9f16a40b8031f6f1d83e410a3cf1040ee93ca7d5e2aa4eb56c4515a955bdc"
+}

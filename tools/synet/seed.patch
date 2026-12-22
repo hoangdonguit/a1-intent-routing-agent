@@ -1,0 +1,14 @@
+--- a/synet.py
++++ b/synet.py
+@@ -20,7 +20,11 @@
+     parser.add_argument("-m", required=False, dest="mode", default='bgp', help="OSPF/BGP/Static mode")
+     parser.add_argument("-u", dest="unrolling_limit", default=5, type=int,
+                         help="Unrolling limit")
++    parser.add_argument('--seed', type=int, default=539, help='Z3 SMT/SAT random seed')
+     args = parser.parse_args()
++    import z3
++    z3.set_param('smt.random_seed', args.seed)
++    z3.set_param('sat.random_seed', args.seed)
+     with open(args.initial_inputs) as f:
+         initial_inputs = f.read()
+     with open(args.fixed_outputs) as f:

@@ -1,0 +1,721 @@
+{
+  "scope": "immutable primary, no regrading; regression lab evidence separate from full intent pass",
+  "run": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118",
+  "trials": 72,
+  "groups": [
+    {
+      "method": "A1",
+      "task_group": "all",
+      "denominator": 24,
+      "status": {
+        "fail": 8,
+        "environment_error": 1,
+        "pass": 15
+      },
+      "syntax_initial": {
+        "pass": 18,
+        "fail": 6
+      },
+      "syntax_final": {
+        "pass": 18,
+        "fail": 6
+      },
+      "mean_repairs_all_observed": 1.6666666666666667,
+      "repairs_available_n": 24,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 8,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 8,
+          "unavailable_stopped_early": 1,
+          "pass": 15
+        },
+        "3": {
+          "fail": 8,
+          "unavailable_stopped_early": 1,
+          "pass": 15
+        },
+        "5": {
+          "fail": 8,
+          "unavailable_stopped_early": 1,
+          "pass": 15
+        }
+      }
+    },
+    {
+      "method": "A1",
+      "task_group": "static",
+      "denominator": 6,
+      "status": {
+        "fail": 2,
+        "environment_error": 1,
+        "pass": 3
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 1.6666666666666667,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 2,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 2,
+          "unavailable_stopped_early": 1,
+          "pass": 3
+        },
+        "3": {
+          "fail": 2,
+          "unavailable_stopped_early": 1,
+          "pass": 3
+        },
+        "5": {
+          "fail": 2,
+          "unavailable_stopped_early": 1,
+          "pass": 3
+        }
+      }
+    },
+    {
+      "method": "A1",
+      "task_group": "ospf",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    },
+    {
+      "method": "A1",
+      "task_group": "ebgp_prefix",
+      "denominator": 6,
+      "status": {
+        "fail": 6
+      },
+      "syntax_initial": {
+        "fail": 6
+      },
+      "syntax_final": {
+        "fail": 6
+      },
+      "mean_repairs_all_observed": 5,
+      "repairs_available_n": 6,
+      "mean_repairs_success": null,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 6,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 6
+        },
+        "3": {
+          "fail": 6
+        },
+        "5": {
+          "fail": 6
+        }
+      }
+    },
+    {
+      "method": "A1",
+      "task_group": "path_regression",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    },
+    {
+      "method": "A2",
+      "task_group": "all",
+      "denominator": 24,
+      "status": {
+        "fail": 6,
+        "pass": 15,
+        "environment_error": 3
+      },
+      "syntax_initial": {
+        "pass": 18,
+        "fail": 6
+      },
+      "syntax_final": {
+        "pass": 24
+      },
+      "mean_repairs_all_observed": 1.375,
+      "repairs_available_n": 24,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 9,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 6,
+          "pass": 15,
+          "environment_error": 3
+        },
+        "3": {
+          "fail": 6,
+          "pass": 15,
+          "unavailable_stopped_early": 3
+        },
+        "5": {
+          "fail": 6,
+          "pass": 15,
+          "unavailable_stopped_early": 3
+        }
+      }
+    },
+    {
+      "method": "A2",
+      "task_group": "static",
+      "denominator": 6,
+      "status": {
+        "fail": 3,
+        "pass": 3
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 2.5,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 3,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 3,
+          "pass": 3
+        },
+        "3": {
+          "fail": 3,
+          "pass": 3
+        },
+        "5": {
+          "fail": 3,
+          "pass": 3
+        }
+      }
+    },
+    {
+      "method": "A2",
+      "task_group": "ospf",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    },
+    {
+      "method": "A2",
+      "task_group": "ebgp_prefix",
+      "denominator": 6,
+      "status": {
+        "environment_error": 3,
+        "fail": 3
+      },
+      "syntax_initial": {
+        "fail": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 3,
+      "repairs_available_n": 6,
+      "mean_repairs_success": null,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 6,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "environment_error": 3,
+          "fail": 3
+        },
+        "3": {
+          "unavailable_stopped_early": 3,
+          "fail": 3
+        },
+        "5": {
+          "unavailable_stopped_early": 3,
+          "fail": 3
+        }
+      }
+    },
+    {
+      "method": "A2",
+      "task_group": "path_regression",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "task_group": "all",
+      "denominator": 24,
+      "status": {
+        "fail": 9,
+        "pass": 15
+      },
+      "syntax_initial": {
+        "pass": 18,
+        "fail": 6
+      },
+      "syntax_final": {
+        "pass": 18,
+        "fail": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 24,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 9,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 9,
+          "pass": 15
+        },
+        "3": {
+          "fail": 9,
+          "pass": 15
+        },
+        "5": {
+          "fail": 9,
+          "pass": 15
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "task_group": "static",
+      "denominator": 6,
+      "status": {
+        "fail": 3,
+        "pass": 3
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 3,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 3,
+          "pass": 3
+        },
+        "3": {
+          "fail": 3,
+          "pass": 3
+        },
+        "5": {
+          "fail": 3,
+          "pass": 3
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "task_group": "ospf",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "task_group": "ebgp_prefix",
+      "denominator": 6,
+      "status": {
+        "fail": 6
+      },
+      "syntax_initial": {
+        "fail": 6
+      },
+      "syntax_final": {
+        "fail": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": null,
+      "regression_denominator": 0,
+      "regression": {},
+      "intent_and_regression_pass": 0,
+      "initial_failed_n": 6,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "fail": 6
+        },
+        "3": {
+          "fail": 6
+        },
+        "5": {
+          "fail": 6
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "task_group": "path_regression",
+      "denominator": 6,
+      "status": {
+        "pass": 6
+      },
+      "syntax_initial": {
+        "pass": 6
+      },
+      "syntax_final": {
+        "pass": 6
+      },
+      "mean_repairs_all_observed": 0,
+      "repairs_available_n": 6,
+      "mean_repairs_success": 0,
+      "regression_denominator": 6,
+      "regression": {
+        "preserved_lab": 6
+      },
+      "intent_and_regression_pass": 6,
+      "initial_failed_n": 0,
+      "repair_success_n": 0,
+      "milestones": {
+        "1": {
+          "pass": 6
+        },
+        "3": {
+          "pass": 6
+        },
+        "5": {
+          "pass": 6
+        }
+      }
+    }
+  ],
+  "notes": [
+    "missing metrics remain null",
+    "B0 unsupported not LLM fail",
+    "no new CI here; pair/case-cluster bootstrap remains in existing primary reports",
+    "milestone costs are only costs actually observed, never imputed after environment stop"
+  ],
+  "source_sha256": {
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-0/record.json": "e7145a65d4569f5c2547205b0defcd0270373f140279d915c19b351dccfe158f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-2/record.json": "d813735a382d11db0f352c9e8d99841880f43cf5781f9311c2a29863ed71ae81",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-0/record.json": "3144ea6a576c6e85c68af13f814e466641e345e8d2158a6e3fd46068052d42ca",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A2-0/round-0/record.json": "029056849426c675ea62f10e4cb5f7e6c8ada0022b9b0ae4b4b0e1d0956d91d3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-0/record.json": "2b355c8c0541504769fb9d582e9ee5333bf2d3ad88e4a27a43b4e781479c74f0",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A1-1/round-0/record.json": "9a5a56d503a37f8274aebac338fdc87b14751f81b3a048834be5d863a03a2c4a",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-4/record.json": "6f090a113d0c8fc7d9a1d633d12f2df8e14251ed7c4fcc02ece6ec9b1ffd1e88",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A2-1/round-0/record.json": "aab17cb8cfeddfca0922c8ef539aa7ca545fcabc43e211748fe0a1e912f60d0f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-4/record.json": "37316bcad0c2f62eaaaf326ee443ab9c077c14b758093378f3de525836c35438",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-B1-0/round-0/record.json": "c7237d38f6a3b0bf17e0005c31ef53bbd44fd7fe513896504bbf312cedb660ad",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-4/record.json": "5c95f9e21ca72ece0c56fab617eca503994fbfa3e096e56ddbc8d9a2ad7553ec",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_ebgp_prefix_01/public.json": "c22d981f520a0da69c1c1e931d635dd363adce070193c5e2365227ea9b673413",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-1/record.json": "c6aff377978d167e8b1ce7fafcd4c4b7af71e4c5ef78b381de69631593f82c36",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-5/record.json": "7f23d05910a1752ea373aac222a024c28dac3f7491f6ae67f205f486a3eff140",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-3/record.json": "88287647c0d64ba63232b403881f01d673a34f52dd6a5bfe18905baf67a644c3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-1/record.json": "da805de109e2134e959a35959e1e1d963fc45305142f8c2bbc5f24093ac844d8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-0/record.json": "dce466ff96013348e17cdbeb3f587a2a4f3ad91d19b9d2f902a8cfccec70a92c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-0/record.json": "4291aab6b91e839c11e9a3e2ec3f0f0bfd2f232cc271372852eeea48e65828f6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-3/record.json": "0301a56105fc460671a83fdc9cfea666ab6a6da21468457c01d4f799dde87d89",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-1/record.json": "fc87419a0ddb9e9a520f70b8d381d5089a7a45abeee31586033de4bc44c9c093",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_ebgp_prefix_02/public.json": "e2cb554f907005722117f78ed2168c5c45238211a5ca509ab2bdd0a65a7577e8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-4/record.json": "65dac74e49e42ad3d9c9cedc4bb9e707fddc15e5b8b94093e76eeeb13355c62f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-0/round-0/record.json": "b0f82017c0fa2fcfdc7fc992956410f05f1c0e32b36552e0601c0398a25b3e85",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-1/record.json": "0e71ad06dd654a4694daee81146c6d0862746ad67a24493df0100a513d3e5129",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-B1-0/round-0/record.json": "4ddc406b93262f69b21b6955f8cc6f3d46cee81dbe18c439c507d88e4622e900",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A2-0/round-0/record.json": "b9645c4172157d36e8a5fd90dd852463c8eec6683e807bd98956c5b1b94f5b13",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A1-0/round-0/record.json": "384df5ccc3669056f4d19782c79add9497e5bd3dae2b40ab594cbc4f2b3107ca",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-B1-1/round-0/record.json": "8aef264e502e1d26758ceb13b435a089141f01476fa0aa3e1b1dbe1725a55203",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-1/record.json": "a46f399c93e438b297437f19eaf4dca116083766931c253b09c4aab916ae19ce",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A1-2/round-0/record.json": "68cdd9fa424f74b12f6893368870a93e254eddf05a046d239acd72a678f8c5f4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-2/record.json": "1351b3e34cae248d799fa8faf862a49559372d031e5eb3af0af556e49da0af78",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-3/record.json": "d59270bc75019dc8dfb5e6fd7521931890f2a0d4c336b8e26cb5f0a0701ce002",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A1-0/round-0/record.json": "158d3d05f108e4c1b770e4edd99c85c8ebd3c4b054ad8f3b8e8a4053e2baf735",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-0/record.json": "831dd5f769e9f2a6bfb7db3033083856bf317a457999362e537937812cf7baa3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A1-1/round-0/record.json": "4d0356decdd0582e8be74b7d3520f3c766e1905c58abd1d2ba7afe2b3b3df253",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-B1-0/round-0/record.json": "615ed698473102346b1e446f3c4f8742012cb08a5241597d23ab814a202a6085",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-4/record.json": "92c29b8f4fc682978d245f91d66765c516f46319c96f2a63cfc85977f237fe07",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-2/record.json": "0a283df8de955f290432791877234029c5c637bfd0b2b7deb5e6d4a0d215b5eb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-4/record.json": "62f4a1478a760c218865d5cdfd26977ba60c3995113e394d6dada189fc975457",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-B1-2/round-0/record.json": "e6f64d7f10bf638bf0905840792cb9f1a17c480e3b72bea05bad384d36064bdb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-1/record.json": "07d1f48d53068bac4efce015eaebf31c45938d0f4003bb8ddfd3f2c1f0ddc78d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-B1-2/round-0/record.json": "c380cb27cb4affbf9294106e789f0ed9f5813607af415a751843ee4b7b54edf4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-B1-0/round-0/record.json": "355f1b1ac96addbf145c44e31a3030722408cad0b1ad9dd9d43ca0a46af987ae",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A2-1/round-0/record.json": "09f8036da322bbbc3759bb3fccffc993392919b8fadc228e5d59e8d347e43012",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-0/record.json": "8cc903a4a4b116fcc4a927c8870eee5b4ea1454e2bf6c89a08abb4c754cc0c21",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-0/record.json": "d01b9552727ce0e55d8e814d5dda8eb7247ae6bb559cff2e8ef499caaebb20b7",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-5/record.json": "58c7d88d08cbc33630c8d4488611f051828673c2db5ba1658d60d9f98be44a84",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-0/record.json": "80be46036b3436fbbc75ec0c01bd60c37d9cae9453fb26a2728dc774bca7ec4d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A1-1/round-0/record.json": "768729ca768c17f6a882b8fe8ad0b6a2a9e953c66f9a15a7426ca67c1dde6c25",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-5/record.json": "e3b1e04a3896f1d2044a4221580ccc8895c0cebf5d7f2b1bb69330f26f197d08",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-B1-1/round-0/record.json": "2871f33c3344363d1e5c2e5e9666cd9c2fdb72b02799bfed7ba2fba7c7df43eb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A2-1/round-0/record.json": "7ab47ecf887c7dc99cb69830eb38bdb70b118f1f410d728f27c0d9baa9c28b13",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A1-0/round-0/record.json": "ad5c0ba4e4de68ccc17637a7292d8022a9f977cb30b308105e552bb649eb26ad",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A2-2/round-0/record.json": "3c6c3c2beeefcac70aa2cf4a7a0dac702a771596483e03338ed0ba8d25f818e0",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-2/record.json": "0c3b505ae6ae5ce94a781879928eb12b59379fe13f3a6341fa3c113331e2960d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-B1-1/round-0/record.json": "41fe4abed891a1e0f447964d617c96eef7e4e70000d13192ac6686e15e5ba221",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-5/record.json": "21c8f3d2b4d1858cca5cfe01f419039a7845c4b0606015bc4920526b2eeaee0e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-4/record.json": "e37b7705632c27fe01cc0a0838e16d0d3e5a1d54936e6edcb8a3ce057347a020",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-B1-2/round-0/record.json": "dd5ee21e3b4f1b9fd27fd7e5bb96202e0a6f73be8efe4ffb2ed84e8b417023d1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A2-1/round-0/record.json": "dfa38e0b200635b3236b93f5648116c1653abc7f1c1849b6a9cc1bfd4f0a62dd",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-5/record.json": "c5fd0b5d2271ac69280107cd4514c1e36d5dbfbf3e2271f998a6e2c70e88a923",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-5/record.json": "6d92203d1719c5d8aa5c5526a0f3d042b0b99701d413916fc985b4cffed04c28",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-0/record.json": "be89ecbf40f6956f203c5e3b0df603bf8b6c386130abc6498d9fb907bb18f9b4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-5/record.json": "5fbfc3bf24eb2807fcf5d6643dd26a45350ea41713fd48b31072f69e7ea53ce9",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-3/record.json": "fe04364ec8fff36198a4f660caba938efc1a90843e47b9d2f232b4c4ae8ab9df",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-2/round-1/record.json": "40e7235fd348fdd66bde01ab4c41a1222374c5e39a50f00231ad6b38fd74bf4c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-5/record.json": "6bbd994414180f16a6ed368abe4abc387cfa54e4d9d477a1bf23fd8441e69d63",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-2/record.json": "8601f97fa66ce71b1f42c3f2fdfe821f4389097e9a3c5f73a2b2cc3bad8e5bd7",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-B1-0/round-0/record.json": "ad7116f09c205e17ad40fb4567fef3c473aaf8369658472ff13c40e057b72618",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-0/record.json": "9075a99d7748c7f1a5ff8be3cfdb9fdbf63c4812c9c4a6ffe81386eb228b3833",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-2/record.json": "4e01b6b7a728813a3344f1ae5a085953a89cdbaa40714f8d864734a9839ff4cc",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-2/record.json": "9ea8c6b4725b29e9f2ce09acb90834dab3c4412899d748ba01bfd62361b4eb68",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A1-1/round-0/record.json": "2a908782da663b3bd2492b539e463e0a64ffcdd07b2173ff9894b772d386313b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-3/record.json": "b2a31be3b49184e06372a56569759948440df0bef19498f883a8ad1a5f079e7f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-4/record.json": "4a0071b51b1bf4c81ee1bfc32805339ee437cd4dc92aeaa93e045d0375f5cd85",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-3/record.json": "9c11c0c287636afd7dba125ca967861395d292f7fc9ce5acbed8690d795dbe0f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-5/record.json": "096e72004744f5c0470f4103901fa09ee41e0f1426050a0cd20e57e60d201b08",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_static_01/public.json": "54d8b9dbc12357d95eebdab40b92899dae859fbfd762f04d3c1e537d32a2d7c5",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-2/record.json": "4f87a8cf43e1dc22ae407f88678326953b505475ec351f0b2e9994633ddf23ed",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-2/round-0/record.json": "1d37a9244a6e3bd2ed083d9cca92d5645182255603015db3a8c0e8bcec58bf20",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_path_regression_02/public.json": "9906c3accc3089711f30452bba6ef43212ffbdc58dbffdbf8b974b48d2e2dd6d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-3/record.json": "19a684b80ca219c7528797280fcee8caa30f9a3275758d96efde6bf78e888563",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-1/round-1/record.json": "303872e4a24fae4968243424b379e6ee989792dda36fafca95787b48c32f917b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-0/record.json": "8dc85aa388ebfe990d473cc2bc62c74046d4cf1420cf523a09edfe1cb61798d6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A1-0/round-0/record.json": "21cd50997239d20621827d8319bbdcc86f1775af8e82d7df3d8880e8a79d2c26",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-2/record.json": "53e17c3938f93e6d3ecb81d06892f1524361072e7540961af38dba8eb1e3c15d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-1/record.json": "276958e79e088dad7fada2fb1608c493ba4cb512b42873c6b43263609630bea4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-0/round-4/record.json": "9a492f39e8e4414cd21a8f90814e51114585bc95ad7e95b903dc6599d7d9b13e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-4/record.json": "b95ea58c214217f7afff644c1ecf2d776e7f54420accbdde7058dd5116e0aff8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-1/record.json": "77bc99255b96df302a85495cd00d72d0b2ee28cd57847f79957003b9116d97e1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A1-2/round-0/record.json": "e63dee36dbfe09254e9cc86a1e02dedde077c43a816050687c3e2cca98971a98",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-1/record.json": "830282fbd69aa1ee2dd7f0a00fb526194d87fd496fb6c0c10a6d7b516dc007e1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-1/record.json": "13c78331241ff593e7999741633cf2acf1f7f1d2a249f671bee77216dfbcd815",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-2/record.json": "f9e8eef2756cab4b81e5e69b2201fa6426c285187b12771feb03ef4adad03360",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-B1-2/round-0/record.json": "7317921d865b698ffa7e8e4d1b537df6396ba3ca0247129a096fc05542b6a337",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-B1-1/round-0/record.json": "ae65c9acb417e497976cc12e190a42873279204fa536c71072f0e7f031e2c029",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-3/record.json": "ca05d0606d8c10af8eb5629057c855121c9ebc7b4e850916ea480323b2d9beaa",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-B1-2/round-0/record.json": "b2a22e2fc0b4c161919d8e17c8bac3458495e60971e54cbf3584d2a9b6437299",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-0/record.json": "1a4f6d9f2cbba3ab46fa1cadc5cb7854232e4cb34f0f8aa01ec0e50faf38f428",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-3/record.json": "3c4d0a34025b17ea43b5e47c0382b75b6ba3c074b0a044fe02c601d8f6966d1e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-B1-0/round-0/record.json": "fc8842e28e0c1c024c054067dabcc0dde0bf9208a32f9b18cf84c6c6c48390b7",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-5/record.json": "47a1f60a17d64c97d4d7194879acf5927e26413a304af65142d780c75c6abd1b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A2-0/round-0/record.json": "a47cade130dbf3edc5cfcae1051d4639b360cb31b50638a82adb3e7d06f7f463",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-3/record.json": "970e5142e77ef5fa037e2d3c312fd5a164165d582f41d7f8574156aef935344b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-B1-2/round-0/record.json": "df23f3c3dbde841e9fc82a9d93b0d70c0b49aef7a226aaf942c11613f3438ea9",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-B1-1/round-0/record.json": "a6165f9d030e70c42475ace0429c146c64e18a5933e06e05619b86be4d92a840",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-2/round-4/record.json": "eb930d48b94e961f9970795e8a8f5d08ff9c2d4414c17be19a0200c8757d6ff0",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A2-1/round-0/record.json": "ffa00245a938d2061e8b6301da5dceb3c675c8a2ad888c9f5410c9e622eaba96",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-0/round-1/record.json": "8f045a5bc50518c845b2632f9b547638360eb71f6ee3eb62e4cf0c0ffe8377b8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A2-2/round-0/record.json": "59ed7794f25fd2b6198c79161dd0ec12bddfff3a49312919efb70e1136e33ac1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-4/record.json": "00c595a0987a273ebf87209271b08281be1f1dd8905a255282ede1e15560ed12",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-B1-1/round-0/record.json": "0ef04540f95d23c0c1f8bc33bf219852abc9758ec22f2b48417d4d5af5b424eb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-1/round-2/record.json": "a18323c6fb11437ba646b48c0014fc9eb7b2276bb25c874a9b4b91ff4542cf7b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A2-2/round-0/record.json": "cf7f0c24fb86c62882d53466c9a80df33f6a0d2aa065aab7196ebbced06b6554",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-2/record.json": "9cfb596dee1311d1754e2c71692a70eabb12bac24fe593b7266ea3581918b640",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-5/record.json": "5c5af0ea494aa6c2b3ebb62bae3da9219682df6c47df3d396fef0894ea44a917",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-B1-2/round-0/record.json": "64fe3b857f46c1feaa5648d89e0c51f6913d7d7fba1a364cb13d2092498f7c39",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A2-2/round-0/record.json": "3cefe18a13fa75184b791c8208082adc2b0bff9f2e0d55bab90c887069c24fa3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_01-A1-2/round-0/record.json": "78222c346027dd4b1405b5c004417229d0bb7acf020ea153b587bf6e57203052",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A1-0/round-0/record.json": "c998f9c8440f032d4eb6163cc19b24b4e55594bedd15f77b3a1d3ae11208610b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-B1-1/round-0/record.json": "c927e60fa473a9224bd8329a59ab062aae7679794708abe78ab78a62e4f07a47",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-A1-1/round-0/record.json": "7e3ef93e83a383c607095fcb3f32e77a52febf20f2830034af1f4e96571801fe",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-2/record.json": "4d340dd9956e2ea6f8fb3e1dcff95f884ca7e749f451c60f9beb5c60973c26b2",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_ospf_01/public.json": "e626f064bf250d196ca0d0d2b0763ceb50b167ace3f8ebb7e2584903bc7cc729",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-4/record.json": "da5862b60c42ae1d6f3a66bf47b81393d85b18dc47d5537ff3bb12de37271c7b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-3/record.json": "4b489922618dbfeacb6e05c21d0d61d2dc3c3d9368baff294c5aebae93d3ae9e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-1/round-0/record.json": "e8d454a5de1942170661fd8cc33ef5a1add092828e18b0b6cc1b81c20fcedf91",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A2-0/round-0/record.json": "2640d46218b12dbff29e5cc54748661533f8e449ad07e3d193d32b09b54acc83",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/results.json": "ae659803e74087421c662b190f2074971493746963065d329d2e27e3bb9ffbea",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-A1-2/round-0/record.json": "66580a8441cdfdb6eea3682c6e3e6b641170b520f11bdeb7f07e3b51d5c017ff",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_01-B1-0/round-0/record.json": "89af17da46e29a0df3dbbfd0543dc01ffd5f0712dda7d37b6c97ae76d86725ac",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-2/round-4/record.json": "36cfbcdbdaa381ebc462a143acf21f034b0ac9dfbb95f8bfda2a62ebd58d780a",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A2-1/round-3/record.json": "5d79114b2acd1992da8c1b2c7a5980812fb87e736f0151a2106eda8b105a7380",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-2/round-0/record.json": "c9536afca577873312a171434a86fdb386d6452e9844c51c1be9ac54ac522ae5",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_path_regression_01/public.json": "29674f4315593224bac46f8218b7fbc2970721ec7745213e936d4c2fc7f5db2b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-5/record.json": "d344c8b79ff932693a5714fff1aabda98ad5dbdef9c617c0df7e4287636bd086",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_02-B1-1/round-0/record.json": "668fc11966319dfbafaa351c19d0bd12e9c6092eeff3b5ca2a96c939870a8571",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-B1-0/round-0/record.json": "3f20a8400da496d68a2ecec90517a5cabf739a80a78d0bc959d5aa220ab34064",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-2/round-1/record.json": "97fce146a805b1d1767f88b78b29881ffa7981aeb76112b80a373e94508e89da",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A1-0/round-2/record.json": "c5ea39c19fa74a02e5319cd3ec250d64de603f5f51e286f1e679d25145e3d238",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_static_02/public.json": "11d1429fa3f15a44dda4030735b1dbba3ba8c1c5139f46d64c474d5d6f72c69c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-5/record.json": "cbe238d69b249cb1294b0f262b029407349de50eb8e0fad63e0a6703b6428df1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-0/round-1/record.json": "0dd0d5f6dff345a481b760b894b9d6f5f60aa4f381b1f5c5e76cce36578fb4c5",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-1/round-1/record.json": "3eec8a8667140d196e6e1c999194b4aaef09bdfd039c3999cde2cce28cc463bf",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-B1-2/round-0/record.json": "6c711a4077981f61721c89b6817c6e9319aaea2827f667173e835ec416e973b2",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-1/round-3/record.json": "58563d55fd39f2228130fae8a8b7b87de13f0ee82c9f5ee12aa2f0cfa552166f",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A2-1/round-0/record.json": "864e7d538801bd584d87e89d9c90b46053464e7d6542e0f55f88dd5e3ff10609",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/data/benchmark/dev/dev_ospf_02/public.json": "97467c7c92959be8cbcd757c471223474c41acd910455d134e2f078d8c5f06ab",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A2-2/round-0/record.json": "d9faa25151a4fdceea567a86da4eae4c21c5233899eb8350501950ef56e30cfd",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_static_01-A2-2/round-5/record.json": "cc67ea2efd0343becab6200db3cef3a8979b80354a5589b12b8563ce9e39f253",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_01-A1-0/round-3/record.json": "d683d2814968d3ac6257561dfa101643742254893d7faa2f3e772866581ff1e1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ebgp_prefix_02-A1-0/round-1/record.json": "c4a1092a8165ebb3ebd3a08ae2bdb554c201076b3a0e3bd4d030aff5b56a945d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_path_regression_02-A1-2/round-0/record.json": "bbc90096fbce7d46aeff923730f0a3e574d81814766da4fee4c98f4b35879e16",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-task-aware-controlled-20261118/dev_ospf_02-A2-0/round-0/record.json": "003ab7290532dbc1859440d79476943846ef4efe0dce007772159df6af8f7b37"
+  }
+}

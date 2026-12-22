@@ -1,0 +1,161 @@
+{
+  "run": "runs/unified-dev-inline-v6-20261205-01",
+  "verdicts_changed": false,
+  "generation_calls": 0,
+  "integrity_pass": true,
+  "issues": [],
+  "method_warnings": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 2,
+      "risk": "Feedback describes invalid latest output while assistant may contain an older valid IR; inspect payload/invalid raw together"
+    }
+  ],
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-v6-20261205-01/session-1796482972044546480"
+  },
+  "inflight": null,
+  "records": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--B1--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 1,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [],
+      "verdict_reused": true,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 1,
+      "status": "fail",
+      "output_complete": false,
+      "materialized": false,
+      "tools_actually_reached": [],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 2,
+      "status": "fail",
+      "output_complete": false,
+      "materialized": false,
+      "tools_actually_reached": [],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--B1--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 1,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [],
+      "verdict_reused": true,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 0,
+      "status": "fail",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "bgp_public_precheck"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": false
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 1,
+      "status": "environment_error",
+      "output_complete": true,
+      "materialized": true,
+      "tools_actually_reached": [
+        "syntax_checker",
+        "protocol_scope",
+        "lab_ping_tester",
+        "batfish_verifier",
+        "bgp_export_tester"
+      ],
+      "verdict_reused": false,
+      "mandatory_full_verification": true
+    }
+  ]
+}

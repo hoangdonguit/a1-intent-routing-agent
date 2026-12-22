@@ -1,0 +1,33 @@
+{
+  "parent_freeze": "runs/evaluation-peering-parity-20261112-01",
+  "changed": {
+    "scripts/run_benchmark.py": {
+      "old": "da69c95ff2245afdd268512be1db740546bbebe2be9c2ec0ec3803c661d7a8fe",
+      "new": "4300da1994ff50e00401717a36fb6edc3e168ced6b876adc325748fdf26005fb"
+    }
+  },
+  "added": {
+    "scripts/audit_official_evaluator.py": "63d2bb5c1cceada365a010b696518058fb1cc24d9d3d3bea3d1c74485000716d",
+    "scripts/batfish_health.py": "32b71cf4bc070eb4eb39823548e6062704bcdb99200ec188f5c5f496944885bb",
+    "scripts/replay_official_evaluator.py": "6e17d37e35bec6c53f1ddda6c9bd2a6371dd404aab21a366b249e824e80c4dbf",
+    "src/a1_intent_routing/evaluator_health.py": "3589f7ce6203188372a878aaff891a778f26fe7838a274cea966ffabaf629155"
+  },
+  "other_manifest_field_differences": [],
+  "grader_files_unchanged": {
+    "scripts/benchmark_evaluator.py": true,
+    "src/a1_intent_routing/batfish.py": true,
+    "src/a1_intent_routing/verifiers.py": true,
+    "src/a1_intent_routing/evaluation.py": true,
+    "src/a1_intent_routing/policy.py": true
+  },
+  "index_unchanged": true,
+  "pending_old_vietnamese_manifest_equal_new": false,
+  "status": "BLOCKED",
+  "reason": [
+    "full lab replay and root real-query readiness pending sudo",
+    "original phase rule blocks on primary environment_error; no policy override authorized",
+    "operational code changes require a new freeze; old manifest cannot be resumed"
+  ],
+  "supersedes_operational_proposal": "runs/evaluation-evaluator-operational-freeze-20261112-01",
+  "current_operational_proposal": "runs/evaluation-evaluator-operational-freeze-20261112-02"
+}

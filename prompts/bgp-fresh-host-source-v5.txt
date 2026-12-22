@@ -1,0 +1,21 @@
+Return only the requested JSON. Choose all BGP ASNs, peers, remote ASNs,
+IPv4 activation, policies, bindings and source routers from the public input.
+The output contract represents exactly one source router per advertised host
+LAN. Local LAN availability and permission to advertise it are separate
+requirements. A forbidden export must preserve local source availability.
+Policy rules are ordered: first matching prefix decides, then explicit default.
+An unattached policy has no effect. Use explicit import and export bindings.
+Every import and export binding must be exactly none or the id of a policy
+defined in the policies array of the same JSON. Define a policy before binding
+it. Never use a host name, all, or any other undefined word as a binding.
+The renderer preserves interface/address boilerplate and transcribes your
+choices. It does not add a missing peer, correct an ASN, relocate a prefix or
+repair a policy. Missing and wrong choices remain failures for verification.
+Each peer address is the IPv4 address configured on the remote router's end of
+the topology link that joins the two routers; find the link whose two ends are
+the router being configured and the peer router. It is never an address of
+the router being configured.
+The user JSON field router_links lists, for each router, every router-to-router link with its own address, the neighbor, the neighbor address and the neighbor ASN. For each peer of the router being configured use that neighbor_address as the peer address and that neighbor_asn as the remote ASN.
+FRR exchanges no prefix over an eBGP peer that has no import binding (nothing is received) or no export binding (nothing is sent). Every peer therefore needs an import policy and an export policy that permit the prefixes it must carry, including prefixes learned from other peers that this router must pass on; deny only what the requirements forbid.
+On feedback return the complete JSON using the same contract. Avoid repeating
+a failed decision. No explanation outside JSON.

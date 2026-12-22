@@ -1,0 +1,24 @@
+{
+  "status": "BLOCKED",
+  "remaining_decisions": [
+    "Keep conservative grading and explicitly authorize Vietnamese as an independent mode despite structured env, changing only the phase gate; or approve a versioned grader/coverage extension with independent calibration/new freeze. Neither is applied."
+  ],
+  "verified": [
+    "9 original errors and 63 paired property observations audited",
+    "No Python output extraction loss found; no grading changes",
+    "36 B0/B1 candidate artifacts complete",
+    "40 agent terminal candidates complete;195 missing repairs not inferred",
+    "4 known sensitivity results reusable under unchanged grader/input",
+    "91 unit/contract tests pass",
+    "Live startup/resume/API-loss guard:2 scenarios pass,182 restore commands exit0,root Batfish recovery verified"
+  ],
+  "guard_plan": "runs/benchmark-guard-preparation-20261113-02/plan.json",
+  "recovery_plan": "runs/evaluator-resolution-preparation-20261113-03/recovery-plan.json",
+  "primary_results_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+  "index_sha256": "aebe0625e7f584fc8fa1215fc03de61c44b262b36993f4d01ccb09794b20071c",
+  "original_environment_error_count": 85,
+  "grading_changes": [],
+  "no_new_model_calls": true,
+  "full_agent_reruns_authorized": false,
+  "guard_live_review": "results/evaluator-resolution-20261113/guard-live-review.json"
+}

@@ -1,25 +1,17 @@
-# Development inputs — chặng 03
+# Ba ca dev ban đầu (pilot tương thích)
 
-Đúng ba ca ban đầu: static, OSPF, path+regression. Đây là 3/8 dev;
-còn thiếu 1 static, 1 OSPF, 2 eBGP/prefix, 1 path+regression để đủ 2/nhóm.
-24 eval chưa được tạo. Không dùng eval để sửa prompt.
+Thư mục giữ ba ca dev đầu tiên của giai đoạn kiểm chứng (static, OSPF, đường đi và hồi quy), dùng
+cho pilot tương thích trên topology `topologies/triangle3.json`. Bộ benchmark đầy đủ 32 ca nằm ở
+[data/benchmark](../benchmark/README.md); không dùng thư mục này để báo cáo kết quả.
 
-Topology tương đối trong mỗi input trỏ tới `topologies/triangle3.json`.
-Oracle do người thiết kế viết độc lập, ở `data/oracles/dev/`, chỉ evaluator đọc.
-Không có model payload builder; chưa có phép thử payload thực tế.
-Input chỉ chứa yêu cầu công khai, không chứa oracle hoặc solution configs.
+- Input chỉ chứa yêu cầu công khai. Oracle do người thiết kế viết độc lập, nằm ở `data/oracles/dev/`
+  và chỉ evaluator đọc. Cấu hình nền ở `reference_configs/<CASE_ID>/base/`; `solution/` chỉ evaluator đọc.
+- Mỗi kiểm tra traffic là một chiều; chiều về là một kiểm tra riêng. `all_paths` yêu cầu mọi đường
+  forwarding khả dụng khớp toàn bộ chuỗi node, nên đường ECMP né R2 không đạt. Ping không chứng minh
+  đường đi: cần traceroute hoặc bằng chứng forwarding, đối chiếu với ánh xạ IP và interface.
+- OSPF: single-area 0, cost 10 trên link router, LAN passive. Oracle yêu cầu route OSPF tới LAN xa
+  với next hop nêu rõ; adapter kiểm RIB thực và area, không suy từ ping hay chuỗi cấu hình.
+- Ca đường đi và hồi quy: nền đã có route H3↔H2; đáp án thêm route H1↔H2.
+- Thiếu bằng chứng hoặc tính năng không hỗ trợ được ghi `environment_error`, không tính pass.
 
-Mọi traffic check là một chiều; chiều về là check riêng. `all_paths` yêu cầu
-mọi đường forwarding khả dụng khớp toàn bộ chuỗi node (không cho đường ECMP
-né R2). Ping đơn thuần không chứng minh đường đi. Probe path cần kết hợp
-traceroute/forwarding evidence với ánh xạ IP/interface trong topology.
-
-OSPF yêu cầu single-area 0, cost 10 trên link router, LAN passive; oracle RIB
-đòi route OSPF tới LAN xa với next hop nêu rõ. Adapter phải kiểm RIB thực và
-OSPF area; không suy protocol/area từ ping hoặc chuỗi config. Chưa có adapter.
-Unsupported/missing evidence phải giữ environment_error, không cho pass.
-
-Cấu hình nền static và path+regression: `reference_configs/CASE_ID/base/`.
-Model sau này chỉ nhận base, topology và input; `solution/` chỉ evaluator đọc.
-Nền path+regression đã có route H3↔H2; đáp án thêm route H1↔H2.
-OSPF base/reference pending; chưa dùng ca này gọi model.
+Quy trình kiểm chứng: [docs/phases/03-verification.md](../../docs/phases/03-verification.md).

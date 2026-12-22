@@ -1,0 +1,68 @@
+{
+  "scope": "retained coverage stop; not campaign completion, primary unchanged",
+  "trajectory": "dev_static_02--A2--0",
+  "round": 3,
+  "terminal": "tool_environment",
+  "status": "environment_error",
+  "errors": [
+    {
+      "device": "H3",
+      "property": "intent.ecmp",
+      "expected": "all_paths",
+      "observed": "multipath detected",
+      "evidence": [
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_static_02--A2--0/round-3/evaluation/lab/0025-command.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_static_02--A2--0/round-3/evaluation/lab/converged-kernel-fib.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_static_02--A2--0/round-3/evaluation/lab/packet-paths-1.json"
+      ],
+      "status": "environment_error",
+      "tool": "lab_ping_tester"
+    },
+    {
+      "device": "H3",
+      "property": "traffic:1:path",
+      "expected": [
+        "H3",
+        "R3",
+        "R1",
+        "H1"
+      ],
+      "observed": [
+        {
+          "count": 2,
+          "traces": [
+            {
+              "disposition": "ACCEPTED",
+              "path": [
+                "h3",
+                "r3",
+                "r1",
+                "h1"
+              ]
+            },
+            {
+              "disposition": "INSUFFICIENT_INFO",
+              "path": [
+                "h3",
+                "r3"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "evidence": [
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_static_02--A2--0/round-3/evaluation/batfish/traceroute-10.json"
+      ],
+      "property_id": "traffic:1:path",
+      "tool": "batfish_verifier"
+    }
+  ],
+  "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/trials/dev_static_02--A2--0/round-3/result.json",
+  "result_sha256": "427bcce2af0f696263366acd88397b1365b376412f7625d643a3e713ec2d687e",
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/session-1795486703505410426"
+  },
+  "next": "resume skips this terminal trajectory, begins dev_static_02 B1 repeat1; no retry or imputation of rounds4/5"
+}

@@ -1,0 +1,21 @@
+..FINISHED awaiting_lab summary /tmp/tmp9wpldd2i/summary.json
+.....WAITING: current trial will finish; keep both terminals open. No signal sent yet.
+PAUSE: SIGINT at pre-trial health gate; waiting for lab restore.
+{
+  "at": "2026-11-18T11:12:06.894806+07:00",
+  "run": "/tmp/tmpvx8x6n4i/run",
+  "state": "STOPPED_SAFE",
+  "safe_to_shutdown": true,
+  "completed": 1,
+  "planned": 2,
+  "runner_pids": [],
+  "incomplete_trials": [],
+  "source_drift": [],
+  "restore_pass_and_results_current": true
+}
+...Resume log: /tmp/tmp3vnsf_wi/run/operations/resume-terminal-1794975126964660131.log
+...
+----------------------------------------------------------------------
+Ran 13 tests in 0.876s
+
+OK

@@ -1,0 +1,17 @@
+digraph G {
+  graph [fontname="DejaVu Sans", fontsize=13, rankdir=LR, nodesep=0.5, ranksep=0.45, pad=0.2];
+  node  [fontname="DejaVu Sans", fontsize=11.5, shape=box, style="rounded,filled", penwidth=1.3];
+  edge  [fontname="DejaVu Sans", fontsize=10, penwidth=1.3, color="#4a5a70"];
+  b  [label="Benchmark 32 ca\n8 dev + 24 eval\n4 nhóm tác vụ", fillcolor="#E8EFF7", color="#3b5b8c"];
+  d  [label="Phát triển prompt\nchỉ trên 8 ca dev\n(thang gợi ý, thang model)", fillcolor="#FFF4E0", color="#b07a1f"];
+  e  [label="Eval khóa hash\nprimary 4B; 14B L1, L0\n(chạy một lần)", fillcolor="#E3F1E4", color="#3d7a45"];
+  c  [label="Chẩn đoán lỗi\ndev ≠ eval (đường vòng),\nphản hồi chưa đủ", fillcolor="#FBE9E9", color="#a83a3a"];
+  x  [label="Tập mở rộng 24 ca\nkiểm soát bộ chấm\n12 dev + 12 holdout", fillcolor="#E8EFF7", color="#3b5b8c"];
+  p  [label="Pipeline P2\nphát triển trên ext-dev,\nkhai báo trước, chốt", fillcolor="#FFF4E0", color="#b07a1f"];
+  h  [label="Holdout 12 ca\nP1 (cũ) vs P2 (mới)\nghép cặp theo ca", fillcolor="#E3F1E4", color="#3d7a45"];
+  b -> d -> e -> c;
+  x -> p -> h;
+  c -> x [constraint=false];
+  {rank=same; b; x;}
+  b -> x [style=invis];
+}

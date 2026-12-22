@@ -1,0 +1,204 @@
+{
+  "selection": "lexicographically first observed repaired case; all3repeats reported",
+  "case_id": "dev_static_01",
+  "method": "A2",
+  "repeat": 0,
+  "rounds": [
+    {
+      "repair_index": 0,
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "model_candidate_equal_raw_response": true,
+      "configs": {
+        "R1": "hostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.1/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.13.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.1.1/24\n no shutdown\nexit\nip route 192.168.2.0/24 10.0.23.1\nip route 192.168.3.0/24 10.0.23.2\n",
+        "R2": "hostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.2.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.13.1\nip route 192.168.3.0/24 10.0.23.2\n",
+        "R3": "hostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.13.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.2/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.3.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.13.1\nip route 192.168.2.0/24 10.0.12.2\n"
+      },
+      "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/record.json",
+      "raw_sha256": "f5f6f78ff3e4084da3425ce33fc78243fdf797c7b977558ad8ebfda4e0df26d4",
+      "request_sha256": "9ea2a4e0089f7623fd347272645476006760bac9f23d2c108583e4c875e77659"
+    },
+    {
+      "repair_index": 1,
+      "status": "pass",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "model_candidate_equal_raw_response": true,
+      "configs": {
+        "R1": "hostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.1/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.13.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.1.1/24\n no shutdown\nexit\nip route 192.168.2.0/24 10.0.12.2\nip route 192.168.3.0/24 10.0.13.2\n",
+        "R2": "hostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.2.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.12.1\nip route 192.168.3.0/24 10.0.23.2\n",
+        "R3": "hostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.13.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.2/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.3.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.13.1\nip route 192.168.2.0/24 10.0.23.1\n"
+      },
+      "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-1/record.json",
+      "raw_sha256": "2de9ce9fcc1da747571f6865be75c87ae2109d7a268167f156690f18d923cea2",
+      "request_sha256": "2a73eb1b114fc8821bcc197a28800f39053b1677fcef24425fe34e5f4b36a5e3"
+    }
+  ],
+  "config_diffs": {
+    "R1": "--- R1 r0\n+++ R1 r1\n@@ -12,5 +12,5 @@\n  ip address 192.168.1.1/24\n  no shutdown\n exit\n-ip route 192.168.2.0/24 10.0.23.1\n-ip route 192.168.3.0/24 10.0.23.2\n+ip route 192.168.2.0/24 10.0.12.2\n+ip route 192.168.3.0/24 10.0.13.2\n",
+    "R2": "--- R2 r0\n+++ R2 r1\n@@ -12,5 +12,5 @@\n  ip address 192.168.2.1/24\n  no shutdown\n exit\n-ip route 192.168.1.0/24 10.0.13.1\n+ip route 192.168.1.0/24 10.0.12.1\n ip route 192.168.3.0/24 10.0.23.2\n",
+    "R3": "--- R3 r0\n+++ R3 r1\n@@ -13,4 +13,4 @@\n  no shutdown\n exit\n ip route 192.168.1.0/24 10.0.13.1\n-ip route 192.168.2.0/24 10.0.12.2\n+ip route 192.168.2.0/24 10.0.23.1\n"
+  },
+  "feedback": {
+    "status": "fail",
+    "errors": [
+      {
+        "device": "H1",
+        "property": "intent.reachability",
+        "expected": true,
+        "observed": {
+          "directed_delivery": false,
+          "received_probes": 0,
+          "round_trip_ping": {
+            "sent": 2,
+            "received": 0,
+            "reachable": false
+          }
+        },
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/lab/0022-command.json"
+        ],
+        "tool": "lab_ping_tester"
+      },
+      {
+        "device": "H1",
+        "property": "intent.path",
+        "expected": [
+          "H1",
+          "R1",
+          "R2",
+          "H2"
+        ],
+        "observed": {
+          "directed_delivery": false,
+          "captured_paths": []
+        },
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/lab/0023-command.json"
+        ],
+        "tool": "lab_ping_tester"
+      },
+      {
+        "device": "H2",
+        "property": "intent.reachability",
+        "expected": true,
+        "observed": {
+          "directed_delivery": false,
+          "received_probes": 0,
+          "round_trip_ping": {
+            "sent": 2,
+            "received": 0,
+            "reachable": false
+          }
+        },
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/lab/0024-command.json"
+        ],
+        "tool": "lab_ping_tester"
+      },
+      {
+        "device": "H2",
+        "property": "intent.path",
+        "expected": [
+          "H2",
+          "R2",
+          "R1",
+          "H1"
+        ],
+        "observed": {
+          "directed_delivery": false,
+          "captured_paths": []
+        },
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/lab/0025-command.json"
+        ],
+        "tool": "lab_ping_tester"
+      },
+      {
+        "device": "H1",
+        "property": "traffic:0:reachability",
+        "expected": true,
+        "observed": false,
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/batfish/reachability-5.json"
+        ],
+        "tool": "batfish_verifier"
+      },
+      {
+        "device": "H1",
+        "property": "traffic:0:path",
+        "expected": [
+          "H1",
+          "R1",
+          "R2",
+          "H2"
+        ],
+        "observed": [
+          {
+            "count": 1,
+            "traces": [
+              {
+                "disposition": "NO_ROUTE",
+                "path": [
+                  "h1",
+                  "r1"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/batfish/traceroute-6.json"
+        ],
+        "tool": "batfish_verifier"
+      },
+      {
+        "device": "H2",
+        "property": "traffic:1:reachability",
+        "expected": true,
+        "observed": false,
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/batfish/reachability-8.json"
+        ],
+        "tool": "batfish_verifier"
+      },
+      {
+        "device": "H2",
+        "property": "traffic:1:path",
+        "expected": [
+          "H2",
+          "R2",
+          "R1",
+          "H1"
+        ],
+        "observed": [
+          {
+            "count": 1,
+            "traces": [
+              {
+                "disposition": "NO_ROUTE",
+                "path": [
+                  "h2",
+                  "r2"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/evaluation/batfish/traceroute-9.json"
+        ],
+        "tool": "batfish_verifier"
+      }
+    ]
+  }
+}

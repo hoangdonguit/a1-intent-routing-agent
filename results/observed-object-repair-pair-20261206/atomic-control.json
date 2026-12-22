@@ -1,0 +1,6 @@
+{
+  "source": "actual 4B object-edit diagnostic, adapted version only for new codec control",
+  "original_verdict_unchanged": true,
+  "new_codec_rejection": "Duplicate/overlapping replacement target; consolidate decisions explicitly. Conflicts with action 0",
+  "path": "$.actions.5"
+}

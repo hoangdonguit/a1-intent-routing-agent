@@ -1,0 +1,61 @@
+{
+  "source": "runs/dev-remediation-20261114-01/lab-replay-v4-01/faults/dev_static_01/evaluation/result.json",
+  "source_sha256": "4fa19ef193211b48174e36669bfdedf92db7c839a379c43d62f6dcd474aa76d4",
+  "note": "Subset of actual saved checks; evidence labels shortened for portable contract tests, not live lab evidence",
+  "target": {
+    "property": "traffic:0:reachability",
+    "device": null
+  },
+  "result": {
+    "status": "fail",
+    "reports": [
+      {
+        "tool": "syntax_checker",
+        "status": "pass",
+        "checks": []
+      },
+      {
+        "tool": "lab_ping_tester",
+        "status": "fail",
+        "checks": [
+          {
+            "device": "H1",
+            "property": "intent.reachability",
+            "property_id": "traffic:0:reachability",
+            "status": "fail",
+            "expected": true,
+            "observed": {
+              "directed_delivery": false,
+              "received_probes": 0,
+              "round_trip_ping": {
+                "sent": 2,
+                "received": 0,
+                "reachable": false
+              }
+            },
+            "evidence": [
+              "lab_ping_tester.json"
+            ]
+          }
+        ]
+      },
+      {
+        "tool": "batfish_verifier",
+        "status": "fail",
+        "checks": [
+          {
+            "device": "H1",
+            "property": "traffic:0:reachability",
+            "property_id": "traffic:0:reachability",
+            "status": "fail",
+            "expected": true,
+            "observed": false,
+            "evidence": [
+              "batfish_verifier.json"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

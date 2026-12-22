@@ -1,0 +1,321 @@
+{
+  "scope": "two saved-parent object-repair diagnostics;1call/model;not standard A2 or evaluation",
+  "identical_payload_except_model": true,
+  "same_generation_options": true,
+  "different_model_families": "Qwen3 4B vs Qwen2.5 7B;cannot isolate parameter count",
+  "primary_updated": false,
+  "records": [
+    {
+      "model": "4B",
+      "status": "fail",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "bgp_public_precheck": "fail"
+      },
+      "calls": 1,
+      "metrics": {
+        "input_tokens": 6570,
+        "output_tokens": 785,
+        "api_total_seconds": 149.639176166,
+        "api_load_seconds": 4.586555168,
+        "api_prompt_eval_seconds": 7.281021,
+        "api_eval_seconds": 137.753983
+      },
+      "http_seconds": 149.6486583760052,
+      "actions": [
+        {
+          "device_id": "R2",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R4",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R6",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R3",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R5",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R2",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.3.0/24"
+          ]
+        },
+        {
+          "device_id": "R4",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.3.0/24"
+          ]
+        },
+        {
+          "device_id": "R6",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.3.0/24"
+          ]
+        },
+        {
+          "device_id": "R2",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.2.0/24"
+          ]
+        },
+        {
+          "device_id": "R4",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.2.0/24"
+          ]
+        },
+        {
+          "device_id": "R5",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.2.0/24"
+          ]
+        },
+        {
+          "device_id": "R2",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R3",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R4",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R5",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        },
+        {
+          "device_id": "R6",
+          "op": "set_originate",
+          "prefixes": [
+            "192.168.1.0/24"
+          ]
+        }
+      ],
+      "full_verified_pass": false,
+      "source": "runs/observed-bgp-object-repair-20261206-01"
+    },
+    {
+      "model": "7B",
+      "status": "environment_error",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "bgp_public_precheck": "pass",
+        "batfish_verifier": "environment_error"
+      },
+      "calls": 1,
+      "metrics": {
+        "input_tokens": 6570,
+        "output_tokens": 548,
+        "api_total_seconds": 120.176197832,
+        "api_load_seconds": 13.664727937,
+        "api_prompt_eval_seconds": 19.429196,
+        "api_eval_seconds": 87.056515
+      },
+      "http_seconds": 120.18566841300344,
+      "actions": [
+        {
+          "op": "set_peer_policy",
+          "device_id": "R2",
+          "peer_id": "R1",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R2",
+          "peer_id": "R3",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R2",
+          "peer_id": "R5",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R4",
+          "peer_id": "R3",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R4",
+          "peer_id": "R5",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R5",
+          "peer_id": "R4",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R5",
+          "peer_id": "R6",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R5",
+          "peer_id": "R2",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R6",
+          "peer_id": "R5",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.2.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        },
+        {
+          "op": "set_peer_policy",
+          "device_id": "R6",
+          "peer_id": "R1",
+          "direction": "export",
+          "policy": {
+            "rules": [
+              {
+                "prefix": "192.168.3.0/24",
+                "action": "deny"
+              }
+            ],
+            "default": "deny"
+          }
+        }
+      ],
+      "full_verified_pass": false,
+      "source": "runs/observed-bgp-object-repair-7b-20261206-02"
+    }
+  ],
+  "new_atomic_codec": "implemented/tested6cases;not used to change either diagnostic verdict",
+  "native_replay": "not prepared;neither candidate passed all offline gates",
+  "regression_tests_passed": 63
+}

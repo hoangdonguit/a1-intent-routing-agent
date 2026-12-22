@@ -1,0 +1,4250 @@
+[
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 556,
+      "llm_seconds": 42.02863542,
+      "verifier_seconds": 33.46628423599941,
+      "total_seconds": 75.84259308499986
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 556,
+          "llm_seconds": 42.02863542,
+          "verifier_seconds": 33.46628423599941,
+          "total_seconds": 75.84145656300007
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 556,
+          "llm_seconds": 42.02863542,
+          "verifier_seconds": 33.46628423599941,
+          "total_seconds": 75.84145656300007
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 556,
+          "llm_seconds": 42.02863542,
+          "verifier_seconds": 33.46628423599941,
+          "total_seconds": 75.84145656300007
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 11911,
+      "output_tokens": 2868,
+      "llm_seconds": 187.556116763,
+      "verifier_seconds": 220.75738631399872,
+      "total_seconds": 409.3200423549997
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1016,
+          "llm_seconds": 65.782097859,
+          "verifier_seconds": 73.64615096099988,
+          "total_seconds": 140.10149779899984
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7813,
+          "output_tokens": 1942,
+          "llm_seconds": 126.812135396,
+          "verifier_seconds": 147.22356329299964,
+          "total_seconds": 275.0347864389996
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 11911,
+          "output_tokens": 2868,
+          "llm_seconds": 187.556116763,
+          "verifier_seconds": 220.75738631399872,
+          "total_seconds": 409.3188849139997
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": 4246,
+      "output_tokens": 1016,
+      "llm_seconds": 68.320074233,
+      "verifier_seconds": 55.84573682399969,
+      "total_seconds": 124.80556528700072
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": true,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 68.320074233,
+          "verifier_seconds": 55.84573682399969,
+          "total_seconds": 124.80451454500053
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 68.320074233,
+          "verifier_seconds": 55.84573682399969,
+          "total_seconds": 124.80451454500053
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 68.320074233,
+          "verifier_seconds": 55.84573682399969,
+          "total_seconds": 124.80451454500053
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 553,
+      "llm_seconds": 34.477002457,
+      "verifier_seconds": 37.09753137500047,
+      "total_seconds": 71.89471490799951
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.477002457,
+          "verifier_seconds": 37.09753137500047,
+          "total_seconds": 71.89358656499917
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.477002457,
+          "verifier_seconds": 37.09753137500047,
+          "total_seconds": 71.89358656499917
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.477002457,
+          "verifier_seconds": 37.09753137500047,
+          "total_seconds": 71.89358656499917
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 11911,
+      "output_tokens": 2868,
+      "llm_seconds": 197.468754256,
+      "verifier_seconds": 223.35620674899837,
+      "total_seconds": 421.7824058010001
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1016,
+          "llm_seconds": 65.30433035,
+          "verifier_seconds": 74.05668156899901,
+          "total_seconds": 139.99410010100019
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7813,
+          "output_tokens": 1942,
+          "llm_seconds": 129.88898403299999,
+          "verifier_seconds": 148.87492008499885,
+          "total_seconds": 279.7128660170001
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 11911,
+          "output_tokens": 2868,
+          "llm_seconds": 197.468754256,
+          "verifier_seconds": 223.35620674899837,
+          "total_seconds": 421.7812425210004
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": 4246,
+      "output_tokens": 1016,
+      "llm_seconds": 72.641257676,
+      "verifier_seconds": 58.32768183499957,
+      "total_seconds": 131.62951687699933
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": true,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 72.641257676,
+          "verifier_seconds": 58.32768183499957,
+          "total_seconds": 131.62842415900013
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 72.641257676,
+          "verifier_seconds": 58.32768183499957,
+          "total_seconds": 131.62842415900013
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 72.641257676,
+          "verifier_seconds": 58.32768183499957,
+          "total_seconds": 131.62842415900013
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 553,
+      "llm_seconds": 36.691780345,
+      "verifier_seconds": 37.33619274099965,
+      "total_seconds": 74.47447358800036
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 36.691780345,
+          "verifier_seconds": 37.33619274099965,
+          "total_seconds": 74.47328329900029
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 36.691780345,
+          "verifier_seconds": 37.33619274099965,
+          "total_seconds": 74.47328329900029
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 36.691780345,
+          "verifier_seconds": 37.33619274099965,
+          "total_seconds": 74.47328329900029
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 11911,
+      "output_tokens": 2868,
+      "llm_seconds": 224.067011314,
+      "verifier_seconds": 232.0697997670004,
+      "total_seconds": 457.2950525490005
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1016,
+          "llm_seconds": 74.79533900000001,
+          "verifier_seconds": 76.21590211899911,
+          "total_seconds": 151.77904609400048
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7813,
+          "output_tokens": 1942,
+          "llm_seconds": 148.66690961100002,
+          "verifier_seconds": 153.50978121499975,
+          "total_seconds": 303.3265733340004
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 11911,
+          "output_tokens": 2868,
+          "llm_seconds": 224.067011314,
+          "verifier_seconds": 232.0697997670004,
+          "total_seconds": 457.2936765410004
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_01",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": 4246,
+      "output_tokens": 1016,
+      "llm_seconds": 89.90555405,
+      "verifier_seconds": 58.311401142998875,
+      "total_seconds": 149.05630296100026
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": true,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 89.90555405,
+          "verifier_seconds": 58.311401142998875,
+          "total_seconds": 149.05505791199994
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 89.90555405,
+          "verifier_seconds": 58.311401142998875,
+          "total_seconds": 149.05505791199994
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4246,
+          "output_tokens": 1016,
+          "llm_seconds": 89.90555405,
+          "verifier_seconds": 58.311401142998875,
+          "total_seconds": 149.05505791199994
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 553,
+      "llm_seconds": 47.387775819,
+      "verifier_seconds": 32.15529754599993,
+      "total_seconds": 79.92986030199972
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 47.387775819,
+          "verifier_seconds": 32.15529754599993,
+          "total_seconds": 79.92852454900003
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 47.387775819,
+          "verifier_seconds": 32.15529754599993,
+          "total_seconds": 79.92852454900003
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 47.387775819,
+          "verifier_seconds": 32.15529754599993,
+          "total_seconds": 79.92852454900003
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12271,
+      "output_tokens": 3318,
+      "llm_seconds": 263.811698783,
+      "verifier_seconds": 183.95253086499906,
+      "total_seconds": 448.58887025999957
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1106,
+          "llm_seconds": 95.207814086,
+          "verifier_seconds": 61.83186351399945,
+          "total_seconds": 157.84148010900026
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7993,
+          "output_tokens": 2212,
+          "llm_seconds": 180.43407280600002,
+          "verifier_seconds": 123.01199542099948,
+          "total_seconds": 304.2625705069995
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12271,
+          "output_tokens": 3318,
+          "llm_seconds": 263.811698783,
+          "verifier_seconds": 183.95253086499906,
+          "total_seconds": 448.5876322409995
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 14906,
+      "output_tokens": 3318,
+      "llm_seconds": 272.896073483,
+      "verifier_seconds": 184.23270465800124,
+      "total_seconds": 459.4480217179989
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4242,
+          "output_tokens": 1106,
+          "llm_seconds": 86.601371816,
+          "verifier_seconds": 61.72654149299888,
+          "total_seconds": 149.06003145700015
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 9574,
+          "output_tokens": 2212,
+          "llm_seconds": 179.446655561,
+          "verifier_seconds": 123.55251488199974,
+          "total_seconds": 304.56803964699975
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 14906,
+          "output_tokens": 3318,
+          "llm_seconds": 272.896073483,
+          "verifier_seconds": 184.23270465800124,
+          "total_seconds": 459.4468690119993
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 553,
+      "llm_seconds": 35.299159568,
+      "verifier_seconds": 29.982788907000213,
+      "total_seconds": 65.60148504900098
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 35.299159568,
+          "verifier_seconds": 29.982788907000213,
+          "total_seconds": 65.600331560001
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 35.299159568,
+          "verifier_seconds": 29.982788907000213,
+          "total_seconds": 65.600331560001
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 35.299159568,
+          "verifier_seconds": 29.982788907000213,
+          "total_seconds": 65.600331560001
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12271,
+      "output_tokens": 3318,
+      "llm_seconds": 220.51802955699998,
+      "verifier_seconds": 181.3517548609998,
+      "total_seconds": 402.5243381780001
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1106,
+          "llm_seconds": 71.81109515899999,
+          "verifier_seconds": 60.39213001200005,
+          "total_seconds": 132.8438257980015
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7993,
+          "output_tokens": 2212,
+          "llm_seconds": 145.977022138,
+          "verifier_seconds": 120.98495376400024,
+          "total_seconds": 267.6089558640015
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12271,
+          "output_tokens": 3318,
+          "llm_seconds": 220.51802955699998,
+          "verifier_seconds": 181.3517548609998,
+          "total_seconds": 402.5231830190005
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 14906,
+      "output_tokens": 3318,
+      "llm_seconds": 234.73481074100002,
+      "verifier_seconds": 180.34873798799708,
+      "total_seconds": 417.01846321300036
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4242,
+          "output_tokens": 1106,
+          "llm_seconds": 75.00665918300001,
+          "verifier_seconds": 60.25294914499864,
+          "total_seconds": 135.8942842530014
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 9574,
+          "output_tokens": 2212,
+          "llm_seconds": 154.903405534,
+          "verifier_seconds": 120.20719414899759,
+          "total_seconds": 276.39038762400014
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 14906,
+          "output_tokens": 3318,
+          "llm_seconds": 234.73481074100002,
+          "verifier_seconds": 180.34873798799708,
+          "total_seconds": 417.0172609520014
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "B1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1576,
+      "output_tokens": 553,
+      "llm_seconds": 34.562625466,
+      "verifier_seconds": 30.095788167000137,
+      "total_seconds": 64.97401721199822
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.562625466,
+          "verifier_seconds": 30.095788167000137,
+          "total_seconds": 64.97278685399942
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.562625466,
+          "verifier_seconds": 30.095788167000137,
+          "total_seconds": 64.97278685399942
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1576,
+          "output_tokens": 553,
+          "llm_seconds": 34.562625466,
+          "verifier_seconds": 30.095788167000137,
+          "total_seconds": 64.97278685399942
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12271,
+      "output_tokens": 3318,
+      "llm_seconds": 219.67382224,
+      "verifier_seconds": 181.11127030599891,
+      "total_seconds": 401.4295711899995
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3715,
+          "output_tokens": 1106,
+          "llm_seconds": 72.39953317300001,
+          "verifier_seconds": 60.36277645000155,
+          "total_seconds": 133.39295482600028
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 7993,
+          "output_tokens": 2212,
+          "llm_seconds": 146.06137406,
+          "verifier_seconds": 120.51527917100066,
+          "total_seconds": 267.2135925069997
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12271,
+          "output_tokens": 3318,
+          "llm_seconds": 219.67382224,
+          "verifier_seconds": 181.11127030599891,
+          "total_seconds": 401.4284585389996
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_static_02",
+    "task_group": "static",
+    "method": "A2",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 14906,
+      "output_tokens": 3318,
+      "llm_seconds": 234.70309040900003,
+      "verifier_seconds": 181.64828734599905,
+      "total_seconds": 418.2634354839993
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4242,
+          "output_tokens": 1106,
+          "llm_seconds": 74.935763941,
+          "verifier_seconds": 60.32455318199936,
+          "total_seconds": 135.8885133120002
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 9574,
+          "output_tokens": 2212,
+          "llm_seconds": 154.827822117,
+          "verifier_seconds": 120.99981891399875,
+          "total_seconds": 277.0922443979998
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 14906,
+          "output_tokens": 3318,
+          "llm_seconds": 234.70309040900003,
+          "verifier_seconds": 181.64828734599905,
+          "total_seconds": 418.2622622380004
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 39.069486119,
+      "verifier_seconds": 73.02753670899983,
+      "total_seconds": 112.41473364500052
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 39.069486119,
+          "verifier_seconds": 73.02753670899983,
+          "total_seconds": 112.41212090800036
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 39.069486119,
+          "verifier_seconds": 73.02753670899983,
+          "total_seconds": 112.41212090800036
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 39.069486119,
+          "verifier_seconds": 73.02753670899983,
+          "total_seconds": 112.41212090800036
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.717329901,
+      "verifier_seconds": 67.87969870699999,
+      "total_seconds": 105.91546444500091
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717329901,
+          "verifier_seconds": 67.87969870699999,
+          "total_seconds": 105.91295220600114
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717329901,
+          "verifier_seconds": 67.87969870699999,
+          "total_seconds": 105.91295220600114
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717329901,
+          "verifier_seconds": 67.87969870699999,
+          "total_seconds": 105.91295220600114
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.713688321,
+      "verifier_seconds": 67.68022065500008,
+      "total_seconds": 105.71240202700028
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.713688321,
+          "verifier_seconds": 67.68022065500008,
+          "total_seconds": 105.70989239200026
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.713688321,
+          "verifier_seconds": 67.68022065500008,
+          "total_seconds": 105.70989239200026
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.713688321,
+          "verifier_seconds": 67.68022065500008,
+          "total_seconds": 105.70989239200026
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.725161247,
+      "verifier_seconds": 67.79250666100052,
+      "total_seconds": 105.83536992399968
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.725161247,
+          "verifier_seconds": 67.79250666100052,
+          "total_seconds": 105.83280769799967
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.725161247,
+          "verifier_seconds": 67.79250666100052,
+          "total_seconds": 105.83280769799967
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.725161247,
+          "verifier_seconds": 67.79250666100052,
+          "total_seconds": 105.83280769799967
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.787870119,
+      "verifier_seconds": 67.75870417899932,
+      "total_seconds": 105.8662609109997
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.787870119,
+          "verifier_seconds": 67.75870417899932,
+          "total_seconds": 105.8636916609994
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.787870119,
+          "verifier_seconds": 67.75870417899932,
+          "total_seconds": 105.8636916609994
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.787870119,
+          "verifier_seconds": 67.75870417899932,
+          "total_seconds": 105.8636916609994
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.71200937,
+      "verifier_seconds": 62.36759462000009,
+      "total_seconds": 100.39628154000093
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.71200937,
+          "verifier_seconds": 62.36759462000009,
+          "total_seconds": 100.39378815000055
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.71200937,
+          "verifier_seconds": 62.36759462000009,
+          "total_seconds": 100.39378815000055
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.71200937,
+          "verifier_seconds": 62.36759462000009,
+          "total_seconds": 100.39378815000055
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.717625619,
+      "verifier_seconds": 67.36213435100035,
+      "total_seconds": 105.39799255700018
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717625619,
+          "verifier_seconds": 67.36213435100035,
+          "total_seconds": 105.39549572899887
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717625619,
+          "verifier_seconds": 67.36213435100035,
+          "total_seconds": 105.39549572899887
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.717625619,
+          "verifier_seconds": 67.36213435100035,
+          "total_seconds": 105.39549572899887
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.700245064,
+      "verifier_seconds": 67.49139750699942,
+      "total_seconds": 105.51460732799933
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.700245064,
+          "verifier_seconds": 67.49139750699942,
+          "total_seconds": 105.51210517199979
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.700245064,
+          "verifier_seconds": 67.49139750699942,
+          "total_seconds": 105.51210517199979
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.700245064,
+          "verifier_seconds": 67.49139750699942,
+          "total_seconds": 105.51210517199979
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1627,
+      "output_tokens": 601,
+      "llm_seconds": 37.711885205,
+      "verifier_seconds": 62.34768392499973,
+      "total_seconds": 100.37750153700108
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.711885205,
+          "verifier_seconds": 62.34768392499973,
+          "total_seconds": 100.37477071499961
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.711885205,
+          "verifier_seconds": 62.34768392499973,
+          "total_seconds": 100.37477071499961
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1627,
+          "output_tokens": 601,
+          "llm_seconds": 37.711885205,
+          "verifier_seconds": 62.34768392499973,
+          "total_seconds": 100.37477071499961
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 38.827709441,
+      "verifier_seconds": 67.56429802800085,
+      "total_seconds": 106.7160568140007
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.827709441,
+          "verifier_seconds": 67.56429802800085,
+          "total_seconds": 106.71351439400132
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.827709441,
+          "verifier_seconds": 67.56429802800085,
+          "total_seconds": 106.71351439400132
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.827709441,
+          "verifier_seconds": 67.56429802800085,
+          "total_seconds": 106.71351439400132
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 37.671409494,
+      "verifier_seconds": 67.4801026210007,
+      "total_seconds": 105.47067343399976
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.671409494,
+          "verifier_seconds": 67.4801026210007,
+          "total_seconds": 105.46812384400073
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.671409494,
+          "verifier_seconds": 67.4801026210007,
+          "total_seconds": 105.46812384400073
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.671409494,
+          "verifier_seconds": 67.4801026210007,
+          "total_seconds": 105.46812384400073
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 38.076479405,
+      "verifier_seconds": 67.80918540299899,
+      "total_seconds": 106.2046477870008
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.076479405,
+          "verifier_seconds": 67.80918540299899,
+          "total_seconds": 106.20142608999959
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.076479405,
+          "verifier_seconds": 67.80918540299899,
+          "total_seconds": 106.20142608999959
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.076479405,
+          "verifier_seconds": 67.80918540299899,
+          "total_seconds": 106.20142608999959
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 42.412785944,
+      "verifier_seconds": 68.16055453499939,
+      "total_seconds": 110.95437221800057
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 42.412785944,
+          "verifier_seconds": 68.16055453499939,
+          "total_seconds": 110.95197518200075
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 42.412785944,
+          "verifier_seconds": 68.16055453499939,
+          "total_seconds": 110.95197518200075
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 42.412785944,
+          "verifier_seconds": 68.16055453499939,
+          "total_seconds": 110.95197518200075
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 38.441030797,
+      "verifier_seconds": 62.348568830999284,
+      "total_seconds": 101.10848868999892
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.441030797,
+          "verifier_seconds": 62.348568830999284,
+          "total_seconds": 101.10589963599887
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.441030797,
+          "verifier_seconds": 62.348568830999284,
+          "total_seconds": 101.10589963599887
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.441030797,
+          "verifier_seconds": 62.348568830999284,
+          "total_seconds": 101.10589963599887
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 38.435895635,
+      "verifier_seconds": 67.92325240599894,
+      "total_seconds": 106.68227181700058
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.435895635,
+          "verifier_seconds": 67.92325240599894,
+          "total_seconds": 106.67975018600009
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.435895635,
+          "verifier_seconds": 67.92325240599894,
+          "total_seconds": 106.67975018600009
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 38.435895635,
+          "verifier_seconds": 67.92325240599894,
+          "total_seconds": 106.67975018600009
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "B1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 37.702663568,
+      "verifier_seconds": 67.7085496260006,
+      "total_seconds": 105.72776850500122
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.702663568,
+          "verifier_seconds": 67.7085496260006,
+          "total_seconds": 105.72526187699987
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.702663568,
+          "verifier_seconds": 67.7085496260006,
+          "total_seconds": 105.72526187699987
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.702663568,
+          "verifier_seconds": 67.7085496260006,
+          "total_seconds": 105.72526187699987
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 37.703075854,
+      "verifier_seconds": 62.47528189900004,
+      "total_seconds": 100.50035202599975
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.703075854,
+          "verifier_seconds": 62.47528189900004,
+          "total_seconds": 100.49786801600021
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.703075854,
+          "verifier_seconds": 62.47528189900004,
+          "total_seconds": 100.49786801600021
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.703075854,
+          "verifier_seconds": 62.47528189900004,
+          "total_seconds": 100.49786801600021
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ospf_02",
+    "task_group": "ospf",
+    "method": "A2",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1613,
+      "output_tokens": 601,
+      "llm_seconds": 37.676032263,
+      "verifier_seconds": 67.90113858499899,
+      "total_seconds": 105.89732709700002
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.676032263,
+          "verifier_seconds": 67.90113858499899,
+          "total_seconds": 105.89474119999977
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.676032263,
+          "verifier_seconds": 67.90113858499899,
+          "total_seconds": 105.89474119999977
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1613,
+          "output_tokens": 601,
+          "llm_seconds": 37.676032263,
+          "verifier_seconds": 67.90113858499899,
+          "total_seconds": 105.89474119999977
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2199,
+      "output_tokens": 3072,
+      "llm_seconds": 263.817024021,
+      "verifier_seconds": 0.0,
+      "total_seconds": 264.138673256999
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 3072,
+          "llm_seconds": 263.817024021,
+          "verifier_seconds": 0.0,
+          "total_seconds": 264.13854676399933
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 3072,
+          "llm_seconds": 263.817024021,
+          "verifier_seconds": 0.0,
+          "total_seconds": 264.13854676399933
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 3072,
+          "llm_seconds": 263.817024021,
+          "verifier_seconds": 0.0,
+          "total_seconds": 264.13854676399933
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 0,
+    "status": "environment_error",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 0.0,
+      "total_seconds": 550.0701221159998
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "environment_error",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 550.0697639070004
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 550.0697639070004
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 550.0697639070004
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 0,
+    "status": "environment_error",
+    "repair_count": 3,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 102.66850172799786,
+      "total_seconds": 1063.1208695910009
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7379,
+          "output_tokens": 4492,
+          "llm_seconds": 466.0297634,
+          "verifier_seconds": 5.68640885899913,
+          "total_seconds": 472.3856949149995
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "environment_error",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 102.66850172799786,
+          "total_seconds": 1063.1205531020005
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 102.66850172799786,
+          "total_seconds": 1063.1205531020005
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2199,
+      "output_tokens": 2799,
+      "llm_seconds": 232.679783392,
+      "verifier_seconds": 0.0,
+      "total_seconds": 233.00351072400008
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 232.679783392,
+          "verifier_seconds": 0.0,
+          "total_seconds": 233.00338210600057
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 232.679783392,
+          "verifier_seconds": 0.0,
+          "total_seconds": 233.00338210600057
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 232.679783392,
+          "verifier_seconds": 0.0,
+          "total_seconds": 233.00338210600057
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 1,
+    "status": "environment_error",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 0.0,
+      "total_seconds": 549.1715800289985
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "environment_error",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 549.1710080079993
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 549.1710080079993
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 549.1710080079993
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 1,
+    "status": "environment_error",
+    "repair_count": 2,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 97.22224819199982,
+      "total_seconds": 895.2208987140002
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7379,
+          "output_tokens": 4514,
+          "llm_seconds": 494.463664421,
+          "verifier_seconds": 97.22224819199982,
+          "total_seconds": 592.3789808550009
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 97.22224819199982,
+          "total_seconds": 895.2205414359996
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 97.22224819199982,
+          "total_seconds": 895.2205414359996
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2199,
+      "output_tokens": 2799,
+      "llm_seconds": 242.995807308,
+      "verifier_seconds": 0.0,
+      "total_seconds": 243.3272135900006
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 242.995807308,
+          "verifier_seconds": 0.0,
+          "total_seconds": 243.3270723679998
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 242.995807308,
+          "verifier_seconds": 0.0,
+          "total_seconds": 243.3270723679998
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2199,
+          "output_tokens": 2799,
+          "llm_seconds": 242.995807308,
+          "verifier_seconds": 0.0,
+          "total_seconds": 243.3270723679998
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 2,
+    "status": "environment_error",
+    "repair_count": 1,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 0.0,
+      "total_seconds": 546.44691126
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "environment_error",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 546.4466485690009
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 546.4466485690009
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 0.0,
+          "total_seconds": 546.4466485690009
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 2,
+    "status": "environment_error",
+    "repair_count": 3,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 103.0878600879987,
+      "total_seconds": 1085.3467498960017
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7379,
+          "output_tokens": 4492,
+          "llm_seconds": 481.582556729,
+          "verifier_seconds": 5.731810965000477,
+          "total_seconds": 487.979063019
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "environment_error",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 103.0878600879987,
+          "total_seconds": 1085.3463399909997
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 103.0878600879987,
+          "total_seconds": 1085.3463399909997
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2215,
+      "output_tokens": 2298,
+      "llm_seconds": 191.587260337,
+      "verifier_seconds": 0.0,
+      "total_seconds": 191.91177992699886
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2298,
+          "llm_seconds": 191.587260337,
+          "verifier_seconds": 0.0,
+          "total_seconds": 191.9116612339967
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2298,
+          "llm_seconds": 191.587260337,
+          "verifier_seconds": 0.0,
+          "total_seconds": 191.9116612339967
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2298,
+          "llm_seconds": 191.587260337,
+          "verifier_seconds": 0.0,
+          "total_seconds": 191.9116612339967
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 24830,
+      "output_tokens": 13788,
+      "llm_seconds": 1487.1883679420002,
+      "verifier_seconds": 0.0,
+      "total_seconds": 1487.861335053
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 6738,
+          "output_tokens": 4596,
+          "llm_seconds": 460.311504471,
+          "verifier_seconds": 0.0,
+          "total_seconds": 460.9767327830001
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 15784,
+          "output_tokens": 9192,
+          "llm_seconds": 973.639810495,
+          "verifier_seconds": 0.0,
+          "total_seconds": 974.308839531
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 24830,
+          "output_tokens": 13788,
+          "llm_seconds": 1487.1883679420002,
+          "verifier_seconds": 0.0,
+          "total_seconds": 1487.8612267129997
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 0,
+    "status": "environment_error",
+    "repair_count": 3,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 106.92838471999994,
+      "total_seconds": 1008.319494851
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7061,
+          "output_tokens": 4396,
+          "llm_seconds": 392.684835142,
+          "verifier_seconds": 5.587957877000008,
+          "total_seconds": 398.91252650499973
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "environment_error",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 106.92838471999994,
+          "total_seconds": 1008.3192271879998
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 106.92838471999994,
+          "total_seconds": 1008.3192271879998
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2215,
+      "output_tokens": 2449,
+      "llm_seconds": 169.08659969,
+      "verifier_seconds": 0.0,
+      "total_seconds": 169.39506821999976
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 169.08659969,
+          "verifier_seconds": 0.0,
+          "total_seconds": 169.3948732079998
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 169.08659969,
+          "verifier_seconds": 0.0,
+          "total_seconds": 169.3948732079998
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 169.08659969,
+          "verifier_seconds": 0.0,
+          "total_seconds": 169.3948732079998
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 25585,
+      "output_tokens": 14694,
+      "llm_seconds": 1618.53683093,
+      "verifier_seconds": 0.0,
+      "total_seconds": 1619.2151871639999
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 6889,
+          "output_tokens": 4898,
+          "llm_seconds": 455.374887114,
+          "verifier_seconds": 0.0,
+          "total_seconds": 456.0441462029994
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 16237,
+          "output_tokens": 9796,
+          "llm_seconds": 1030.674310291,
+          "verifier_seconds": 0.0,
+          "total_seconds": 1031.3480582909997
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 25585,
+          "output_tokens": 14694,
+          "llm_seconds": 1618.53683093,
+          "verifier_seconds": 0.0,
+          "total_seconds": 1619.2150523609998
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 1,
+    "status": "environment_error",
+    "repair_count": 2,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 99.88327242600008,
+      "total_seconds": 795.2980782510003
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7061,
+          "output_tokens": 4418,
+          "llm_seconds": 393.72428130900005,
+          "verifier_seconds": 99.88327242600008,
+          "total_seconds": 494.2541463130001
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 99.88327242600008,
+          "total_seconds": 795.2899171629997
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 99.88327242600008,
+          "total_seconds": 795.2899171629997
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "B1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 2215,
+      "output_tokens": 2449,
+      "llm_seconds": 167.011314633,
+      "verifier_seconds": 0.0,
+      "total_seconds": 167.3229819930002
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 167.011314633,
+          "verifier_seconds": 0.0,
+          "total_seconds": 167.3228428170005
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 167.011314633,
+          "verifier_seconds": 0.0,
+          "total_seconds": 167.3228428170005
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 2215,
+          "output_tokens": 2449,
+          "llm_seconds": 167.011314633,
+          "verifier_seconds": 0.0,
+          "total_seconds": 167.3228428170005
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 25585,
+      "output_tokens": 14694,
+      "llm_seconds": 1599.7610454730002,
+      "verifier_seconds": 0.0,
+      "total_seconds": 1600.4176911669992
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 6889,
+          "output_tokens": 4898,
+          "llm_seconds": 453.919595988,
+          "verifier_seconds": 0.0,
+          "total_seconds": 454.56000382299953
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 16237,
+          "output_tokens": 9796,
+          "llm_seconds": 1026.975806544,
+          "verifier_seconds": 0.0,
+          "total_seconds": 1027.6209988
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 25585,
+          "output_tokens": 14694,
+          "llm_seconds": 1599.7610454730002,
+          "verifier_seconds": 0.0,
+          "total_seconds": 1600.417563168
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_ebgp_prefix_02",
+    "task_group": "ebgp_prefix",
+    "method": "A2",
+    "repeat": 2,
+    "status": "environment_error",
+    "repair_count": 2,
+    "cumulative": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "llm_seconds": null,
+      "verifier_seconds": 100.10211174899996,
+      "total_seconds": 794.7204896400008
+    },
+    "syntax_initial": "unavailable",
+    "syntax_final": "unavailable",
+    "regression_expected_flows": 0,
+    "regression_final": "not_applicable",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 7061,
+          "output_tokens": 4418,
+          "llm_seconds": 392.927476157,
+          "verifier_seconds": 100.10211174899996,
+          "total_seconds": 493.6671126650008
+        },
+        "regression": "not_applicable"
+      },
+      "3": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 100.10211174899996,
+          "total_seconds": 794.7122151550002
+        },
+        "regression": "not_applicable"
+      },
+      "5": {
+        "status": "unavailable_stopped_early",
+        "last_observed_repair": 2,
+        "cumulative_observed": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "llm_seconds": null,
+          "verifier_seconds": 100.10211174899996,
+          "total_seconds": 794.7122151550002
+        },
+        "regression": "not_applicable"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 25.224343275,
+      "verifier_seconds": 36.27747818399985,
+      "total_seconds": 61.81466141499914
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 25.224343275,
+          "verifier_seconds": 36.27747818399985,
+          "total_seconds": 61.81335926299835
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 25.224343275,
+          "verifier_seconds": 36.27747818399985,
+          "total_seconds": 61.81335926299835
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 25.224343275,
+          "verifier_seconds": 36.27747818399985,
+          "total_seconds": 61.81335926299835
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12901,
+      "output_tokens": 2778,
+      "llm_seconds": 151.24866375,
+      "verifier_seconds": 217.52200712600097,
+      "total_seconds": 369.406842458
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3985,
+          "output_tokens": 926,
+          "llm_seconds": 49.200465752,
+          "verifier_seconds": 72.6321206270004,
+          "total_seconds": 122.45388078699943
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 8443,
+          "output_tokens": 1852,
+          "llm_seconds": 100.189839252,
+          "verifier_seconds": 145.10923671700039,
+          "total_seconds": 245.92715352300002
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12901,
+          "output_tokens": 2778,
+          "llm_seconds": 151.24866375,
+          "verifier_seconds": 217.52200712600097,
+          "total_seconds": 369.4054980309993
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 0,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 15612,
+      "output_tokens": 2862,
+      "llm_seconds": 172.788815896,
+      "verifier_seconds": 218.33052579099785,
+      "total_seconds": 393.0106570609987
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4516,
+          "output_tokens": 954,
+          "llm_seconds": 54.257093393000005,
+          "verifier_seconds": 72.7530272619988,
+          "total_seconds": 127.63743451099981
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 10064,
+          "output_tokens": 1908,
+          "llm_seconds": 113.496007494,
+          "verifier_seconds": 145.46116875499865,
+          "total_seconds": 260.21499719299936
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 15612,
+          "output_tokens": 2862,
+          "llm_seconds": 172.788815896,
+          "verifier_seconds": 218.33052579099785,
+          "total_seconds": 393.0093319569987
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.494491458,
+      "verifier_seconds": 36.36647155799983,
+      "total_seconds": 60.173524629000894
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.494491458,
+          "verifier_seconds": 36.36647155799983,
+          "total_seconds": 60.17221505500129
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.494491458,
+          "verifier_seconds": 36.36647155799983,
+          "total_seconds": 60.17221505500129
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.494491458,
+          "verifier_seconds": 36.36647155799983,
+          "total_seconds": 60.17221505500129
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12901,
+      "output_tokens": 2778,
+      "llm_seconds": 151.07556712000002,
+      "verifier_seconds": 218.1188796419974,
+      "total_seconds": 369.83707084600064
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3985,
+          "output_tokens": 926,
+          "llm_seconds": 49.131270063,
+          "verifier_seconds": 72.5409133539979,
+          "total_seconds": 122.29997049300073
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 8443,
+          "output_tokens": 1852,
+          "llm_seconds": 100.060977218,
+          "verifier_seconds": 145.0052992039964,
+          "total_seconds": 245.70070965800005
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12901,
+          "output_tokens": 2778,
+          "llm_seconds": 151.07556712000002,
+          "verifier_seconds": 218.1188796419974,
+          "total_seconds": 369.8357760710005
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 1,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 15612,
+      "output_tokens": 2862,
+      "llm_seconds": 172.949251242,
+      "verifier_seconds": 218.81237541200244,
+      "total_seconds": 393.65770692799924
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4516,
+          "output_tokens": 954,
+          "llm_seconds": 54.334146211000004,
+          "verifier_seconds": 72.7669434620002,
+          "total_seconds": 127.73321665200092
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 10064,
+          "output_tokens": 1908,
+          "llm_seconds": 113.632864801,
+          "verifier_seconds": 145.78984564900202,
+          "total_seconds": 260.68075638200025
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 15612,
+          "output_tokens": 2862,
+          "llm_seconds": 172.949251242,
+          "verifier_seconds": 218.81237541200244,
+          "total_seconds": 393.65637119200073
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.486923386,
+      "verifier_seconds": 36.48937624300015,
+      "total_seconds": 60.29085827000017
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486923386,
+          "verifier_seconds": 36.48937624300015,
+          "total_seconds": 60.28952495700105
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486923386,
+          "verifier_seconds": 36.48937624300015,
+          "total_seconds": 60.28952495700105
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486923386,
+          "verifier_seconds": 36.48937624300015,
+          "total_seconds": 60.28952495700105
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 12901,
+      "output_tokens": 2778,
+      "llm_seconds": 150.981605249,
+      "verifier_seconds": 219.07717576600044,
+      "total_seconds": 370.69363687799887
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 3985,
+          "output_tokens": 926,
+          "llm_seconds": 49.135975933,
+          "verifier_seconds": 72.92791602699981,
+          "total_seconds": 122.6842819479989
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 8443,
+          "output_tokens": 1852,
+          "llm_seconds": 100.062160717,
+          "verifier_seconds": 145.9166265240001,
+          "total_seconds": 246.60578700400038
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 12901,
+          "output_tokens": 2778,
+          "llm_seconds": 150.981605249,
+          "verifier_seconds": 219.07717576600044,
+          "total_seconds": 370.6923056169999
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 2,
+    "status": "fail",
+    "repair_count": 5,
+    "cumulative": {
+      "input_tokens": 15612,
+      "output_tokens": 2862,
+      "llm_seconds": 172.634356247,
+      "verifier_seconds": 218.57530273199882,
+      "total_seconds": 393.1075029429994
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": true,
+    "milestones": {
+      "1": {
+        "status": "fail",
+        "last_observed_repair": 1,
+        "cumulative_observed": {
+          "input_tokens": 4516,
+          "output_tokens": 954,
+          "llm_seconds": 54.224519433,
+          "verifier_seconds": 72.93421235099959,
+          "total_seconds": 127.78092192700024
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "fail",
+        "last_observed_repair": 3,
+        "cumulative_observed": {
+          "input_tokens": 10064,
+          "output_tokens": 1908,
+          "llm_seconds": 113.450670436,
+          "verifier_seconds": 145.8829373789995,
+          "total_seconds": 260.5953409390004
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "fail",
+        "last_observed_repair": 5,
+        "cumulative_observed": {
+          "input_tokens": 15612,
+          "output_tokens": 2862,
+          "llm_seconds": 172.634356247,
+          "verifier_seconds": 218.57530273199882,
+          "total_seconds": 393.1061230899995
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 24.837347635,
+      "verifier_seconds": 25.683560469999065,
+      "total_seconds": 50.83290558999943
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 24.837347635,
+          "verifier_seconds": 25.683560469999065,
+          "total_seconds": 50.83162022399847
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 24.837347635,
+          "verifier_seconds": 25.683560469999065,
+          "total_seconds": 50.83162022399847
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 24.837347635,
+          "verifier_seconds": 25.683560469999065,
+          "total_seconds": 50.83162022399847
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.488996451,
+      "verifier_seconds": 25.592330899000444,
+      "total_seconds": 49.39049438500115
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.488996451,
+          "verifier_seconds": 25.592330899000444,
+          "total_seconds": 49.3892401560006
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.488996451,
+          "verifier_seconds": 25.592330899000444,
+          "total_seconds": 49.3892401560006
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.488996451,
+          "verifier_seconds": 25.592330899000444,
+          "total_seconds": 49.3892401560006
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 0,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.49045005,
+      "verifier_seconds": 25.501281558999835,
+      "total_seconds": 49.30231588300012
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49045005,
+          "verifier_seconds": 25.501281558999835,
+          "total_seconds": 49.30106924500069
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49045005,
+          "verifier_seconds": 25.501281558999835,
+          "total_seconds": 49.30106924500069
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49045005,
+          "verifier_seconds": 25.501281558999835,
+          "total_seconds": 49.30106924500069
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.500708242,
+      "verifier_seconds": 25.594343596001636,
+      "total_seconds": 49.40582686699963
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.500708242,
+          "verifier_seconds": 25.594343596001636,
+          "total_seconds": 49.40457016599976
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.500708242,
+          "verifier_seconds": 25.594343596001636,
+          "total_seconds": 49.40457016599976
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.500708242,
+          "verifier_seconds": 25.594343596001636,
+          "total_seconds": 49.40457016599976
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.523050414,
+      "verifier_seconds": 25.924812646000646,
+      "total_seconds": 49.759284502999435
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.523050414,
+          "verifier_seconds": 25.924812646000646,
+          "total_seconds": 49.75807758699921
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.523050414,
+          "verifier_seconds": 25.924812646000646,
+          "total_seconds": 49.75807758699921
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.523050414,
+          "verifier_seconds": 25.924812646000646,
+          "total_seconds": 49.75807758699921
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 1,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.486694525,
+      "verifier_seconds": 25.48566217900043,
+      "total_seconds": 49.283414309000364
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486694525,
+          "verifier_seconds": 25.48566217900043,
+          "total_seconds": 49.282182123000894
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486694525,
+          "verifier_seconds": 25.48566217900043,
+          "total_seconds": 49.282182123000894
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.486694525,
+          "verifier_seconds": 25.48566217900043,
+          "total_seconds": 49.282182123000894
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "B1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.49496858,
+      "verifier_seconds": 25.693850393001412,
+      "total_seconds": 49.49915453500034
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49496858,
+          "verifier_seconds": 25.693850393001412,
+          "total_seconds": 49.49791428900062
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49496858,
+          "verifier_seconds": 25.693850393001412,
+          "total_seconds": 49.49791428900062
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.49496858,
+          "verifier_seconds": 25.693850393001412,
+          "total_seconds": 49.49791428900062
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A1",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.475236087,
+      "verifier_seconds": 25.541871966001054,
+      "total_seconds": 49.32339361399863
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.475236087,
+          "verifier_seconds": 25.541871966001054,
+          "total_seconds": 49.32212322699888
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.475236087,
+          "verifier_seconds": 25.541871966001054,
+          "total_seconds": 49.32212322699888
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.475236087,
+          "verifier_seconds": 25.541871966001054,
+          "total_seconds": 49.32212322699888
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  },
+  {
+    "case_id": "dev_path_regression_02",
+    "task_group": "path_regression",
+    "method": "A2",
+    "repeat": 2,
+    "status": "pass",
+    "repair_count": 0,
+    "cumulative": {
+      "input_tokens": 1756,
+      "output_tokens": 463,
+      "llm_seconds": 23.481005144,
+      "verifier_seconds": 25.50780548200055,
+      "total_seconds": 49.30413728299936
+    },
+    "syntax_initial": "pass",
+    "syntax_final": "pass",
+    "regression_expected_flows": 2,
+    "regression_final": "preserved_lab",
+    "repair_success": false,
+    "initial_failed": false,
+    "milestones": {
+      "1": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.481005144,
+          "verifier_seconds": 25.50780548200055,
+          "total_seconds": 49.30289305899896
+        },
+        "regression": "preserved_lab"
+      },
+      "3": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.481005144,
+          "verifier_seconds": 25.50780548200055,
+          "total_seconds": 49.30289305899896
+        },
+        "regression": "preserved_lab"
+      },
+      "5": {
+        "status": "pass",
+        "last_observed_repair": 0,
+        "cumulative_observed": {
+          "input_tokens": 1756,
+          "output_tokens": 463,
+          "llm_seconds": 23.481005144,
+          "verifier_seconds": 25.50780548200055,
+          "total_seconds": 49.30289305899896
+        },
+        "regression": "preserved_lab"
+      }
+    }
+  }
+]

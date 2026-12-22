@@ -1,0 +1,50 @@
+Generate complete FRRouting 10.7.1 BGP configs for every router as the required
+JSON configs object. Preserve all base interfaces and addresses. Hosts remain
+outside FRR. Use only public intent, topology, base configs and fixed_asns.
+
+PUBLIC FACTS: For router X, use fixed_asns[X], and copy every row of
+inter_as_physical_peers[X] exactly for neighbor_address and remote_as.
+Only originate the networks listed in directly_connected_host_lans[X].
+If that list is empty, write no network statements. BGP propagates learned
+remote LANs; do not add remote network statements or static routes.
+
+POLICY: Incoming routes must be accepted with route-map ACCEPT permit 10 and
+NO match clause. For outbound, use route-map SEND. If the actual intent does
+not explicitly forbid any prefix export, SEND has only permit 20 with no match.
+Do not invent restrictions based on which router a LAN is attached to.
+
+If the intent explicitly forbids exporting a named host LAN, find that host's
+network in directly_connected_host_lans. Use exactly that forbidden network
+on every router. A BLOCKED prefix-list PERMITS matching that forbidden prefix;
+SEND deny 10 then rejects the matched route. SEND permit 20 accepts all other
+routes. This is a route-map DENY decision, not an inbound filter.
+
+Generic FRR syntax for an export ban (placeholders come from public intent):
+ip prefix-list BLOCKED seq 10 permit <forbidden-LAN-network>/<prefix-length>
+route-map ACCEPT permit 10
+exit
+route-map SEND deny 10
+ match ip address prefix-list BLOCKED
+exit
+route-map SEND permit 20
+exit
+
+Without an explicit export ban, omit BLOCKED and SEND deny 10 entirely; keep
+ACCEPT permit 10 and SEND permit 20, both without match clauses.
+
+Define the route-maps before router bgp <local-ASN>. Inside router bgp, add
+neighbor <neighbor_address> remote-as <remote_as> for each physical peer.
+Inside address-family ipv4 unicast, put each local host LAN network statement,
+and for every peer put these three lines:
+ neighbor <neighbor_address> activate
+ neighbor <neighbor_address> route-map ACCEPT in
+ neighbor <neighbor_address> route-map SEND out
+Close with exit-address-family and exit. Attach the same outbound restriction
+on the forbidden LAN origin router too. Every named route-map must be defined.
+
+Use ONLY the commands above plus base interface commands and optionally
+bgp router-id. Omit optional MED knobs, deterministic-med, redistribution,
+peer-groups, VRFs, address-family ipv6 and all unrelated BGP features.
+Return full configs for all routers. Preserve every permitted LAN, especially
+hosts named as required source/destination. When feedback reports errors,
+correct the configs to satisfy the original intent and all checks.

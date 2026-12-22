@@ -1,0 +1,69 @@
+{
+  "case_id": "evaluation_static_03",
+  "split": "evaluation",
+  "task_group": "static",
+  "topology": "../../../../topologies/triangle3.json",
+  "intent_vi": "Yêu cầu kết nối H3 (192.168.3.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H3 → R3 → R1 → R2 → H2. Yêu cầu kết nối H2 (192.168.2.10) tới H3 (192.168.3.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R1 → R3 → H3. Chỉ dùng static; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến.",
+  "specification": {
+    "schema_version": 2,
+    "case_id": "evaluation_static_03",
+    "allowed_protocols": [
+      "static"
+    ],
+    "traffic": [
+      {
+        "source": {
+          "node": "H3",
+          "interface": "eth0",
+          "ip": "192.168.3.10"
+        },
+        "destination": {
+          "node": "H2",
+          "interface": "eth0",
+          "ip": "192.168.2.10"
+        },
+        "reachability": true,
+        "required_path": [
+          "H3",
+          "R3",
+          "R1",
+          "R2",
+          "H2"
+        ],
+        "direction": "forward",
+        "ecmp": "all_paths"
+      },
+      {
+        "source": {
+          "node": "H2",
+          "interface": "eth0",
+          "ip": "192.168.2.10"
+        },
+        "destination": {
+          "node": "H3",
+          "interface": "eth0",
+          "ip": "192.168.3.10"
+        },
+        "reachability": true,
+        "required_path": [
+          "H2",
+          "R2",
+          "R1",
+          "R3",
+          "H3"
+        ],
+        "direction": "forward",
+        "ecmp": "all_paths"
+      }
+    ],
+    "protocol_requirements": [],
+    "mutable": [
+      "routing"
+    ],
+    "fixed": [
+      "interface_addressing",
+      "host_gateway"
+    ],
+    "source": "operator-authored scenario table, independent of model outputs"
+  }
+}

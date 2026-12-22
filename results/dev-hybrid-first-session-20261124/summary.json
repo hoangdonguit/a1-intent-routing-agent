@@ -1,0 +1,67 @@
+{
+  "completed": 2,
+  "planned": 72,
+  "pass": 2,
+  "fail": 0,
+  "environment_error": 0,
+  "repair_successes": 0,
+  "initial_passes": 2,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/session-1795482811384109115"
+  },
+  "same_initial_request_verified": true,
+  "records": [
+    {
+      "trajectory": "dev_static_01--B1--0",
+      "terminal": "initial_pass",
+      "round": 0,
+      "status": "pass",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "candidate_hash": "66926b9f8099ec7ba3ba731412cac08af983f1b9c285d4011e71fc4a65208329",
+      "metrics": {
+        "input_tokens": 1107,
+        "output_tokens": 408,
+        "api_total_seconds": 55.623979536,
+        "api_load_seconds": 4.675455989,
+        "api_prompt_eval_seconds": 2.205985,
+        "api_eval_seconds": 48.737497
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--B1--0/round-0/result.json",
+      "result_sha256": "e01c4247b752cfc3b823aae31bdd0ba0b18b16c4ca672c6fed15f25b71fb8ef3"
+    },
+    {
+      "trajectory": "dev_static_01--A1--0",
+      "terminal": "initial_pass",
+      "round": 0,
+      "status": "pass",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "candidate_hash": "66926b9f8099ec7ba3ba731412cac08af983f1b9c285d4011e71fc4a65208329",
+      "metrics": {
+        "input_tokens": 1107,
+        "output_tokens": 408,
+        "api_total_seconds": 49.19910173,
+        "api_load_seconds": 0.000875933,
+        "api_prompt_eval_seconds": 0.145848,
+        "api_eval_seconds": 49.047983
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--A1--0/round-0/result.json",
+      "result_sha256": "18d73b644a0a92333301ef598105f4f9b0a47e1b7e9820cdd5b634b22e805223"
+    }
+  ],
+  "scope": "One static case, repeat0 B1/A1 only; no BGP or comparative efficacy conclusion; primary unchanged"
+}

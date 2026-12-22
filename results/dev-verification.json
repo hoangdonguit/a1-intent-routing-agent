@@ -1,0 +1,87 @@
+{
+  "recorded_at": "2026-11-10T14:26:27.248511+07:00",
+  "suite": "runs/verifiers/20261110T142207-982267+0700",
+  "all_assertions_pass": true,
+  "coverage": [
+    "syntax",
+    "lab"
+  ],
+  "batfish": "not_implemented",
+  "entries": [
+    {
+      "case_id": "dev_static_01",
+      "variant": "reference",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/00-dev_static_01-reference/result.json"
+    },
+    {
+      "case_id": "dev_ospf_01",
+      "variant": "reference",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/01-dev_ospf_01-reference/result.json"
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "variant": "base_regression",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/02-dev_path_regression_01-base_regression/result.json"
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "variant": "reference",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/03-dev_path_regression_01-reference/result.json"
+    },
+    {
+      "case_id": "dev_static_01",
+      "variant": "syntax",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/04-dev_static_01-syntax/result.json"
+    },
+    {
+      "case_id": "dev_static_01",
+      "variant": "missing_route",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/05-dev_static_01-missing_route/result.json"
+    },
+    {
+      "case_id": "dev_static_01",
+      "variant": "wrong_path",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/06-dev_static_01-wrong_path/result.json"
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "variant": "regression",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/07-dev_path_regression_01-regression/result.json"
+    },
+    {
+      "case_id": "dev_static_01",
+      "variant": "ecmp",
+      "expected": "environment_error",
+      "observed": "environment_error",
+      "assertion_pass": true,
+      "result": "runs/verifiers/20261110T142207-982267+0700/08-dev_static_01-ecmp/result.json"
+    }
+  ],
+  "unit_tests": 24,
+  "integration_artifact_audits": 3,
+  "restored_static_base": "runs/triangle3/evidence/20261110T142611-886937+0700-post-verification-reset"
+}

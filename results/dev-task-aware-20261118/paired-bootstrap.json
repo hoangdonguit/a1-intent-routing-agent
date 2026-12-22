@@ -1,0 +1,42 @@
+[
+  {
+    "comparison": "A1-B1",
+    "input_mode": "vietnamese",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 8,
+      "paired_trials": 23,
+      "environment_or_unsupported_trials": 1
+    },
+    "better": 0,
+    "equal": 8,
+    "worse": 0
+  },
+  {
+    "comparison": "A2-B1",
+    "input_mode": "vietnamese",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 7,
+      "paired_trials": 21,
+      "environment_or_unsupported_trials": 3
+    },
+    "better": 0,
+    "equal": 7,
+    "worse": 0
+  }
+]

@@ -1,0 +1,1919 @@
+[
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R1:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R1:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R2:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R2:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R2:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R3:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R3:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R3:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R4:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R4:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R5:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R5:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R5:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R6:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "R6:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:0:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0709-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-0.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-0/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-5.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:1:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0710-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-1/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-8.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:2:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0711-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-2/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-11.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:3:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0712-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-3/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-14.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:4:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0713-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-4/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-17.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "property_id": "traffic:5:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0714-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-paths-5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/packet-captures/flow-5/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/reachability-20.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R1:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R1:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R2:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R2:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R2:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R3:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R3:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R3:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R4:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R4:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R5:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R5:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R5:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R6:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "R6:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:0:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0709-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-0.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-0/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-5.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:1:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0710-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-1/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-8.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:2:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0711-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-2/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-11.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:3:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0712-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-3/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-14.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:4:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0713-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-4/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-17.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "property_id": "traffic:5:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/0714-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-paths-5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/lab/packet-captures/flow-5/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/evaluation/batfish/reachability-20.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R1:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R1:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0697-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R1",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R2:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R2:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R2:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0699-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R2",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R3:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R3:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R3:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0701-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R3",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R4:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R4:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0703-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R4",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R5:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R5:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R5:prefix:192.168.3.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0705-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R5",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R6:prefix:192.168.1.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "R6:prefix:192.168.2.0/24",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0707-command.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/routes-4.json"
+    ],
+    "expected": {
+      "node": "R6",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "bgp"
+    },
+    "raw_Frr_entries_equal_report": true,
+    "raw_Batfish_rows_equal_report": true,
+    "same_prefix_protocol_and_presence": true
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:0:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0709-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-0.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-0/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-5.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:1:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0710-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-1/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-8.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:2:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0711-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-2/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-11.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H1",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:3:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0712-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-3/H1.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-14.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.1.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:4:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0713-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-4/H3.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-17.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H2",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.3.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "property_id": "traffic:5:reachability",
+    "lab_status": "fail",
+    "batfish_status": "pass",
+    "lab_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/0714-command.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-paths-5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R1.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R2.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R3.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R4.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R5.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/R6.json",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/lab/packet-captures/flow-5/H2.json"
+    ],
+    "batfish_evidence": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/evaluation/batfish/reachability-20.json"
+    ],
+    "traffic": {
+      "source": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    "lab_ping_argv": [
+      "docker",
+      "exec",
+      "clab-a1-sixrouter-H3",
+      "ping",
+      "-I",
+      "eth0",
+      "-t",
+      "64",
+      "-c",
+      "2",
+      "-W",
+      "2",
+      "192.168.2.10"
+    ],
+    "same_direction_and_IPs": true,
+    "lab_measures": "directed receiver capture, round-trip ping diagnostic",
+    "batfish_measures": "ICMP forward reachability in computed model"
+  }
+]

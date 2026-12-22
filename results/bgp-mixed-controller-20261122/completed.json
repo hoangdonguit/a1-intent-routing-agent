@@ -1,0 +1,88 @@
+{
+  "version": "bgp-mixed-closed-diagnostic-v1",
+  "status": "completed_negative_stagnation",
+  "scope": "one BGP01 saved-initial diagnostic; not independent comparison or primary",
+  "new_calls": 2,
+  "new_repairs": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "repair_index": 1,
+      "stop_reason": "stagnated",
+      "status": "environment_error",
+      "raw_update_applies_exactly": true,
+      "materialized_plan_equal_to_parent": true,
+      "candidate_hash": "9959b0b6130e583da70767085e8b6537ede26d264cac337442ddb94c54f7ef6f",
+      "messages_hash": "edc14e1c59c25ea19daaab99c08890743ef42febe341b68df759761728426e35",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "environment_error",
+        "bgp_export_tester": "pass"
+      },
+      "disagreements": [],
+      "metrics": {
+        "input_tokens": 6703,
+        "output_tokens": 1932,
+        "api_total_seconds": 462.379648592,
+        "api_load_seconds": 0.000940721,
+        "api_prompt_eval_seconds": 4.200492,
+        "api_eval_seconds": 458.158854
+      }
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "repair_index": 1,
+      "stop_reason": "stagnated",
+      "status": "environment_error",
+      "raw_update_applies_exactly": true,
+      "materialized_plan_equal_to_parent": true,
+      "candidate_hash": "9959b0b6130e583da70767085e8b6537ede26d264cac337442ddb94c54f7ef6f",
+      "messages_hash": "759392525f0d7c5fb3f8399a8a4281f8bab335defdf90563ccfa0e711ae48754",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "environment_error",
+        "bgp_export_tester": "pass"
+      },
+      "disagreements": [],
+      "metrics": {
+        "input_tokens": 7442,
+        "output_tokens": 1219,
+        "api_total_seconds": 330.980362361,
+        "api_load_seconds": 0.000899425,
+        "api_prompt_eval_seconds": 3.020868,
+        "api_eval_seconds": 327.938066
+      }
+    }
+  ],
+  "new_call_metrics_only": {
+    "input_tokens": 14145,
+    "output_tokens": 3151,
+    "api_total_seconds": 793.360010953
+  },
+  "baseline": "saved initial environment_error, no repair",
+  "full_verified_pass": 0,
+  "model_network_decisions_changed": 0,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-mixed-study-20261122-01/session-1795317905432082909"
+  },
+  "primary_updated": false,
+  "artifact_hashes": {
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A1--0/round-1/payload.json": "6cf3fd5249a8481df580df0ec3ef854e039827fed90011fe4e3044d9409cef40",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A1--0/round-1/raw-response.json": "720a5c917e08815229295c1a0a2a87dc39f5f91370e511f24b76d95894403578",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A1--0/round-1/record.json": "461936a44330b7a64cc068ea2a8a1f925ac1d17de97ddaa6a975bb34bc1c52e5",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A1--0/round-1/ir.json": "84f8ae4e9f7501342ff390a50c325f4e3d044c1dc8e5ca152f675e1a1a5158d1",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A1--0/round-1/evaluation/result.json": "6dcb706531ad4d7dbcab6d479cbaef1c6c258bb6b4ddc69addad2675b617e13c",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A2--0/round-1/payload.json": "88a108992ac9a1865de3931da5fc07abb792e7546dd4e50ff36283671755c20c",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A2--0/round-1/raw-response.json": "0f2ef6d5495c745dea5a258a1c2e44e45608a6644e8bc97fcd29830fc9f41358",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A2--0/round-1/record.json": "60d541aa448a7aa875b30eb49713ecd5a3b4101a351d12d4202450db7c144d83",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A2--0/round-1/ir.json": "84f8ae4e9f7501342ff390a50c325f4e3d044c1dc8e5ca152f675e1a1a5158d1",
+    "runs/bgp-mixed-study-20261122-01/trajectories/dev_ebgp_prefix_01--A2--0/round-1/evaluation/result.json": "d9ddebe8e13befe9e6f9297aa86bff531b0c5f450b3f08b16be7adcf47b3540f"
+  },
+  "conclusion": "Eligibility worked and real feedback was sent. Both agents produced exact no-op updates. No evidence of repair gain; stop under preregistered stagnation policy, no retries."
+}

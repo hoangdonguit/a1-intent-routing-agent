@@ -1,0 +1,69 @@
+{
+  "version": "bgp-object-first-session-review-v1",
+  "observed": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--B1--0",
+      "index": 0,
+      "status": "environment_error",
+      "stop_reason": "tool_environment",
+      "candidate_hash": "9959b0b6130e583da70767085e8b6537ede26d264cac337442ddb94c54f7ef6f",
+      "messages_hash": "8c5e52ee2f819d4137e2303149eeb07425f40b2d55d55cd282feea0b02c01e12",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "environment_error",
+        "bgp_export_tester": "pass"
+      },
+      "environment_properties": [
+        "bgp_origination_coverage"
+      ],
+      "metrics": {
+        "input_tokens": 3129,
+        "output_tokens": 1923,
+        "api_total_seconds": 216.433935497,
+        "api_load_seconds": 5.539380673,
+        "api_prompt_eval_seconds": 3.289693,
+        "api_eval_seconds": 207.583416
+      }
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "index": 0,
+      "status": "environment_error",
+      "stop_reason": "tool_environment",
+      "candidate_hash": "9959b0b6130e583da70767085e8b6537ede26d264cac337442ddb94c54f7ef6f",
+      "messages_hash": "8c5e52ee2f819d4137e2303149eeb07425f40b2d55d55cd282feea0b02c01e12",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "environment_error",
+        "bgp_export_tester": "pass"
+      },
+      "environment_properties": [
+        "bgp_origination_coverage"
+      ],
+      "metrics": {
+        "input_tokens": 3129,
+        "output_tokens": 1923,
+        "api_total_seconds": 209.009649853,
+        "api_load_seconds": 0.000642599,
+        "api_prompt_eval_seconds": 0.099884,
+        "api_eval_seconds": 208.896908
+      }
+    }
+  ],
+  "calls_started": 2,
+  "repairs_observed": 0,
+  "same_candidate": true,
+  "same_initial_messages_and_options": true,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-object-study-20261122-01/session-1795316046419860257"
+  },
+  "primary_updated": false,
+  "recommendation": "Do not blindly continue identical frozen initial calls. Keep verdicts; preregister a separate controller eligibility revision for proven candidate failures coexisting with known coverage. Never classify outage/parser failures as repairable or claim full pass without all mandatory tools."
+}

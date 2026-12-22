@@ -1,0 +1,349 @@
+{
+  "version": "bgp-action-public-guard-completed-v1",
+  "scope": "saved-parent dev diagnostic; no independent benchmark or accepted full configuration",
+  "primary_updated": false,
+  "guard_tests_passed": 130,
+  "new_calls_this_stage": 2,
+  "continuation_max_calls": 2,
+  "continuation_actual_calls": 1,
+  "terminal": "stagnated",
+  "new_call_cost": {
+    "input_tokens": 10416,
+    "output_tokens": 1372,
+    "api_total_seconds": 208.689643104
+  },
+  "previous_public_error_count": 9,
+  "remaining_public_error_count": 3,
+  "fixed_proposal_errors": [
+    "4 fixed device ASNs",
+    "2 remote ASNs/required peer parameter violations"
+  ],
+  "remaining_errors": [
+    {
+      "device": null,
+      "property": "all_export_blocked:192.168.1.0/24",
+      "expected": "some eBGP export must permit this public required LAN",
+      "observed": {
+        "permitting_bindings": [],
+        "active_binding_count": 14,
+        "reason": "all directions deny under calibrated policy semantics"
+      },
+      "status": "fail",
+      "object_ids": [
+        "R2",
+        "R6",
+        "R1",
+        "R3",
+        "R5",
+        "R2",
+        "R4",
+        "R3",
+        "R5",
+        "R4",
+        "R6",
+        "R2",
+        "R5",
+        "R1"
+      ],
+      "tool": "bgp_public_precheck"
+    },
+    {
+      "device": null,
+      "property": "all_export_blocked:192.168.2.0/24",
+      "expected": "some eBGP export must permit this public required LAN",
+      "observed": {
+        "permitting_bindings": [],
+        "active_binding_count": 14,
+        "reason": "all directions deny under calibrated policy semantics"
+      },
+      "status": "fail",
+      "object_ids": [
+        "R2",
+        "R6",
+        "R1",
+        "R3",
+        "R5",
+        "R2",
+        "R4",
+        "R3",
+        "R5",
+        "R4",
+        "R6",
+        "R2",
+        "R5",
+        "R1"
+      ],
+      "tool": "bgp_public_precheck"
+    },
+    {
+      "device": null,
+      "property": "all_export_blocked:192.168.3.0/24",
+      "expected": "some eBGP export must permit this public required LAN",
+      "observed": {
+        "permitting_bindings": [],
+        "active_binding_count": 14,
+        "reason": "all directions deny under calibrated policy semantics"
+      },
+      "status": "fail",
+      "object_ids": [
+        "R2",
+        "R6",
+        "R1",
+        "R3",
+        "R5",
+        "R2",
+        "R4",
+        "R3",
+        "R5",
+        "R4",
+        "R6",
+        "R2",
+        "R5",
+        "R1"
+      ],
+      "tool": "bgp_public_precheck"
+    }
+  ],
+  "accepted_transactions": 0,
+  "new_lab_evaluations": 0,
+  "full_verified_pass": false,
+  "rounds": [
+    {
+      "path": "runs/bgp-action-guard-repair-20261122-01",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "fail",
+        "metrics": {
+          "input_tokens": 5380,
+          "output_tokens": 653,
+          "api_total_seconds": 106.071862919,
+          "api_load_seconds": 4.561342554,
+          "api_prompt_eval_seconds": 9.248055,
+          "api_eval_seconds": 92.238693
+        },
+        "missing_metrics": {},
+        "http_seconds": 106.072549651999,
+        "done_reason": "stop",
+        "raw_schema_valid": true,
+        "public_guard_status": "fail",
+        "gate": "transaction_rejected",
+        "errors": [
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.1.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          },
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.2.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          },
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.3.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          }
+        ]
+      }
+    },
+    {
+      "path": "runs/bgp-guard-continuation-20261122-01/repair-1",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "fail",
+        "metrics": {
+          "input_tokens": 5036,
+          "output_tokens": 719,
+          "api_total_seconds": 102.617780185,
+          "api_load_seconds": 0.001082044,
+          "api_prompt_eval_seconds": 1.6211,
+          "api_eval_seconds": 100.975258
+        },
+        "missing_metrics": {},
+        "http_seconds": 102.61842853200142,
+        "done_reason": "stop",
+        "raw_schema_valid": true,
+        "public_guard_status": "fail",
+        "gate": "transaction_rejected",
+        "errors": [
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.1.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          },
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.2.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          },
+          {
+            "device": null,
+            "property": "all_export_blocked:192.168.3.0/24",
+            "expected": "some eBGP export must permit this public required LAN",
+            "observed": {
+              "permitting_bindings": [],
+              "active_binding_count": 14,
+              "reason": "all directions deny under calibrated policy semantics"
+            },
+            "status": "fail",
+            "object_ids": [
+              "R2",
+              "R6",
+              "R1",
+              "R3",
+              "R5",
+              "R2",
+              "R4",
+              "R3",
+              "R5",
+              "R4",
+              "R6",
+              "R2",
+              "R5",
+              "R1"
+            ],
+            "tool": "bgp_public_precheck"
+          }
+        ]
+      }
+    }
+  ],
+  "artifact_hashes": {
+    "runs/bgp-action-guard-repair-20261122-01/actions.json": "ff211c538b52f096a3908a021ca5b8324debb8c4d0e8dcf5123d0fba50129d61",
+    "runs/bgp-action-guard-repair-20261122-01/guard.json": "6f23a5d48c5cd06dc41415a299f710d1cf79e704fdf5cf6046fc2f0acb2fc5d2",
+    "runs/bgp-action-guard-repair-20261122-01/plan.json": "786eae3e709cb6efa6f19f81fd41c9da8325a97afcb054ae369abe3f76be9072",
+    "runs/bgp-action-guard-repair-20261122-01/raw-response.json": "b34f296fc44d264a5ddbe1a8ee1cd2de710547560e22398e17e6b77aeebf0c30",
+    "runs/bgp-action-guard-repair-20261122-01/request.json": "81415aaeb1e3540d3886b41edd916759161a274eb66c1d99bf9839083b320f24",
+    "runs/bgp-action-guard-repair-20261122-01/summary.json": "5e0ee2d4d9a432bb7423968d106fb35ef6d1f0455bd20b39b3de07a5406a8e42",
+    "runs/bgp-guard-continuation-20261122-01/plan.json": "d1d44c94b43c646ef3eb9a7fa54beac0139ce11c038de51dd16f86d7550f1674",
+    "runs/bgp-guard-continuation-20261122-01/repair-1/actions.json": "ab7990252fc8a972cfcc8a720f6bd21fcf95ff811dec1bc28bae3a0fc436525d",
+    "runs/bgp-guard-continuation-20261122-01/repair-1/guard.json": "6f23a5d48c5cd06dc41415a299f710d1cf79e704fdf5cf6046fc2f0acb2fc5d2",
+    "runs/bgp-guard-continuation-20261122-01/repair-1/raw-response.json": "c78ac471b3dfe8642e521bc61e5b33a0774fe4046f62ba6fbae4b734b075f6d1",
+    "runs/bgp-guard-continuation-20261122-01/repair-1/request.json": "3b479fd9d32b05f86a8272ca4786cf08f24dd0d61499975912dfb7b08460e51e",
+    "runs/bgp-guard-continuation-20261122-01/repair-1/summary.json": "2094b640833d607841afedb69177b379bf428b683df4b2fc0294f1eb03de4ba9",
+    "runs/bgp-guard-continuation-20261122-01/state.json": "844b05389c4e97b43f6fbb2b41dc7cd225af269df78052fbd672ab8dad6aee15"
+  }
+}

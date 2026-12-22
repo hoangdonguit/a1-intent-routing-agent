@@ -1,0 +1,47 @@
+[
+  {
+    "group": "B0",
+    "command": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish-venv/bin/python",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/scripts/regrade_saved_trials.py",
+      "--plan",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluator-resolution-preparation-20261113-03/recovery-plan.json",
+      "--group",
+      "B0",
+      "--out",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-structured-regrade-b0-20261113-01"
+    ],
+    "scope": "saved candidate only; no model/solver; sensitivity, not new repeat",
+    "execution": "prepared only; not executed this turn"
+  },
+  {
+    "group": "B1",
+    "command": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish-venv/bin/python",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/scripts/regrade_saved_trials.py",
+      "--plan",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluator-resolution-preparation-20261113-03/recovery-plan.json",
+      "--group",
+      "B1",
+      "--out",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-structured-regrade-b1-20261113-01"
+    ],
+    "scope": "saved candidate only; no model/solver; sensitivity, not new repeat",
+    "execution": "prepared only; not executed this turn"
+  },
+  {
+    "group": "agents",
+    "command": [
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish-venv/bin/python",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/scripts/regrade_saved_trials.py",
+      "--plan",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluator-resolution-preparation-20261113-03/recovery-plan.json",
+      "--group",
+      "agents",
+      "--out",
+      "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-structured-regrade-agents-20261113-01"
+    ],
+    "scope": "saved candidate only; no model/solver; sensitivity, not new repeat",
+    "execution": "prepared only; not executed this turn"
+  }
+]

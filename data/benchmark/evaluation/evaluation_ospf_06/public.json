@@ -1,0 +1,79 @@
+{
+  "case_id": "evaluation_ospf_06",
+  "split": "evaluation",
+  "task_group": "ospf",
+  "topology": "../../../../topologies/triangle3.json",
+  "intent_vi": "Yêu cầu kết nối H2 (192.168.2.10) tới H1 (192.168.1.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R3 → R1 → H1. Yêu cầu kết nối H1 (192.168.1.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H1 → R1 → R3 → R2 → H2. Chỉ dùng ospf; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến. OSPF area 0.0.0.0, quảng bá tất cả LAN, interface nối host passive, các router học LAN xa bằng OSPF.",
+  "specification": {
+    "schema_version": 2,
+    "case_id": "evaluation_ospf_06",
+    "allowed_protocols": [
+      "ospf"
+    ],
+    "traffic": [
+      {
+        "source": {
+          "node": "H2",
+          "interface": "eth0",
+          "ip": "192.168.2.10"
+        },
+        "destination": {
+          "node": "H1",
+          "interface": "eth0",
+          "ip": "192.168.1.10"
+        },
+        "reachability": true,
+        "required_path": [
+          "H2",
+          "R2",
+          "R3",
+          "R1",
+          "H1"
+        ],
+        "direction": "forward",
+        "ecmp": "all_paths"
+      },
+      {
+        "source": {
+          "node": "H1",
+          "interface": "eth0",
+          "ip": "192.168.1.10"
+        },
+        "destination": {
+          "node": "H2",
+          "interface": "eth0",
+          "ip": "192.168.2.10"
+        },
+        "reachability": true,
+        "required_path": [
+          "H1",
+          "R1",
+          "R3",
+          "R2",
+          "H2"
+        ],
+        "direction": "forward",
+        "ecmp": "all_paths"
+      }
+    ],
+    "protocol_requirements": [
+      {
+        "protocol": "ospf",
+        "scope": "remote_lans"
+      }
+    ],
+    "mutable": [
+      "routing"
+    ],
+    "fixed": [
+      "interface_addressing",
+      "host_gateway"
+    ],
+    "source": "operator-authored scenario table, independent of model outputs",
+    "ospf": {
+      "area": "0.0.0.0",
+      "passive_host_interfaces": true,
+      "advertise_all_lans": true
+    }
+  }
+}

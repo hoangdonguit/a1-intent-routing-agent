@@ -1,0 +1,129 @@
+{
+  "version": "bgp-object-4b-7b-comparison-v1",
+  "status": "completed_negative",
+  "scope": "one saved BGP01 initial, two feedback methods, one repair each; not independent benchmark or size-only causal comparison",
+  "model_4b": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_7b": "qwen2.5:7b-instruct-q4_K_M",
+  "model_7b_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "same_request_except_model": true,
+  "comparison": [
+    {
+      "method": "A1",
+      "four_b": {
+        "raw_update_valid": true,
+        "candidate_changed": false,
+        "status": "environment_error",
+        "metrics": {
+          "input_tokens": 6703,
+          "output_tokens": 1932,
+          "api_total_seconds": 462.379648592,
+          "api_load_seconds": 0.000940721,
+          "api_prompt_eval_seconds": 4.200492,
+          "api_eval_seconds": 458.158854
+        }
+      },
+      "seven_b": {
+        "method": "A1",
+        "reused_generation": true,
+        "reused_from": "runs/bgp-object-7b-paired-20261122-01/A1",
+        "original_gate": "tokenizer_mismatch",
+        "counter_calibration": {
+          "prompt_tokens": 6693,
+          "rendered_sha256": "c4688b2885cb7cd5938ed9ede403580bfa1791b913af381f8dc439f4866b9ee5",
+          "version": "qwen25-ollama-system-collation-v1",
+          "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+          "context_limit": 12288,
+          "reserved_output": 3072,
+          "margin": 64,
+          "within_budget": true
+        },
+        "metrics": {
+          "input_tokens": 6693,
+          "output_tokens": 1953,
+          "api_total_seconds": 350.170683738,
+          "api_load_seconds": 6.31597658,
+          "api_prompt_eval_seconds": 11.835219,
+          "api_eval_seconds": 331.991796
+        },
+        "metrics_unavailable": {},
+        "raw_update_valid": true,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "messages_hash": "edc14e1c59c25ea19daaab99c08890743ef42febe341b68df759761728426e35",
+        "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+        "candidate_hash": "9959b0b6130e583da70767085e8b6537ede26d264cac337442ddb94c54f7ef6f",
+        "network_decisions_changed": false,
+        "exact_parent_equal": true,
+        "rendered_syntax_status": "pass",
+        "public_precheck_status": "fail",
+        "status": "fail",
+        "gate": "offline_only_lab_not_run",
+        "precheck_failed_properties": [
+          "required_peer:10.6.7.1",
+          "all_export_blocked:192.168.1.0/24",
+          "all_export_blocked:192.168.2.0/24",
+          "all_export_blocked:192.168.3.0/24"
+        ]
+      }
+    },
+    {
+      "method": "A2",
+      "four_b": {
+        "raw_update_valid": true,
+        "candidate_changed": false,
+        "status": "environment_error",
+        "metrics": {
+          "input_tokens": 7442,
+          "output_tokens": 1219,
+          "api_total_seconds": 330.980362361,
+          "api_load_seconds": 0.000899425,
+          "api_prompt_eval_seconds": 3.020868,
+          "api_eval_seconds": 327.938066
+        }
+      },
+      "seven_b": {
+        "method": "A2",
+        "metrics": {
+          "input_tokens": 7432,
+          "output_tokens": 3072,
+          "api_total_seconds": 615.101284422,
+          "api_load_seconds": 0.000950553,
+          "api_prompt_eval_seconds": 1.682589,
+          "api_eval_seconds": 613.394171
+        },
+        "metrics_unavailable": {},
+        "http_seconds": 615.1020738290008,
+        "raw_update_valid": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "messages_hash": "759392525f0d7c5fb3f8399a8a4281f8bab335defdf90563ccfa0e711ae48754",
+        "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+        "gate": "raw_update_schema",
+        "error": "Expecting value: line 450 column 20 (char 9239)",
+        "status": "fail"
+      }
+    }
+  ],
+  "new_unique_7b_calls": 2,
+  "new_7b_metrics": {
+    "input_tokens": 14125,
+    "output_tokens": 5025,
+    "api_total_seconds": 965.27196816
+  },
+  "new_lab_evaluations": 0,
+  "replay_candidates": 0,
+  "primary_updated": false,
+  "unit_contract_tests_passed": 119,
+  "counter_revision": "Source-derived system collation matches API; retain original mismatch run, A1 output audited not regenerated, A2 generated once",
+  "conclusion": "7B fits observed hardware but did not improve this diagnostic: A1 exact no-op, A2 done_reason length at 3072 tokens and invalid JSON. No inference about all larger models. No further calls in this study.",
+  "artifact_hashes": {
+    "runs/bgp-object-7b-paired-20261122-02/summary.json": "7f5ab6b9693aa11d2528aa0c70ae270571e89812edac35a2b1230507af4987d7",
+    "runs/bgp-object-7b-paired-20261122-02/plan.json": "2489fce45134475b42c0cd31dfe6780e29e0b88f07c9e09190da577bf5eab0ef",
+    "runs/bgp-object-7b-paired-20261122-02/A1/record.json": "490828d5e344a42f92e524be362d178726d6d60c9242f1daaf486302f67c189e",
+    "runs/bgp-object-7b-paired-20261122-02/A2/record.json": "82494c128bd1806fbfce0616044b4851ca1cb711338ee9bfaf0897c34eece672",
+    "runs/bgp-object-7b-paired-20261122-02/A2/raw-response.json": "42b634262ac8ddb452fa590f87677b2d9e522bf80b38a2f593d781a025e5d032",
+    "runs/bgp-object-7b-paired-20261122-01/A1/raw-response.json": "19a6b8b508c60f9d08fda5c866513ddbe4bec2b195bc2568f503895979ba975f",
+    "runs/bgp-object-7b-paired-20261122-01/hardware-during-call.json": "494febabef2a6663215df0c3f3d5c79b40617b96fe844dc994e643cbc30af59e",
+    "runs/bgp-object-7b-full-lab-20261122-01/plan.json": "d54907ee6b947247c75a9ec737d62b31c31adecbfd804f384fddad944d52a1eb"
+  }
+}

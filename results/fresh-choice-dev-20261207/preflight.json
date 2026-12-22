@@ -1,0 +1,127 @@
+{
+  "status": "offline_preflight_verified",
+  "version": "bgp-fresh-host-source-v1",
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "options": {
+    "num_ctx": 12288,
+    "num_predict": 4096,
+    "temperature": 0,
+    "seed": 539,
+    "top_k": 40,
+    "top_p": 0.9,
+    "repeat_penalty": 1.0
+  },
+  "input_mode": "structured; not Vietnamese end-to-end",
+  "cases": [
+    "dev_static_01",
+    "dev_static_02",
+    "dev_ospf_01",
+    "dev_ospf_02",
+    "dev_ebgp_prefix_01",
+    "dev_ebgp_prefix_02",
+    "dev_path_regression_01",
+    "dev_path_regression_02"
+  ],
+  "context": {
+    "dev_static_01": {
+      "prompt_tokens": 1189,
+      "rendered_sha256": "608bb7ee6486c97c332175125b813be3afe45d2ac110e8258375955a6d19d5cc",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_static_02": {
+      "prompt_tokens": 1188,
+      "rendered_sha256": "3602cd818f993d178395fc60beebf51fd513b47d7cf358690382c6366bb88893",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_ospf_01": {
+      "prompt_tokens": 1241,
+      "rendered_sha256": "6de306507d5fd490ebbd534601a61fae94bcd0161a5dfd1a075b95f883c6f2e1",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_ospf_02": {
+      "prompt_tokens": 1233,
+      "rendered_sha256": "83ca62a130a20e8cc25f505dd4c6035b4c318f9cac1aac6959cc4ff8f60696bc",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_ebgp_prefix_01": {
+      "prompt_tokens": 2620,
+      "rendered_sha256": "cbb9349e806d7f6b10f93f5620ef08dade9507fb550ccdc3915bfb95d8c6d71f",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_ebgp_prefix_02": {
+      "prompt_tokens": 2622,
+      "rendered_sha256": "d56d3fffba3c9ad5692d4a792d204422269533fb9198c9d98f2562e675adf787",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_path_regression_01": {
+      "prompt_tokens": 1425,
+      "rendered_sha256": "0ade4bfce29e0bc35ff1e7ce2b806be2d81754ff1f0116c6620ba47de0631c53",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    },
+    "dev_path_regression_02": {
+      "prompt_tokens": 1424,
+      "rendered_sha256": "11dc7981ab926d44a0b4998ca609a4b4f9b5831f19f4555b7f7f0ba3b38b75a9",
+      "version": "qwen25-ollama-system-collation-v1",
+      "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "context_limit": 12288,
+      "reserved_output": 4096,
+      "margin": 64,
+      "within_budget": true
+    }
+  },
+  "unit_contract_tests_passed": 9,
+  "equivalence": "results/fresh-choice-dev-20261207/equivalence.json",
+  "calls_started": 0,
+  "lab_deploys": 0,
+  "campaign_started": false,
+  "primary_changed": false,
+  "remaining": [
+    "Integrate fresh contract with atomic-v2/pre-post controller and rejected-parent history for all modes.",
+    "Calibrate newly generated candidate handling, restart/restore, and fairness before freezing.",
+    "Run dev comparison; report all failures and environment errors."
+  ],
+  "files": {
+    "src/a1_intent_routing/bgp_fresh_choice.py": "dbbe305d73220bf1d57cfec9ef181c5a88ec37f1c93a8c26399011eff57fcedb",
+    "prompts/bgp-fresh-host-source-v1.txt": "f825e18bbc676bcbdfc81acccee2860d794ddcb8f253f38ffe0961758dc71b7f",
+    "ops/prepare_fresh_choice_dev.py": "6044f451590f0f0f8ce47e90859236fb3ccdc982cf23892c6c1db00bc6a78975",
+    "ops/check_fresh_choice_equivalence.py": "5deaff8e74d05cf7dec7d249ed6fc56ffbf0aab96bfe03d6f35cc844ae797d15",
+    "tests/test_bgp_fresh_choice.py": "9ac8883bfa4db1e526a10966689574107f98cb742c4098a6a7080e6d9ef98a2f",
+    "tests/test_fresh_choice_preflight.py": "5e8e3fe15d7aa2dfdee17447e3a3aad6f59d6640475171fec2800e472a065faa"
+  }
+}

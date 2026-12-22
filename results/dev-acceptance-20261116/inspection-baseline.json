@@ -1,0 +1,7 @@
+{
+  "source_drift_before_changes": [],
+  "index_sha256": "aebe0625e7f584fc8fa1215fc03de61c44b262b36993f4d01ccb09794b20071c",
+  "staged_before": "D\tdocs/prompts/01-audit.md\nD\tdocs/prompts/02-foundation.md\nD\tdocs/prompts/03-dev-cases.md\nD\tdocs/prompts/04-check-and-handoff.md\nA\tprompts/frr-system-v1.txt\nA\tprompts/manifest.json\nA\tprompts/repair-policy-v2.json\n",
+  "run_results_sha256": "51c8ba24e75fe98231f5e720522464a7a75da2ef84a171d34d1f8548f7120f1f",
+  "manifest_sha256": "d23f9cf3304e8cd35bbe0075064b0263cd441ed4814606a266acc697bedc6e5a"
+}

@@ -1,0 +1,68 @@
+{
+  "version": "unified-public-bgp-inline-v3",
+  "tests_passed": 8,
+  "codec_controls": [
+    {
+      "case": "dev_ebgp_prefix_01",
+      "control": "positive",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "positive",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "wrong-asn",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "self-neighbor",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "missing-peer",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "missing-originate",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "leak",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "unattached-policy",
+      "status": "rejected: inline always explicitly attached"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "inverted-decision",
+      "status": "literal decisions and base preserved"
+    },
+    {
+      "case": "dev_ebgp_prefix_02",
+      "control": "sender-allows-receiver-denies",
+      "status": "literal decisions and base preserved"
+    }
+  ],
+  "raw_policy_id_reference_removed_by_contract": true,
+  "native_calibration": "pending root; 8 new controls required before freeze",
+  "calls": 0,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "output_budget": 3072,
+  "run": "runs/unified-dev-inline-20261201-02",
+  "limits": [
+    "Controls are not model candidates",
+    "No model effectiveness measured",
+    "Positive repair context fit does not guarantee output fits token budget",
+    "Unsupported unattached policy is rejected, never silently converted"
+  ]
+}

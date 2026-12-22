@@ -1,0 +1,79 @@
+{
+  "completed": 4,
+  "planned": 72,
+  "pass": 4,
+  "fail": 0,
+  "environment_error": 0,
+  "repair_successes": 0,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/session-1795486334362597774"
+  },
+  "records": [
+    {
+      "trajectory": "dev_static_01--B1--0",
+      "status": "pass",
+      "terminal": "initial_pass",
+      "calls": 1,
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--B1--0/round-0/result.json",
+      "sha256": "e01c4247b752cfc3b823aae31bdd0ba0b18b16c4ca672c6fed15f25b71fb8ef3"
+    },
+    {
+      "trajectory": "dev_static_01--A1--0",
+      "status": "pass",
+      "terminal": "initial_pass",
+      "calls": 1,
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--A1--0/round-0/result.json",
+      "sha256": "18d73b644a0a92333301ef598105f4f9b0a47e1b7e9820cdd5b634b22e805223"
+    },
+    {
+      "trajectory": "dev_static_01--A2--0",
+      "status": "pass",
+      "terminal": "initial_pass",
+      "calls": 1,
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--A2--0/round-0/result.json",
+      "sha256": "03b28cc9d74c35f0e11b67ecd4a8bcf336d3a58c86a61f044bc1fd62f5592562"
+    },
+    {
+      "trajectory": "dev_static_01--B1--1",
+      "status": "pass",
+      "terminal": "initial_pass",
+      "calls": 1,
+      "messages_hash": "dd64e05c587c0198174ac5fc6a7989c455aac491210febc23fcb736993116a3c",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "result": "runs/dev-hybrid-20261124-02/trials/dev_static_01--B1--1/round-0/result.json",
+      "sha256": "7458c8727627707063907957f82aed2ac79a552d5d798be56dc5d965dce44751"
+    }
+  ],
+  "scope": "dev_static_01 only, initial passes; not model repair efficacy or BGP evidence; primary unchanged"
+}

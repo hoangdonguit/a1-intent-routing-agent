@@ -1,0 +1,1142 @@
+{
+  "version": "unified-public-bgp-inline-v3",
+  "planned": 6,
+  "completed": 6,
+  "counts": {
+    "fail": 6
+  },
+  "calls": 13,
+  "complete_materializations": 6,
+  "truncated_outputs": 7,
+  "full_verification_reached": 0,
+  "syntax_pass_records_including_reuse": 6,
+  "fresh_syntax_passes": 4,
+  "metrics_total": {
+    "input_tokens": 57564,
+    "output_tokens": 34573,
+    "api_total_seconds": 6181.199271648,
+    "api_load_seconds": 4.008589547,
+    "api_prompt_eval_seconds": 18.866103000000003,
+    "api_eval_seconds": 6154.887323999999
+  },
+  "http_seconds_total": 6181.219947126996,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/session-1796110919138347353"
+  },
+  "inflight": null,
+  "primary_updated": false,
+  "records": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--B1--0",
+      "round": 0,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "9ff375683c2128c7679d8f7cb51ec99472c468a72a3778d9ca485486293ab42d",
+      "wire_hash": "4b8476e4fee59754cef5ae64999637ea5ac2485b73a9d285279e83b47853a92e",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--B1--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 0,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "9ff375683c2128c7679d8f7cb51ec99472c468a72a3778d9ca485486293ab42d",
+      "wire_hash": "2bf0e1a25a4a3abdb866b4f0f3c4333b9ac6c901860cb71561d0112bbc96f6d2",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 1,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "fd7881ea417b81b7c59469dc995d007b8aa29cff98b72557a1e59d7c4f797a1e",
+      "wire_hash": "c03a92b61e6bb8dc7d8ad7d5577f909936d4431a5808367c2e8fb6f2fae68c72",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-1"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 2,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "641526a53a382ae284df2b58f1b0fe2794097f1de31c89740b6ea52b75fc95a8",
+      "wire_hash": "c03a92b61e6bb8dc7d8ad7d5577f909936d4431a5808367c2e8fb6f2fae68c72",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-2"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 0,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "9ff375683c2128c7679d8f7cb51ec99472c468a72a3778d9ca485486293ab42d",
+      "wire_hash": "2bf0e1a25a4a3abdb866b4f0f3c4333b9ac6c901860cb71561d0112bbc96f6d2",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 1,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "8ebdfc485fa852a0dab065be186b92cfdc61a182b1d140c7d211953ed9e87b72",
+      "wire_hash": "c03a92b61e6bb8dc7d8ad7d5577f909936d4431a5808367c2e8fb6f2fae68c72",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-1"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 2,
+      "done_reason": "length",
+      "output_tokens": 3072,
+      "materialized": false,
+      "syntax_status": null,
+      "verification_reused_from": null,
+      "schema_gate_status": false,
+      "messages_hash": "4a8bc4a064a311d17f0b6a0d6e0e2528a03b20c2479ea96bacb4f3e079d13b89",
+      "wire_hash": "c03a92b61e6bb8dc7d8ad7d5577f909936d4431a5808367c2e8fb6f2fae68c72",
+      "candidate_hash": null,
+      "errors": [
+        {
+          "tool": "output_validator",
+          "property": "output_contract",
+          "path": "$",
+          "observed": "Incomplete model output"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-2"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--B1--0",
+      "round": 0,
+      "done_reason": "stop",
+      "output_tokens": 2493,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": null,
+      "schema_gate_status": true,
+      "messages_hash": "f7531450cc2e7ad447c256a8be3e0f510df35234cb8f1120565ae2218ebca84b",
+      "wire_hash": "7c42e06b4c0dd51f56daf6884c3f9a35de5e660dcb36193718d083ed017b0393",
+      "candidate_hash": "f090d6d0998126bd1c7adf7b96bebb293e334cff5469e1ec1ea7d0294e05d5b9",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R1",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R1",
+            "R2",
+            "R6"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--B1--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 0,
+      "done_reason": "stop",
+      "output_tokens": 2493,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": null,
+      "schema_gate_status": true,
+      "messages_hash": "f7531450cc2e7ad447c256a8be3e0f510df35234cb8f1120565ae2218ebca84b",
+      "wire_hash": "7c42e06b4c0dd51f56daf6884c3f9a35de5e660dcb36193718d083ed017b0393",
+      "candidate_hash": "f090d6d0998126bd1c7adf7b96bebb293e334cff5469e1ec1ea7d0294e05d5b9",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R1",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R1",
+            "R2",
+            "R6"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 1,
+      "done_reason": "stop",
+      "output_tokens": 1542,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-0",
+      "schema_gate_status": true,
+      "messages_hash": "444091d1114ea14b663ba16fbefefe162ea0f2e9ab6845033b89021621ccc5ee",
+      "wire_hash": "7c42e06b4c0dd51f56daf6884c3f9a35de5e660dcb36193718d083ed017b0393",
+      "candidate_hash": "f090d6d0998126bd1c7adf7b96bebb293e334cff5469e1ec1ea7d0294e05d5b9",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R1",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R1",
+            "R2",
+            "R6"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-1"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 0,
+      "done_reason": "stop",
+      "output_tokens": 2493,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": null,
+      "schema_gate_status": true,
+      "messages_hash": "f7531450cc2e7ad447c256a8be3e0f510df35234cb8f1120565ae2218ebca84b",
+      "wire_hash": "7c42e06b4c0dd51f56daf6884c3f9a35de5e660dcb36193718d083ed017b0393",
+      "candidate_hash": "f090d6d0998126bd1c7adf7b96bebb293e334cff5469e1ec1ea7d0294e05d5b9",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R1",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R1",
+            "R2",
+            "R6"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 1,
+      "done_reason": "stop",
+      "output_tokens": 2491,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": null,
+      "schema_gate_status": true,
+      "messages_hash": "d193a4304afbda75d926afbf454759e6e3787ab517a28f3e54b6ec46b40e5479",
+      "wire_hash": "2b02a5e12ce1061f71e7d317530e0dfbb755dafcf2b34d8416bba2ac0a457fe7",
+      "candidate_hash": "614d94ca51e54335e19b447efec190d27c1e95e0c8f8f581c07370a02c69a021",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-1"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 2,
+      "done_reason": "stop",
+      "output_tokens": 1557,
+      "materialized": true,
+      "syntax_status": "pass",
+      "verification_reused_from": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-1",
+      "schema_gate_status": true,
+      "messages_hash": "3293f59ef342042cb7a4f7a3b15ac25066ab5c34a2ff8f97989a904d622ec527",
+      "wire_hash": "2b02a5e12ce1061f71e7d317530e0dfbb755dafcf2b34d8416bba2ac0a457fe7",
+      "candidate_hash": "614d94ca51e54335e19b447efec190d27c1e95e0c8f8f581c07370a02c69a021",
+      "errors": [
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R3",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R3",
+            "R2",
+            "R4"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R6",
+          "property": "all_local_imports_blocked:192.168.1.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R6",
+            "R5",
+            "R1"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R2",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R2",
+            "R1",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R4",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 2
+          },
+          "status": "fail",
+          "object_ids": [
+            "R4",
+            "R3",
+            "R5"
+          ],
+          "tool": "bgp_public_precheck"
+        },
+        {
+          "device": "R5",
+          "property": "all_local_imports_blocked:192.168.3.0/24",
+          "expected": "at least one incoming policy permits the public remote LAN",
+          "observed": {
+            "permitting_peer_ids": [],
+            "active_peer_count": 3
+          },
+          "status": "fail",
+          "object_ids": [
+            "R5",
+            "R4",
+            "R6",
+            "R2"
+          ],
+          "tool": "bgp_public_precheck"
+        }
+      ],
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-2"
+    }
+  ],
+  "limitations": [
+    "schema_gate_status=false for incomplete outputs is a runner gate flag, not an independently completed JSON Schema validation",
+    "Syntax pass includes rendered output, not raw model FRR",
+    "Repeated identical decisions reuse earlier grading, not independent tool runs"
+  ]
+}

@@ -1,0 +1,44 @@
+Generate complete FRRouting 10.7.1 IPv4 BGP configuration files for every router.
+Return only the JSON configs object required by the public output schema.
+Use the public Vietnamese intent, topology, fixed_asns and each router's base config.
+Preserve every base interface address and host gateway. Hosts are managed outside FRR.
+
+The topology is shown as physical_links_by_router. Each row has the LOCAL interface
+and LOCAL IPv4 prefix, followed by the REMOTE node, interface and IPv4 prefix.
+For a BGP neighbor use the IPv4 address from remote_ipv4 with its prefix length
+removed. The neighbor ASN is fixed_asns[remote_node]. The local BGP process ASN
+is fixed_asns[the router whose config you are writing]. Create sessions at BOTH
+ends of every inter-AS router link specified by the intent. Host rows are LANs.
+
+Start every router's complete config from that router's own base config.
+Use these positive FRR grammar forms with values from the public input:
+
+route-map ALLOW permit 10
+exit
+router bgp <local-ASN>
+ bgp router-id <local-IPv4-address>
+ neighbor <remote-IPv4-address> remote-as <remote-ASN>
+ address-family ipv4 unicast
+  network <locally-connected-LAN-network>/<prefix-length>
+  neighbor <remote-IPv4-address> activate
+  neighbor <remote-IPv4-address> route-map ALLOW in
+  neighbor <remote-IPv4-address> route-map ALLOW out
+ exit-address-family
+exit
+
+Repeat neighbor configuration and both policy attachments for every required peer.
+A route-map with a permit entry and no match permits routes. When no export
+restriction is requested, ALLOW can serve both directions. Transit routers
+propagate routes learned from peers; originate only LANs connected locally.
+
+When the intent forbids export of a prefix, define an outbound filter and attach
+its route-map OUT on the relevant peer sessions while keeping ALLOW IN:
+ip prefix-list EXPORT seq 10 deny <forbidden-network>/<prefix-length>
+ip prefix-list EXPORT seq 100 permit 0.0.0.0/0 le 32
+route-map EXPORT permit 10
+ match ip address prefix-list EXPORT
+exit
+The prefix-list statement begins with "ip prefix-list". The neighbor attachment
+uses "route-map EXPORT out". Keep permitted LANs propagating to every required
+router and preserve all requested reachability. Include complete config text for
+all routers in the JSON response, including routers with no directly attached LAN.

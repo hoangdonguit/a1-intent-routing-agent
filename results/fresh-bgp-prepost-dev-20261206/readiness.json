@@ -1,0 +1,20 @@
+{
+  "status": "offline_verified_lab_pending",
+  "version": "fresh-bgp-control-atomic-prepost-v1",
+  "tests": {
+    "related_passed": 91,
+    "new_contract_passed": 14,
+    "kind": "unit/contract fixtures; not live model/lab"
+  },
+  "actual_pilot_calls": 0,
+  "cases": [
+    "dev_ebgp_prefix_02",
+    "dev_ebgp_prefix_01"
+  ],
+  "max_calls": 12,
+  "max_repairs_per_case": 5,
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "output": "runs/fresh-bgp-prepost-dev-20261206-01",
+  "reused_evidence": "results/patch-contract-study-20261206/completed.json",
+  "primary_and_grader": "unchanged"
+}

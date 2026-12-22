@@ -1,0 +1,14 @@
+--- a/synet.py
++++ b/synet.py
+@@ -49,6 +49,11 @@
+     print "XXXXX Synthesis time for %s is %s" % (args.initial_inputs.split('/')[-1].split('.')[0], end - start)
+     outdir = "configs/%s" % (args.initial_inputs.split('/')[-1].split('.')[0] + '-configs')
+     print "Generating configs to ", outdir
++    import os, json
++    if os.environ.get('A1_MODEL_JSON'):
++        with open(os.environ['A1_MODEL_JSON'], 'w') as output:
++            json.dump({'static_routes': syn.static_routes,
++                       'ospf_costs': [[a,b,c.as_long()] for (a,b),c in syn.ospf_costs.items()]}, output)
+     syn.gen_configs(outdir)
+ 
+ 

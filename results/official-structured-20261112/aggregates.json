@@ -1,0 +1,1270 @@
+[
+  {
+    "method": "B0",
+    "task_group": "ALL",
+    "planned": 72,
+    "attempted": 72,
+    "pass": 18,
+    "fail": 0,
+    "unsupported": 36,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 36,
+    "syntax_trial_denominator": 72,
+    "syntax_pass_evaluations": 36,
+    "evaluation_denominator": 36,
+    "verified_pass_rate": 0.25,
+    "scoreable": 18,
+    "pass_per_scoreable": 1.0,
+    "generation_calls": null,
+    "repair_distribution": {
+      "None": 72
+    },
+    "first_errors": {
+      "None:None": 54,
+      "batfish_verifier:batfish_environment": 18
+    },
+    "input_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    },
+    "output_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    },
+    "llm_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    },
+    "verifier_seconds": {
+      "sum_known": 799.0648937490006,
+      "known_trials": 36,
+      "denominator": 72,
+      "median_known": 22.477510193999933
+    },
+    "trial_total_seconds": {
+      "sum_known": 820.7542910820208,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 7.752119710003171
+    },
+    "solver_seconds": {
+      "sum_known": 15.625737387002403,
+      "known_trials": 36,
+      "denominator": 72,
+      "median_known": 0.41471425250000493
+    }
+  },
+  {
+    "method": "B0",
+    "task_group": "static",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 18,
+    "fail": 0,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 1.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 1.0,
+    "generation_calls": null,
+    "repair_distribution": {
+      "None": 18
+    },
+    "first_errors": {
+      "None:None": 18
+    },
+    "input_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "output_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "llm_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "verifier_seconds": {
+      "sum_known": 318.4180127180007,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 15.385271313498379
+    },
+    "trial_total_seconds": {
+      "sum_known": 328.41036359299324,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 15.951315547998092
+    },
+    "solver_seconds": {
+      "sum_known": 8.162760188002721,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.464582414002507
+    }
+  },
+  {
+    "method": "B0",
+    "task_group": "ospf",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 18,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 0,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": null,
+    "repair_distribution": {
+      "None": 18
+    },
+    "first_errors": {
+      "None:None": 18
+    },
+    "input_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "output_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "llm_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "verifier_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "trial_total_seconds": {
+      "sum_known": 1.1533113250116003,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.06404257750182296
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B0",
+    "task_group": "ebgp_prefix",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 18,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 0,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": null,
+    "repair_distribution": {
+      "None": 18
+    },
+    "first_errors": {
+      "None:None": 18
+    },
+    "input_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "output_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "llm_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "verifier_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "trial_total_seconds": {
+      "sum_known": 1.206447783017893,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.06424823450299755
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B0",
+    "task_group": "path_regression",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": null,
+    "repair_distribution": {
+      "None": 18
+    },
+    "first_errors": {
+      "batfish_verifier:batfish_environment": 18
+    },
+    "input_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "output_tokens": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "llm_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    },
+    "verifier_seconds": {
+      "sum_known": 480.6468810309999,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 26.944389363000028
+    },
+    "trial_total_seconds": {
+      "sum_known": 489.9841683809981,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 27.435172332000093
+    },
+    "solver_seconds": {
+      "sum_known": 7.462977198999681,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.4146337600002994
+    }
+  },
+  {
+    "method": "B1",
+    "task_group": "ALL",
+    "planned": 72,
+    "attempted": 72,
+    "pass": 3,
+    "fail": 51,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 37,
+    "syntax_trial_denominator": 72,
+    "syntax_pass_evaluations": 37,
+    "evaluation_denominator": 72,
+    "verified_pass_rate": 0.041666666666666664,
+    "scoreable": 54,
+    "pass_per_scoreable": 0.05555555555555555,
+    "generation_calls": 72,
+    "repair_distribution": {
+      "0": 72
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 21,
+      "lab_ping_tester:intent.path": 9,
+      "syntax_checker:vtysh_parser": 28,
+      "syntax_checker:daemon_load": 2,
+      "lab_ping_tester:bgp_ipv4_activation": 1,
+      "output_parser:model_output": 5,
+      "batfish_verifier:batfish_environment": 3
+    },
+    "input_tokens": {
+      "sum_known": 100893,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 1274.5
+    },
+    "output_tokens": {
+      "sum_known": 59542,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 561.5
+    },
+    "llm_seconds": {
+      "sum_known": 3542.651601996,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 34.8635758585
+    },
+    "verifier_seconds": {
+      "sum_known": 1072.7001488349981,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 18.848148679000587
+    },
+    "trial_total_seconds": {
+      "sum_known": 4639.2737377129715,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 50.00874528750137
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B1",
+    "task_group": "static",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 3,
+    "fail": 15,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.16666666666666666,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.16666666666666666,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 9,
+      "lab_ping_tester:intent.path": 6
+    },
+    "input_tokens": {
+      "sum_known": 20961,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1194.0
+    },
+    "output_tokens": {
+      "sum_known": 8352,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 464.0
+    },
+    "llm_seconds": {
+      "sum_known": 493.559168017,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 27.044502917
+    },
+    "verifier_seconds": {
+      "sum_known": 409.5126397380154,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 22.616607549003675
+    },
+    "trial_total_seconds": {
+      "sum_known": 909.0096681309951,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 50.00874528750137
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B1",
+    "task_group": "ospf",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 18,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "syntax_checker:vtysh_parser": 18
+    },
+    "input_tokens": {
+      "sum_known": 21771,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1239.0
+    },
+    "output_tokens": {
+      "sum_known": 11717,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 647.0
+    },
+    "llm_seconds": {
+      "sum_known": 695.674055231,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 38.564811262999996
+    },
+    "verifier_seconds": {
+      "sum_known": 7.376460781997594,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.4119100165007694
+    },
+    "trial_total_seconds": {
+      "sum_known": 709.2029680570049,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 39.323141712000506
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B1",
+    "task_group": "ebgp_prefix",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 18,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 1,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 1,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "syntax_checker:vtysh_parser": 10,
+      "syntax_checker:daemon_load": 2,
+      "lab_ping_tester:bgp_ipv4_activation": 1,
+      "output_parser:model_output": 5
+    },
+    "input_tokens": {
+      "sum_known": 33510,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1814.0
+    },
+    "output_tokens": {
+      "sum_known": 31231,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1704.0
+    },
+    "llm_seconds": {
+      "sum_known": 1996.490688481,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 111.54133762250001
+    },
+    "verifier_seconds": {
+      "sum_known": 114.65542965498491,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 0.7448265334974167
+    },
+    "trial_total_seconds": {
+      "sum_known": 2117.237236746973,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 112.62922482899376
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "B1",
+    "task_group": "path_regression",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "batfish_verifier:batfish_environment": 3,
+      "lab_ping_tester:intent.reachability": 12,
+      "lab_ping_tester:intent.path": 3
+    },
+    "input_tokens": {
+      "sum_known": 24651,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1370.0
+    },
+    "output_tokens": {
+      "sum_known": 8242,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 464.0
+    },
+    "llm_seconds": {
+      "sum_known": 356.927690267,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 19.870999306
+    },
+    "verifier_seconds": {
+      "sum_known": 541.1556186600002,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 29.90648070100042
+    },
+    "trial_total_seconds": {
+      "sum_known": 903.8238647779983,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 50.001003004500035
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A1",
+    "task_group": "ALL",
+    "planned": 72,
+    "attempted": 72,
+    "pass": 3,
+    "fail": 51,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 36,
+    "syntax_trial_denominator": 72,
+    "syntax_pass_evaluations": 111,
+    "evaluation_denominator": 327,
+    "verified_pass_rate": 0.041666666666666664,
+    "scoreable": 54,
+    "pass_per_scoreable": 0.05555555555555555,
+    "generation_calls": 327,
+    "repair_distribution": {
+      "0": 21,
+      "5": 51
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 21,
+      "lab_ping_tester:intent.path": 9,
+      "syntax_checker:vtysh_parser": 27,
+      "syntax_checker:daemon_load": 3,
+      "output_parser:model_output": 6,
+      "batfish_verifier:batfish_environment": 3
+    },
+    "input_tokens": {
+      "sum_known": 708015,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 9875.5
+    },
+    "output_tokens": {
+      "sum_known": 297153,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 3358.0
+    },
+    "llm_seconds": {
+      "sum_known": 21455.880156769,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 207.51561466200002
+    },
+    "verifier_seconds": {
+      "sum_known": 2853.756591011967,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 22.265480664005736
+    },
+    "trial_total_seconds": {
+      "sum_known": 24361.998785489963,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 249.67662477249905
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A1",
+    "task_group": "static",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 3,
+    "fail": 15,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 93,
+    "evaluation_denominator": 93,
+    "verified_pass_rate": 0.16666666666666666,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.16666666666666666,
+    "generation_calls": 93,
+    "repair_distribution": {
+      "0": 3,
+      "5": 15
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 9,
+      "lab_ping_tester:intent.path": 6
+    },
+    "input_tokens": {
+      "sum_known": 145401,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 9577.0
+    },
+    "output_tokens": {
+      "sum_known": 43977,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 2839.0
+    },
+    "llm_seconds": {
+      "sum_known": 2665.423506168,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 172.35262130249998
+    },
+    "verifier_seconds": {
+      "sum_known": 2122.5499399580003,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 127.64924145300392
+    },
+    "trial_total_seconds": {
+      "sum_known": 4803.8683568509805,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 300.31933099199523
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A1",
+    "task_group": "ospf",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 18,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 108,
+    "verified_pass_rate": 0.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 108,
+    "repair_distribution": {
+      "5": 18
+    },
+    "first_errors": {
+      "syntax_checker:vtysh_parser": 18
+    },
+    "input_tokens": {
+      "sum_known": 190026,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 10714.0
+    },
+    "output_tokens": {
+      "sum_known": 70218,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 3877.0
+    },
+    "llm_seconds": {
+      "sum_known": 4386.757426565,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 242.8796677735
+    },
+    "verifier_seconds": {
+      "sum_known": 43.07362620395725,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 2.396159110998269
+    },
+    "trial_total_seconds": {
+      "sum_known": 4442.132093669985,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 245.92995153300217
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A1",
+    "task_group": "ebgp_prefix",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 18,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 108,
+    "verified_pass_rate": 0.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 108,
+    "repair_distribution": {
+      "5": 18
+    },
+    "first_errors": {
+      "syntax_checker:daemon_load": 3,
+      "output_parser:model_output": 6,
+      "syntax_checker:vtysh_parser": 9
+    },
+    "input_tokens": {
+      "sum_known": 347937,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 19218.0
+    },
+    "output_tokens": {
+      "sum_known": 174705,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 8785.0
+    },
+    "llm_seconds": {
+      "sum_known": 14053.822157928,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 705.057519617
+    },
+    "verifier_seconds": {
+      "sum_known": 150.03221668801268,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 2.5280676530001074
+    },
+    "trial_total_seconds": {
+      "sum_known": 14222.252521221997,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 728.3129799429989
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A1",
+    "task_group": "path_regression",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "batfish_verifier:batfish_environment": 3,
+      "lab_ping_tester:intent.reachability": 12,
+      "lab_ping_tester:intent.path": 3
+    },
+    "input_tokens": {
+      "sum_known": 24651,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1370.0
+    },
+    "output_tokens": {
+      "sum_known": 8253,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 463.5
+    },
+    "llm_seconds": {
+      "sum_known": 349.877066108,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 19.593435206000002
+    },
+    "verifier_seconds": {
+      "sum_known": 538.1008081619967,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 28.706637497500196
+    },
+    "trial_total_seconds": {
+      "sum_known": 893.7458137469989,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 48.37723830249979
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A2",
+    "task_group": "ALL",
+    "planned": 72,
+    "attempted": 72,
+    "pass": 3,
+    "fail": 38,
+    "unsupported": 0,
+    "environment_error": 31,
+    "missing": 0,
+    "ever_syntax_pass": 46,
+    "syntax_trial_denominator": 72,
+    "syntax_pass_evaluations": 112,
+    "evaluation_denominator": 279,
+    "verified_pass_rate": 0.041666666666666664,
+    "scoreable": 41,
+    "pass_per_scoreable": 0.07317073170731707,
+    "generation_calls": 279,
+    "repair_distribution": {
+      "0": 21,
+      "5": 38,
+      "2": 4,
+      "1": 9
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 21,
+      "lab_ping_tester:intent.path": 9,
+      "syntax_checker:vtysh_parser": 27,
+      "syntax_checker:daemon_load": 3,
+      "output_parser:model_output": 6,
+      "batfish_verifier:batfish_environment": 3
+    },
+    "input_tokens": {
+      "sum_known": 667402,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 11273.5
+    },
+    "output_tokens": {
+      "sum_known": 226801,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 2927.0
+    },
+    "llm_seconds": {
+      "sum_known": 17006.560776768998,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 193.93720893
+    },
+    "verifier_seconds": {
+      "sum_known": 3700.1948231250285,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 31.931756056000154
+    },
+    "trial_total_seconds": {
+      "sum_known": 20800.50077504301,
+      "known_trials": 72,
+      "denominator": 72,
+      "median_known": 227.63301705649792
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 72,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A2",
+    "task_group": "static",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 3,
+    "fail": 12,
+    "unsupported": 0,
+    "environment_error": 3,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 84,
+    "evaluation_denominator": 84,
+    "verified_pass_rate": 0.16666666666666666,
+    "scoreable": 15,
+    "pass_per_scoreable": 0.2,
+    "generation_calls": 84,
+    "repair_distribution": {
+      "0": 3,
+      "5": 12,
+      "2": 3
+    },
+    "first_errors": {
+      "None:None": 3,
+      "lab_ping_tester:intent.reachability": 9,
+      "lab_ping_tester:intent.path": 6
+    },
+    "input_tokens": {
+      "sum_known": 189771,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 13622.0
+    },
+    "output_tokens": {
+      "sum_known": 41826,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 2839.0
+    },
+    "llm_seconds": {
+      "sum_known": 2800.230951443,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 189.055516401
+    },
+    "verifier_seconds": {
+      "sum_known": 2000.1337113840345,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 130.0180081325052
+    },
+    "trial_total_seconds": {
+      "sum_known": 4827.976261595999,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 345.14392567449977
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A2",
+    "task_group": "ospf",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 18,
+    "unsupported": 0,
+    "environment_error": 0,
+    "missing": 0,
+    "ever_syntax_pass": 0,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 0,
+    "evaluation_denominator": 108,
+    "verified_pass_rate": 0.0,
+    "scoreable": 18,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 108,
+    "repair_distribution": {
+      "5": 18
+    },
+    "first_errors": {
+      "syntax_checker:vtysh_parser": 18
+    },
+    "input_tokens": {
+      "sum_known": 217720,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 12280.0
+    },
+    "output_tokens": {
+      "sum_known": 59388,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 3413.5
+    },
+    "llm_seconds": {
+      "sum_known": 3867.8350136970002,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 222.5821376465
+    },
+    "verifier_seconds": {
+      "sum_known": 26.542885016984656,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1.1898542394956166
+    },
+    "trial_total_seconds": {
+      "sum_known": 3931.1881141380145,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 225.79916670649982
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A2",
+    "task_group": "ebgp_prefix",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 8,
+    "unsupported": 0,
+    "environment_error": 10,
+    "missing": 0,
+    "ever_syntax_pass": 10,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 10,
+    "evaluation_denominator": 69,
+    "verified_pass_rate": 0.0,
+    "scoreable": 8,
+    "pass_per_scoreable": 0.0,
+    "generation_calls": 69,
+    "repair_distribution": {
+      "1": 9,
+      "5": 8,
+      "2": 1
+    },
+    "first_errors": {
+      "syntax_checker:daemon_load": 3,
+      "output_parser:model_output": 6,
+      "syntax_checker:vtysh_parser": 9
+    },
+    "input_tokens": {
+      "sum_known": 235260,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 8976.0
+    },
+    "output_tokens": {
+      "sum_known": 117334,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 4500.5
+    },
+    "llm_seconds": {
+      "sum_known": 9983.547893844,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 377.00792100699994
+    },
+    "verifier_seconds": {
+      "sum_known": 1129.3836335320098,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 96.35819481300496
+    },
+    "trial_total_seconds": {
+      "sum_known": 11136.412106340995,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 465.4523437149992
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  },
+  {
+    "method": "A2",
+    "task_group": "path_regression",
+    "planned": 18,
+    "attempted": 18,
+    "pass": 0,
+    "fail": 0,
+    "unsupported": 0,
+    "environment_error": 18,
+    "missing": 0,
+    "ever_syntax_pass": 18,
+    "syntax_trial_denominator": 18,
+    "syntax_pass_evaluations": 18,
+    "evaluation_denominator": 18,
+    "verified_pass_rate": 0.0,
+    "scoreable": 0,
+    "pass_per_scoreable": null,
+    "generation_calls": 18,
+    "repair_distribution": {
+      "0": 18
+    },
+    "first_errors": {
+      "batfish_verifier:batfish_environment": 3,
+      "lab_ping_tester:intent.reachability": 12,
+      "lab_ping_tester:intent.path": 3
+    },
+    "input_tokens": {
+      "sum_known": 24651,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 1370.0
+    },
+    "output_tokens": {
+      "sum_known": 8253,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 463.5
+    },
+    "llm_seconds": {
+      "sum_known": 354.946917785,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 19.417478307499998
+    },
+    "verifier_seconds": {
+      "sum_known": 544.1345931919998,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 29.964691654000035
+    },
+    "trial_total_seconds": {
+      "sum_known": 904.9242929680021,
+      "known_trials": 18,
+      "denominator": 18,
+      "median_known": 49.686577003000366
+    },
+    "solver_seconds": {
+      "sum_known": null,
+      "known_trials": 0,
+      "denominator": 18,
+      "median_known": null
+    }
+  }
+]

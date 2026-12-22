@@ -1,0 +1,10 @@
+{
+  "source": "runs/bgp-object-study-20261122-01/session-1795313464796381699/dev_ebgp_prefix_02--sender-allows-receiver-denies/result.json",
+  "result_sha256": "f3f6fd8cc5b1b55100a70096e0d2f080aa185ffce2a07d87c83df99ca7d6b0ee",
+  "receiver_absence_checks_pass": 5,
+  "actual_sender_leaks": 2,
+  "leak_evidence_verified": true,
+  "conclusion": "Receiver RIB absence cannot prove no-export; sender leak remains fail",
+  "new_lab_calls": 0,
+  "new_model_calls": 0
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 539,
+  "rule": "Split the M6 extension cases (static/OSPF/path) into ext-dev and ext-holdout. Offline, deterministic.",
+  "groups": {
+    "static": {
+      "ext_dev": [
+        "extension_static_01",
+        "extension_static_02",
+        "extension_static_04",
+        "extension_static_07"
+      ],
+      "ext_holdout": [
+        "extension_static_03",
+        "extension_static_05",
+        "extension_static_06",
+        "extension_static_08"
+      ],
+      "detour": {
+        "extension_static_01": true,
+        "extension_static_02": false,
+        "extension_static_03": false,
+        "extension_static_04": false,
+        "extension_static_05": true,
+        "extension_static_06": true,
+        "extension_static_07": true,
+        "extension_static_08": true
+      }
+    },
+    "ospf": {
+      "ext_dev": [
+        "extension_ospf_04",
+        "extension_ospf_05",
+        "extension_ospf_07",
+        "extension_ospf_08"
+      ],
+      "ext_holdout": [
+        "extension_ospf_01",
+        "extension_ospf_02",
+        "extension_ospf_03",
+        "extension_ospf_06"
+      ],
+      "detour": {
+        "extension_ospf_01": true,
+        "extension_ospf_02": false,
+        "extension_ospf_03": true,
+        "extension_ospf_04": true,
+        "extension_ospf_05": false,
+        "extension_ospf_06": true,
+        "extension_ospf_07": false,
+        "extension_ospf_08": true
+      }
+    },
+    "path_regression": {
+      "ext_dev": [
+        "extension_path_regression_02",
+        "extension_path_regression_03",
+        "extension_path_regression_04",
+        "extension_path_regression_08"
+      ],
+      "ext_holdout": [
+        "extension_path_regression_01",
+        "extension_path_regression_05",
+        "extension_path_regression_06",
+        "extension_path_regression_07"
+      ],
+      "detour": {
+        "extension_path_regression_01": true,
+        "extension_path_regression_02": true,
+        "extension_path_regression_03": true,
+        "extension_path_regression_04": true,
+        "extension_path_regression_05": true,
+        "extension_path_regression_06": true,
+        "extension_path_regression_07": true,
+        "extension_path_regression_08": true
+      }
+    }
+  }
+}

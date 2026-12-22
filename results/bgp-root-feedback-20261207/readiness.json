@@ -1,0 +1,84 @@
+{
+  "status": "new_global_candidate_real_FRR_pass_lab_pending",
+  "tests_passed": 108,
+  "model_calls": 2,
+  "input_tokens": 13885,
+  "output_tokens": 1956,
+  "http_seconds": 306.42370849798317,
+  "FRR_syntax": {
+    "pass": 18
+  },
+  "full_pass": false,
+  "parent_promoted": false,
+  "model_and_grader": "same pinned7B/same grader;experimental patch contract/feedback/budget changed separately",
+  "diagnostics": [
+    {
+      "run": "runs/bgp-root-feedback-probe-20261207-01",
+      "summary": {
+        "status": "fail",
+        "network_checks": "not_run",
+        "calls_started": 1,
+        "metrics": {
+          "input_tokens": 7560,
+          "output_tokens": 1312,
+          "api_total_seconds": 209.023679859,
+          "api_load_seconds": 0.000840957,
+          "api_prompt_eval_seconds": 6.280347,
+          "api_eval_seconds": 202.717823
+        },
+        "metrics_unavailable": {},
+        "http_seconds": 209.03298944799462,
+        "done_reason": "stop",
+        "gate": "atomic_admission",
+        "decision": {
+          "decision": "reject",
+          "reason": "cycle",
+          "parent_sha256": "35b5e54cc861c7d062cae77b3abedf4725f8c69dbce8ff2e1bface343f03c2d1",
+          "candidate_sha256": "4f9ff7b7b0b067897e86043d34c0af7a35760f114e3d02456576f0e14abe1463"
+        }
+      },
+      "sha256": {
+        "runs/bgp-root-feedback-probe-20261207-01/payload.json": "f65e2894db40e8ce981dae0ea1cb3b010de972591d617725439192bd48bbf9a6",
+        "runs/bgp-root-feedback-probe-20261207-01/feedback.json": "b065cd022de3e182acffc2e2191a77982892329806000cb24135739bf859f691",
+        "runs/bgp-root-feedback-probe-20261207-01/raw-response.json": "fc0dacec2035bb0ec0e664ecf024b5b0e9d12a3c90eacf67e95b4fccc472628b",
+        "runs/bgp-root-feedback-probe-20261207-01/patch.json": "9215da3b88e788b960db6e3d48cf08f1b0686b91d8f1d2751b5c500a262cf816",
+        "runs/bgp-root-feedback-probe-20261207-01/candidate-ir.json": "04d845d3065ae286e9503241e40d35b1684fb096c7211072cd6cc04eae2d0976",
+        "runs/bgp-root-feedback-probe-20261207-01/summary.json": "6159b8941dba26c155f0414ed59f5998216d6770760727f3838da0e24fe00109",
+        "runs/bgp-root-feedback-probe-20261207-01/manifest.json": "afcd5ed2d727903c8bab2051bf8a1d6f30a080c03023c4bb2ab6bb2225521b87"
+      }
+    },
+    {
+      "run": "runs/bgp-global-policy-probe-20261207-01",
+      "summary": {
+        "status": "pass",
+        "network_checks": "not_run",
+        "calls_started": 1,
+        "metrics": {
+          "input_tokens": 6325,
+          "output_tokens": 644,
+          "api_total_seconds": 97.381465814,
+          "api_load_seconds": 0.000854302,
+          "api_prompt_eval_seconds": 10.999797,
+          "api_eval_seconds": 86.134788
+        },
+        "metrics_unavailable": {},
+        "http_seconds": 97.39071904998855,
+        "done_reason": "stop",
+        "gate": "codec_render_only",
+        "action_count": 8,
+        "candidate_sha256": "ba614b4d2e5b7a7f4ab8e215baa7493ef0ebf68e0dc5fc153ea2cb103cb46536",
+        "full_pass": false
+      },
+      "sha256": {
+        "runs/bgp-global-policy-probe-20261207-01/payload.json": "021db533bf6250835916df55c51e044c3adea005e9a7a9a273d2490dbe5e0218",
+        "runs/bgp-global-policy-probe-20261207-01/feedback.json": "4956d29e175a6422849739f94c11821551d8c06aaa5cedb4c4780c5dd9d2dcfb",
+        "runs/bgp-global-policy-probe-20261207-01/raw-response.json": "76e390df1970eb4040780247f6e84481e063d0f582c069281e2d9606d0bc137f",
+        "runs/bgp-global-policy-probe-20261207-01/patch.json": "78bd1b88c33330271bcd21e7680846bde8b7c297d049dec92d7d176684e98ac9",
+        "runs/bgp-global-policy-probe-20261207-01/candidate-ir.json": "6c956ecbea4b6757824255ea250c0875f0314e8ce8afeb7de102b522f3aaae89",
+        "runs/bgp-global-policy-probe-20261207-01/summary.json": "1eb67c65ebc60c0e37fc097dec79aa900ca144a4969f86fd95795914650e777c",
+        "runs/bgp-global-policy-probe-20261207-01/manifest.json": "a0cf6644bdbcf8010b761570c847fd909ff3a0afeb67ad771113c39273ecd7ae"
+      }
+    }
+  ],
+  "lab_output": "runs/bgp-global-policy-lab-20261207-01/summary.json"
+}

@@ -1,0 +1,128 @@
+{
+  "timeout_continuation": {
+    "source": "runs/generation-timeout-probe-20261117-03/summary.json",
+    "sha256": "c8b6539fcef4d5f1c896a7cb80cb2a108bd3f47236a5dcaaf5a62b00aa9de926",
+    "summary": {
+      "scope": "3 exact timeout requests from repeat0; fresh diagnostic, no model retry inside original trial, no lab",
+      "planned": 3,
+      "attempted": 3,
+      "completed_responses": 3,
+      "first_error": null,
+      "counts": {
+        "fail": 3
+      },
+      "records": [
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "method": "A1",
+          "status": "fail",
+          "gate": "output_contract_or_policy",
+          "http_seconds": 650.075223134,
+          "metrics": {
+            "input_tokens": 5008,
+            "output_tokens": 2794,
+            "api_total_seconds": 650.074393039,
+            "api_load_seconds": 3.791513008,
+            "api_prompt_eval_seconds": 5.300101,
+            "api_eval_seconds": 640.9647
+          },
+          "tool_statuses": {},
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/generation-timeout-probe-20261117-03/dev_ebgp_prefix_01-A1/record.json"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "method": "A2",
+          "status": "fail",
+          "gate": "observed_candidate_failure",
+          "http_seconds": 802.273946664,
+          "metrics": {
+            "input_tokens": 9030,
+            "output_tokens": 1985,
+            "api_total_seconds": 802.273059839,
+            "api_load_seconds": 0.000943253,
+            "api_prompt_eval_seconds": 8.142339,
+            "api_eval_seconds": 793.708152
+          },
+          "tool_statuses": {
+            "syntax_checker": "pass",
+            "protocol_scope": "pass",
+            "batfish_verifier": "fail"
+          },
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/generation-timeout-probe-20261117-03/dev_ebgp_prefix_01-A2/record.json"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "method": "A2",
+          "status": "fail",
+          "gate": "observed_candidate_failure",
+          "http_seconds": 830.3417696660003,
+          "metrics": {
+            "input_tokens": 9085,
+            "output_tokens": 2138,
+            "api_total_seconds": 830.341079358,
+            "api_load_seconds": 0.000844891,
+            "api_prompt_eval_seconds": 10.030452,
+            "api_eval_seconds": 819.679805
+          },
+          "tool_statuses": {
+            "syntax_checker": "pass",
+            "protocol_scope": "pass",
+            "batfish_verifier": "fail"
+          },
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/generation-timeout-probe-20261117-03/dev_ebgp_prefix_02-A2/record.json"
+        }
+      ],
+      "interpretation": "No full pass without lab; original9timeouts unchanged; missing metrics remain null"
+    }
+  },
+  "bgp_recipe_diagnostic": {
+    "source": "runs/dev-bgp-recipe-v5-20261117/summary.json",
+    "sha256": "65fa6ea1e84c6b9031b251914151ec174545f143c0f6a026992395c82d3667f2",
+    "summary": {
+      "scope": "dev recipe diagnostic; no lab applied",
+      "planned": 2,
+      "completed_responses": 2,
+      "records": [
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "status": "fail",
+          "gate": "observed_candidate_failure",
+          "tool_statuses": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 2807,
+            "output_tokens": 2214,
+            "api_total_seconds": 223.816241129,
+            "api_load_seconds": 4.543497734,
+            "api_prompt_eval_seconds": 2.991415,
+            "api_eval_seconds": 216.271545
+          },
+          "http_seconds": 223.816978285,
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-bgp-recipe-v5-20261117/dev_ebgp_prefix_01/record.json"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "status": "fail",
+          "gate": "observed_candidate_failure",
+          "tool_statuses": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 2823,
+            "output_tokens": 2278,
+            "api_total_seconds": 223.375716312,
+            "api_load_seconds": 0.000622096,
+            "api_prompt_eval_seconds": 2.470278,
+            "api_eval_seconds": 220.65275
+          },
+          "http_seconds": 223.37640145399928,
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-bgp-recipe-v5-20261117/dev_ebgp_prefix_02/record.json"
+        }
+      ],
+      "first_error": null,
+      "full_case_acceptance": false
+    }
+  },
+  "scope": "Separate development diagnostics after power loss; original campaigns unchanged. No full pass without lab."
+}

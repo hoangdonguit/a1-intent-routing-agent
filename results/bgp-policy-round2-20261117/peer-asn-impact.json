@@ -1,0 +1,50 @@
+{
+  "scope": "Source-config public peer binding inventory only; not historical re-evaluation, no original verdicts changed or prompt tuning on eval",
+  "sources": [
+    {
+      "source": "runs/evaluation-official-vietnamese-power-continuation-01/results.json",
+      "source_sha256": "d70e0f0a456e4fd66274faab8ee1578dd3154f2ea4e1a5c78c24ae7ed03cd09a",
+      "scanned_bgp_rounds": 218,
+      "rounds_with_no_complete_config": 16,
+      "affected_rounds": 0,
+      "affected_old_pass_trials": 0,
+      "records": []
+    },
+    {
+      "source": "runs/evaluation-official-structured-continuation-02/results.json",
+      "source_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+      "scanned_bgp_rounds": 108,
+      "rounds_with_no_complete_config": 87,
+      "affected_rounds": 1,
+      "affected_old_pass_trials": 0,
+      "records": [
+        {
+          "case_id": "evaluation_ebgp_prefix_03",
+          "method": "A2",
+          "repeat": 1,
+          "old_trial_status": "environment_error",
+          "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/record.json",
+          "new_peer_binding_errors": [
+            {
+              "device": "R5",
+              "property": "bgp_peer_asn",
+              "expected": {
+                "peer": "10.6.7.1",
+                "remote_as": 65002,
+                "source": "public topology and fixed_asns"
+              },
+              "observed": {
+                "remote_as": 6002,
+                "line": 23
+              },
+              "evidence": [
+                "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/candidate/R5.conf"
+              ],
+              "status": "fail"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

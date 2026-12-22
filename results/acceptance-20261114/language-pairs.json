@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "dev_ebgp_prefix_01",
+    "intent_vi": "Yêu cầu kết nối H1 (192.168.1.10) tới H2 (192.168.2.10). Yêu cầu kết nối H2 (192.168.2.10) tới H1 (192.168.1.10). Chỉ dùng bgp; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến. Thiết lập phiên eBGP IPv4 ở cả hai đầu của mọi link router–router có ASN khác nhau trong topology, dùng ASN cố định được cung cấp riêng; quảng bá LAN H1/H2/H3. Mọi router khác phải học các LAN được phép bằng BGP; prefix bị cấm export không được học qua BGP.",
+    "intent_en": "Require connectivity from H1 (192.168.1.10) to H2 (192.168.2.10). Require connectivity from H2 (192.168.2.10) to H1 (192.168.1.10). Use BGP only; preserve interface addresses and host gateways, and modify routing only. Establish IPv4 eBGP sessions at both ends of every router-to-router link with different ASNs in the topology, using the separately supplied fixed ASNs; advertise the H1/H2/H3 LANs. All other routers must learn permitted LANs through BGP; prefixes forbidden for export must not be learned through BGP.",
+    "non_intent_payload_identical": true
+  },
+  {
+    "case_id": "dev_ospf_01",
+    "intent_vi": "Yêu cầu kết nối H1 (192.168.1.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H1 → R1 → R2 → H2. Yêu cầu kết nối H2 (192.168.2.10) tới H1 (192.168.1.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R1 → H1. Chỉ dùng ospf; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến. OSPF area 0.0.0.0, quảng bá tất cả LAN, interface nối host passive, các router học LAN xa bằng OSPF. Theo yêu cầu operator gốc, cost mọi interface bằng 10.",
+    "intent_en": "Require connectivity from H1 (192.168.1.10) to H2 (192.168.2.10); every available forwarding path must follow exactly H1 → R1 → R2 → H2. Require connectivity from H2 (192.168.2.10) to H1 (192.168.1.10); every available forwarding path must follow exactly H2 → R2 → R1 → H1. Use OSPF only; preserve interface addresses and host gateways, and modify routing only. Use OSPF area 0.0.0.0, advertise all LANs, make host-facing interfaces passive, and learn remote LANs through OSPF. The original operator requires cost 10 on every interface.",
+    "non_intent_payload_identical": true
+  },
+  {
+    "case_id": "dev_path_regression_01",
+    "intent_vi": "Yêu cầu kết nối H1 (192.168.1.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H1 → R1 → R2 → H2. Yêu cầu kết nối H2 (192.168.2.10) tới H1 (192.168.1.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R1 → H1. Giữ kết nối nền H3 (192.168.3.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H3 → R3 → R2 → H2. Giữ kết nối nền H2 (192.168.2.10) tới H3 (192.168.3.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R3 → H3. Chỉ dùng static; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến.",
+    "intent_en": "Require connectivity from H1 (192.168.1.10) to H2 (192.168.2.10); every available forwarding path must follow exactly H1 → R1 → R2 → H2. Require connectivity from H2 (192.168.2.10) to H1 (192.168.1.10); every available forwarding path must follow exactly H2 → R2 → R1 → H1. Preserve existing connectivity from H3 (192.168.3.10) to H2 (192.168.2.10); every available forwarding path must follow exactly H3 → R3 → R2 → H2. Preserve existing connectivity from H2 (192.168.2.10) to H3 (192.168.3.10); every available forwarding path must follow exactly H2 → R2 → R3 → H3. Use static routing only; preserve interface addresses and host gateways, and modify routing only.",
+    "non_intent_payload_identical": true
+  },
+  {
+    "case_id": "dev_static_01",
+    "intent_vi": "Yêu cầu kết nối H1 (192.168.1.10) tới H2 (192.168.2.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H1 → R1 → R2 → H2. Yêu cầu kết nối H2 (192.168.2.10) tới H1 (192.168.1.10); mọi đường chuyển tiếp khả dụng phải đi đúng chuỗi H2 → R2 → R1 → H1. Chỉ dùng static; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến.",
+    "intent_en": "Require connectivity from H1 (192.168.1.10) to H2 (192.168.2.10); every available forwarding path must follow exactly H1 → R1 → R2 → H2. Require connectivity from H2 (192.168.2.10) to H1 (192.168.1.10); every available forwarding path must follow exactly H2 → R2 → R1 → H1. Use static routing only; preserve interface addresses and host gateways, and modify routing only.",
+    "non_intent_payload_identical": true
+  }
+]

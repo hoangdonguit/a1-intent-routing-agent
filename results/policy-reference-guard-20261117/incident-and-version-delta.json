@@ -1,0 +1,34 @@
+{
+  "old_replay": "runs/bgp-host-lans-v8-lab-20261117/replay",
+  "old_replay_summary_sha256": "2b5f4cdfd928050295cebd71d6c996e32c8a76fcc02992e32af2318b774851c1",
+  "old_verdict_retained": "environment_error",
+  "old_disagreements": 17,
+  "lab_peer_sessions_established": 14,
+  "lab_prefixes_received_total": 0,
+  "second_candidate_was_not_attempted": true,
+  "restore": "pass",
+  "old_batfish_version": "frr-cumulus-default-policy-v3",
+  "new_batfish_version": "frr-cumulus-policy-reference-guard-v4",
+  "new_syntax_version": "frr-10.7.1-loaded-policy-refs-v2",
+  "calibration": "runs/policy-reference-calibration-20261117-02/summary.json",
+  "calibration_sha256": "64ad98afdca5ac614413115f88c05c9c7f516fd87504ea1f2722c277d158a6fd",
+  "source_delta": {
+    "src/a1_intent_routing/verifiers.py": {
+      "before": "a05ad003a265e87e5f6f56bf9b4633eb7a159b4710601bb8d8ad027122e5b1ca",
+      "after": "32ef9477f6b49c649c433eea323f7fedc2157622fa7975ec5df04e5bdc1f4579"
+    },
+    "src/a1_intent_routing/frr_diagnostics.py": {
+      "before": "2af42d1f3ecca41418eeadbafd868bc3ee6b65600ace6a53feaa996c9c131859",
+      "after": "c7e48fbff2007633f2968230609291384067af25fa96bec54d9113ca0540b458"
+    },
+    "src/a1_intent_routing/batfish.py": {
+      "before": "613247b32321bbc31c73d5de2c348c852e8825427237f1f4cb74eee37a73d152",
+      "after": "0f0e3b48fbeb7e1c5fe44d09f31189acdb7948aca5ff8ebb0377e67174637141"
+    },
+    "scripts/replay_saved_dev_lab.py": {
+      "before": "f1f620a9b043fcda9a8e710e8ba7b6a5805b30a2e8b10f0219f2233e037b868b",
+      "after": "4da770c76000e3681ae321c7a0dd1879dafadb7f6aab6eac41fb787c870cc776"
+    }
+  },
+  "interpretation": "FRR accepts load exit0 with unresolved neighbor policy names; actual lab receives no prefixes; Batfish v3 can overpredict. New syntax gate fails unresolved references in final loaded state; BF v4 marks unsupported semantics, not pass. No old result overwritten."
+}

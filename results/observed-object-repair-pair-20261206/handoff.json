@@ -1,0 +1,30 @@
+{
+  "scope": "minimal current BGP repair failure; do not rerun historical campaigns",
+  "parent": "runs/unified-dev-inline-v6-20261205-01/trials/dev_ebgp_prefix_02--A2--0/round-1",
+  "expected": "Preserve required H1/H3 routing and regression while H2 is available at its origin and not exported; keep full mandatory verification",
+  "observed": {
+    "parent": "native missing routes and real H2 advertisements; known nonconnected-origination coverage E, disagreements retained",
+    "4B_object_repair": "duplicate set_originate targets overwrite prior lists; loses H2 declaration; syntax pass/guard fail",
+    "7B_object_repair": "targets export policies with deny defaults; syntax/scope/necessary checks pass, Batfish E with coverage and route failures; no native replay"
+  },
+  "inputs": {
+    "4B": "runs/observed-bgp-object-repair-20261206-01/payload.json",
+    "7B": "runs/observed-bgp-object-repair-7b-20261206-02/payload.json"
+  },
+  "raw_outputs": {
+    "4B": "runs/observed-bgp-object-repair-20261206-01/raw-response.json",
+    "7B": "runs/observed-bgp-object-repair-7b-20261206-02/raw-response.json"
+  },
+  "proofs": [
+    "results/unified-inline-v6-completed-20261206/summary.json",
+    "results/unified-inline-v6-completed-20261206/actual-context-audit.json",
+    "results/observed-object-repair-pair-20261206/atomic-control.json"
+  ],
+  "fixed_in_code_not_yet_model_validated": "Opt-in atomic-v2 rejects duplicate/overlapping writes without union/dedup or fixing values",
+  "do_not_repeat": [
+    "Do not remove coverage guard or choose lab over Batfish",
+    "Do not union repeated model writes as a repair",
+    "Do not infer a 7B advantage from one case/model-family pair",
+    "Do not rerun 216/288 primary or completed v6"
+  ]
+}

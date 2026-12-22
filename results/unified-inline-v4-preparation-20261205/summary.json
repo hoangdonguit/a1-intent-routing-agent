@@ -1,0 +1,203 @@
+{
+  "version": "unified-public-bgp-inline-v4",
+  "tests_passed": 12,
+  "real_artifact_repair_preflights": [
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 6089,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6118,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-1",
+      "method": "A1",
+      "prompt_tokens": 6099,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-1",
+      "method": "A2",
+      "prompt_tokens": 6128,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-2",
+      "method": "A1",
+      "prompt_tokens": 6099,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A1--0/round-2",
+      "method": "A2",
+      "prompt_tokens": 6128,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 6089,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6118,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-1",
+      "method": "A1",
+      "prompt_tokens": 6099,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-1",
+      "method": "A2",
+      "prompt_tokens": 6128,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-2",
+      "method": "A1",
+      "prompt_tokens": 6099,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--A2--0/round-2",
+      "method": "A2",
+      "prompt_tokens": 6128,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--B1--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 6088,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_01--B1--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6117,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 4568,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6516,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-1",
+      "method": "A1",
+      "prompt_tokens": 4568,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A1--0/round-1",
+      "method": "A2",
+      "prompt_tokens": 6516,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 4568,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6516,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-1",
+      "method": "A1",
+      "prompt_tokens": 4583,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-1",
+      "method": "A2",
+      "prompt_tokens": 6602,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-2",
+      "method": "A1",
+      "prompt_tokens": 4583,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--A2--0/round-2",
+      "method": "A2",
+      "prompt_tokens": 6602,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--B1--0/round-0",
+      "method": "A1",
+      "prompt_tokens": 4568,
+      "reserved_output": 4096,
+      "within_budget": true
+    },
+    {
+      "source": "runs/unified-dev-inline-20261201-02/trials/dev_ebgp_prefix_02--B1--0/round-0",
+      "method": "A2",
+      "prompt_tokens": 6516,
+      "reserved_output": 4096,
+      "within_budget": true
+    }
+  ],
+  "reused_native_controls": 8,
+  "codec_schema_grader": "unchanged; hashes verified",
+  "changes": [
+    "num_predict 3072 -> 4096 for all methods/cases",
+    "A2 locates first denying import rule/default by router/peer"
+  ],
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "generation_calls": 0,
+  "scope": "two-case dev pilot,6trajectories,max26calls; not evaluation",
+  "limits": [
+    "4096 is a fixed new experimental budget, not a guarantee of completion",
+    "Two method changes together do not isolate causal effects",
+    "No new model efficacy observed"
+  ],
+  "run": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-v4-20261205-01"
+}

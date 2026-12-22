@@ -1,0 +1,314 @@
+{
+  "status": "completed",
+  "criterion": "v2",
+  "source": "runs/extension-controls-20261222-01/summary.json",
+  "usable": [
+    "extension_static_01",
+    "extension_static_02",
+    "extension_static_04",
+    "extension_static_07",
+    "extension_ospf_04",
+    "extension_ospf_05",
+    "extension_ospf_07",
+    "extension_ospf_08",
+    "extension_path_regression_02",
+    "extension_path_regression_03",
+    "extension_path_regression_04",
+    "extension_path_regression_08",
+    "extension_static_03",
+    "extension_static_05",
+    "extension_static_06",
+    "extension_static_08",
+    "extension_ospf_01",
+    "extension_ospf_02",
+    "extension_ospf_03",
+    "extension_ospf_06",
+    "extension_path_regression_01",
+    "extension_path_regression_05",
+    "extension_path_regression_06",
+    "extension_path_regression_07"
+  ],
+  "not_usable": [],
+  "rows": [
+    {
+      "case_id": "extension_static_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_07",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_ospf_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_04/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_04/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_04/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_05/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_05/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_05/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_07",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_07/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_07/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_07/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_08",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_08/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_08/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_08/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_path_regression_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_08",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_static_08",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_ospf_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_01/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_01/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_01/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_02/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_02/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_02/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_03/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_03/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_03/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_ospf_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_06/lab/0010-command.json'], 'status'",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_06/batfish/ospfInterfaceC",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/extension-controls-20261222-01/base/extension_ospf_06/batfish/ospfInterfaceC"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "extension_path_regression_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "extension_path_regression_07",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    }
+  ]
+}

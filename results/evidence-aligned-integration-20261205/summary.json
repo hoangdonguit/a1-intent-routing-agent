@@ -1,0 +1,51 @@
+{
+  "version": "unified-public-bgp-inline-v5-evidence-aligned",
+  "integration": "latest-attempt context policy wired into full runner",
+  "tests_passed": 45,
+  "controller_checks": [
+    "resume after bounded calls",
+    "same initial payload across B1/A1/A2",
+    "A1 literal FAIL",
+    "no repeated-candidate favorable regrade",
+    "foreign lab lock refusal without cleanup"
+  ],
+  "reused_controls": 8,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_options_changed_from_v4": false,
+  "fresh_campaign_calls": 0,
+  "campaign_run": "runs/unified-dev-inline-v6-20261205-01",
+  "diagnostic": "runs/evidence-aligned-one-repair-20261205-01",
+  "diagnostic_max_calls": 1,
+  "primary_updated": false,
+  "limits": [
+    "Unit tests are not native lab verification",
+    "Reused calibration does not demonstrate model improvement",
+    "One saved-parent A2 repair is not a fair B1/A1/A2 benchmark"
+  ],
+  "initial_public_input_checks": 2,
+  "initial_payload_unchanged_from_v4": true,
+  "status_command": "runs/batfish-venv/bin/python ops/unified_status.py runs/unified-dev-inline-v5-20261205-01",
+  "final_version": "unified-public-bgp-inline-v6-stream",
+  "streaming": {
+    "partial_events_saved": true,
+    "actual_sent_payload_saved": true,
+    "generation_deadline_seconds": 1800,
+    "idle_timeout_seconds": 60,
+    "cancel": "at next chunk or I/O failure; then restore",
+    "resume": "interrupted trajectory kept E, no retry; next trajectory continues"
+  },
+  "transport_smoke": {
+    "status": "pass",
+    "calls": 1,
+    "output_tokens": 1,
+    "evidence": "runs/stream-transport-smoke-20261205-01/summary.json"
+  },
+  "real_routing_diagnostic": {
+    "calls": 1,
+    "status": "environment_error",
+    "reason": "nonstream timeout900s",
+    "evidence": "runs/evidence-aligned-one-repair-20261205-01/summary.json",
+    "generation_retry": false
+  },
+  "model_effectiveness": "not established; diagnostic interrupted before final response"
+}

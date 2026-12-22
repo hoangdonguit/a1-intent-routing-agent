@@ -1,0 +1,14 @@
+{
+  "commit": "8d5c424ef4395cf6003b7a1846c03a16fd6bdc20",
+  "seed": 539,
+  "python_hash_seed": 539,
+  "unrolling_limit": 5,
+  "solver_timeout_seconds": 120,
+  "image": "a1-synet:py27-z3-4.8.5",
+  "dependency_lock_sha256": "f615d99c254f02a6c99770aa1d62237e0bc9e5a231e83ed8b1ec7a1ca815a112",
+  "patches": {
+    "export-model.patch": "9216917110e014334020036a86b87b52dcd820c2a6368ef06bb0d8d7d227f112",
+    "seed.patch": "8f55f9d161ce938c0348edc1a9c1618cdf53799709d58115eeb704fe6ae64387",
+    "z3-finite-model.patch": "3027ca91b0285b10888ed4a2206d552eda000ac5d4a01953f835b5b24a46c609"
+  }
+}

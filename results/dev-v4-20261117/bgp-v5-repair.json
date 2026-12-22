@@ -1,0 +1,54 @@
+{
+  "scope": "2 saved dev BGP candidates, one A2 repair each; not official evaluation; no lab applied",
+  "completed": 2,
+  "counts": {
+    "fail": 2
+  },
+  "full_case_acceptance": false,
+  "records": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "status": "fail",
+      "http_seconds": 301.9929538850001,
+      "metrics": {
+        "input_tokens": 5588,
+        "output_tokens": 2208,
+        "api_total_seconds": 301.992173419,
+        "api_load_seconds": 5.289007758,
+        "api_prompt_eval_seconds": 5.734435,
+        "api_eval_seconds": 290.951345
+      },
+      "feedback_has_local_neighbor_diagnostic": true,
+      "errors": [
+        {
+          "device": "R1",
+          "property": "daemon_load",
+          "status": "fail"
+        }
+      ],
+      "source_record": "runs/dev-bgp-v5-repair-20261117-02/dev_ebgp_prefix_01/record.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "status": "fail",
+      "http_seconds": 315.85342944399997,
+      "metrics": {
+        "input_tokens": 5668,
+        "output_tokens": 2278,
+        "api_total_seconds": 315.852763077,
+        "api_load_seconds": 0.000739112,
+        "api_prompt_eval_seconds": 5.522881,
+        "api_eval_seconds": 309.927753
+      },
+      "feedback_has_local_neighbor_diagnostic": true,
+      "errors": [
+        {
+          "device": "R1",
+          "property": "daemon_load",
+          "status": "fail"
+        }
+      ],
+      "source_record": "runs/dev-bgp-v5-repair-20261117-02/dev_ebgp_prefix_02/record.json"
+    }
+  ]
+}

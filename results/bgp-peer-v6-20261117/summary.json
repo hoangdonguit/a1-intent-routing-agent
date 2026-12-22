@@ -1,0 +1,80 @@
+{
+  "scope": "2 dev cases, one initial generation each; prompt and public topology representation changed together; no lab yet",
+  "same_model_options_and_non_topology_public_input": true,
+  "syntax_pass_before": 0,
+  "syntax_pass_after": 2,
+  "batfish_pass_after": 1,
+  "full_pass_count": 0,
+  "interpretation": "BGP01 awaits lab; BGP02 leaks forbidden H2 prefix. Not independent holdout, not full B1/A1/A2 comparison, default v1 unchanged.",
+  "records": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "v5_tools": {
+        "syntax_checker": "fail"
+      },
+      "v6_tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "pass"
+      },
+      "v6_status": "environment_error",
+      "v6_gate": "lab_not_run",
+      "metrics": {
+        "input_tokens": 3238,
+        "output_tokens": 1842,
+        "api_total_seconds": 150.835939318,
+        "api_load_seconds": 4.269328382,
+        "api_prompt_eval_seconds": 3.306857,
+        "api_eval_seconds": 143.24722
+      },
+      "http_seconds": 150.83679437799992,
+      "errors": [],
+      "record": "runs/dev-bgp-peer-v6-20261117/dev_ebgp_prefix_01/record.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "v5_tools": {
+        "syntax_checker": "fail"
+      },
+      "v6_tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "v6_status": "fail",
+      "v6_gate": "observed_candidate_failure",
+      "metrics": {
+        "input_tokens": 3254,
+        "output_tokens": 2244,
+        "api_total_seconds": 187.498806917,
+        "api_load_seconds": 0.00065491,
+        "api_prompt_eval_seconds": 2.808081,
+        "api_eval_seconds": 184.435726
+      },
+      "http_seconds": 187.49952055699987,
+      "errors": [
+        {
+          "device": "R1",
+          "property": "prefix:192.168.2.0/24"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.2.0/24"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.2.0/24"
+        },
+        {
+          "device": "R5",
+          "property": "prefix:192.168.2.0/24"
+        },
+        {
+          "device": "R6",
+          "property": "prefix:192.168.2.0/24"
+        }
+      ],
+      "record": "runs/dev-bgp-peer-v6-20261117/dev_ebgp_prefix_02/record.json"
+    }
+  ]
+}

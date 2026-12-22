@@ -1,0 +1,123 @@
+{
+  "version": "bgp-rule-diagnostic-20261124-v1",
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "new_model_calls": 1,
+  "primary_updated": false,
+  "summary": {
+    "version": "bgp-action-public-guard-v1",
+    "new_calls": 1,
+    "primary_updated": false,
+    "full_verified_pass": false,
+    "lab_status": "not_run",
+    "status": "environment_error",
+    "metrics": {
+      "input_tokens": 4208,
+      "output_tokens": 156,
+      "api_total_seconds": 36.565141432,
+      "api_load_seconds": 5.285890043,
+      "api_prompt_eval_seconds": 7.364594,
+      "api_eval_seconds": 23.897575
+    },
+    "missing_metrics": {},
+    "http_seconds": 36.56596129099489,
+    "done_reason": "stop",
+    "raw_schema_valid": true,
+    "public_guard_status": "pass",
+    "action_count": 2,
+    "candidate_hash": "ccd0d76bc7ee3ece16452f6102ca65e872cda6eed7d842fb97aac936e8a90551",
+    "network_decisions_changed": true,
+    "syntax_status": "pass",
+    "scope_status": "pass",
+    "batfish_status": "environment_error",
+    "gate": "offline_complete_lab_not_run",
+    "wire_contract": "bgp-inline-policy-actions-v3",
+    "compiler_version": "bgp-inline-capacity64-local-render-v3",
+    "raw_wire_schema_valid": true
+  },
+  "h3_batfish_checks": [
+    {
+      "device": "R1",
+      "status": "pass"
+    },
+    {
+      "device": "R2",
+      "status": "pass"
+    },
+    {
+      "device": "R3",
+      "status": "pass"
+    },
+    {
+      "device": "R4",
+      "status": "pass"
+    },
+    {
+      "device": "R5",
+      "status": "pass"
+    }
+  ],
+  "unchanged_remaining_batfish_errors": [
+    {
+      "status": "environment_error",
+      "property": "bgp_origination_coverage"
+    },
+    {
+      "status": "fail",
+      "property": "prefix:192.168.2.0/24"
+    },
+    {
+      "status": "fail",
+      "property": "traffic:0:reachability"
+    },
+    {
+      "status": "fail",
+      "property": "traffic:0:path"
+    }
+  ],
+  "raw_model_actions": {
+    "version": "bgp-inline-policy-actions-v3",
+    "actions": [
+      {
+        "op": "set_peer_prefix_action",
+        "device_id": "R5",
+        "peer_id": "R6",
+        "direction": "import",
+        "prefix": "192.168.3.0/24",
+        "action": "permit"
+      },
+      {
+        "op": "set_peer_prefix_action",
+        "device_id": "R1",
+        "peer_id": "R6",
+        "direction": "import",
+        "prefix": "192.168.3.0/24",
+        "action": "permit"
+      }
+    ]
+  },
+  "posthoc_manual_control_config_equality": true,
+  "manual_control_was_not_model_input": true,
+  "main_grader_sources_unchanged": {
+    "src/a1_intent_routing/verifiers.py": true,
+    "src/a1_intent_routing/batfish.py": true,
+    "src/a1_intent_routing/evaluation.py": true,
+    "src/a1_intent_routing/bgp_export.py": true,
+    "src/a1_intent_routing/bgp_hybrid_eval.py": true
+  },
+  "unit_contract_tests_passed": 155,
+  "full_verified_pass": false,
+  "lab_status": "not_run",
+  "root_command": "bash ops/run_bgp_rule_lab.sh",
+  "artifact_hashes": {
+    "runs/bgp-rule-repair-20261124-01/plan.json": "05491a8a44857e8fed55a2287e6dcb044424aaf784d8658e39683a3624b563ef",
+    "runs/bgp-rule-repair-20261124-01/request.json": "410994f957b3680a1a97ccb1f9c762e69144db61ee0a6e542ce87c018d3b0419",
+    "runs/bgp-rule-repair-20261124-01/raw-response.json": "69c28d5b676c200c21f9c71f922a0c4dc8e4c9ce0b386427f9698259c04d1262",
+    "runs/bgp-rule-repair-20261124-01/actions.json": "7bcf8a1cc65983dce02b8b100d6c11ed531d1368cc09947cc8585812e262100c",
+    "runs/bgp-rule-repair-20261124-01/ir.json": "704963bc8c8d886dc3888a3a92fabe0cda87242fb127773853c3ef208ef9afd9",
+    "runs/bgp-rule-repair-20261124-01/guard.json": "023c3d999cc56496491d07a524bedea900a5c053f53ab8c8c9927dbfd26506f2",
+    "runs/bgp-rule-repair-20261124-01/syntax.json": "cf1575f05a020a97e6df095d1ff976fa0c2a4e7c93f40c5017d32efad51fd171",
+    "runs/bgp-rule-repair-20261124-01/scope.json": "1e79472770dd0effae9b853c979ad38540d1abf16814eaeaa34dd30fa1dff2cd",
+    "runs/bgp-rule-repair-20261124-01/batfish.json": "65d6a07a82601a63d694d0e28ece30810df845484ec993797da6d6734d7ee040",
+    "runs/bgp-rule-repair-20261124-01/summary.json": "62c859ac3acc2d8af3adf295cece6238d5b5992893fd99e697d926bbfa9eee85"
+  }
+}

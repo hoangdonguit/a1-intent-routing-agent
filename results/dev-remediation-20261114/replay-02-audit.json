@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-14T14:54:49.443174+07:00",
+  "scope": "saved-candidate real lab replay, not independent benchmark trials",
+  "replay": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02",
+  "evaluated_candidates": 25,
+  "expected_materialized_candidates": 26,
+  "counts": {
+    "fail": 18,
+    "pass": 6,
+    "environment_error": 1
+  },
+  "references_pass": 8,
+  "fault_controls_detected": 8,
+  "restore": [
+    {
+      "step": "six-destroy",
+      "exit_code": 0,
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02/restore/six-destroy/0001-command.json"
+    },
+    {
+      "step": "triangle-reset",
+      "exit_code": 0,
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02/restore/triangle-reset/0001-command.json"
+    }
+  ],
+  "first_error": "RuntimeError: Candidate replay environment failure; preserve all results",
+  "blocked_candidate": {
+    "label": "pilot-context12288--dev_ebgp_prefix_01-v4-context12288",
+    "case_id": "dev_ebgp_prefix_01",
+    "round": "round-0",
+    "status": "environment_error",
+    "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02/candidates/pilot-context12288--dev_ebgp_prefix_01-v4-context12288/round-0/result.json"
+  },
+  "blocked_tool_status": {
+    "syntax_checker": "pass",
+    "protocol_scope": "pass",
+    "lab_ping_tester": "fail",
+    "batfish_verifier": "pass"
+  },
+  "disagreement_property_ids": [
+    "R1:prefix:192.168.2.0/24",
+    "R1:prefix:192.168.3.0/24",
+    "R2:prefix:192.168.1.0/24",
+    "R2:prefix:192.168.2.0/24",
+    "R2:prefix:192.168.3.0/24",
+    "R3:prefix:192.168.1.0/24",
+    "R3:prefix:192.168.2.0/24",
+    "R3:prefix:192.168.3.0/24",
+    "R4:prefix:192.168.1.0/24",
+    "R4:prefix:192.168.3.0/24",
+    "R5:prefix:192.168.1.0/24",
+    "R5:prefix:192.168.2.0/24",
+    "R5:prefix:192.168.3.0/24",
+    "R6:prefix:192.168.1.0/24",
+    "R6:prefix:192.168.2.0/24",
+    "traffic:0:reachability",
+    "traffic:1:reachability"
+  ],
+  "peer_counts": {
+    "total": 14,
+    "established": 14,
+    "policy": 14,
+    "received_prefixes": 0
+  },
+  "pending": [
+    {
+      "label": "pilot-context12288--dev_ebgp_prefix_02-v4-context12288",
+      "case_id": "dev_ebgp_prefix_02",
+      "round": "round-1",
+      "record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/pilot-context12288/dev_ebgp_prefix_02-v4-context12288/round-1/record.json",
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/pilot-context12288/dev_ebgp_prefix_02-v4-context12288/round-1/candidate"
+    }
+  ],
+  "source_sha256": {
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02/summary.json": "d55d1ffbebdea83eb88d87b4d45beaefbc53ac5cc2be50ab1b36191c8241bf95",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-remediation-20261114-01/lab-replay-v4-02/candidates/pilot-context12288--dev_ebgp_prefix_01-v4-context12288/round-0/result.json": "803336d8a89025b2e4d865f7d982d39e049eeb48f06e422ce1e0b0a9e40e83d8"
+  }
+}

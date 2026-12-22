@@ -1,0 +1,1479 @@
+[
+  {
+    "trial": "evaluation_static_05-A2-0",
+    "case_id": "evaluation_static_05",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_parse_slash32_next_hop",
+    "record": "runs/evaluation-official-structured-03/evaluation_static_05-A2-0/round-2/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-0/round-2/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-0/round-2/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_static_05-A2-1",
+    "case_id": "evaluation_static_05",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_parse_slash32_next_hop",
+    "record": "runs/evaluation-official-structured-03/evaluation_static_05-A2-1/round-2/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-1/round-2/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-1/round-2/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_static_05-A2-2",
+    "case_id": "evaluation_static_05",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_parse_slash32_next_hop",
+    "record": "runs/evaluation-official-structured-03/evaluation_static_05-A2-2/round-2/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-2/round-2/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_static_05-A2-2/round-2/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_01-A2-0",
+    "case_id": "evaluation_ebgp_prefix_01",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_parse_no_bgp_deterministic_med",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-0/round-1/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-0/round-1/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-0/round-1/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability"
+    ],
+    "coexisting_candidate_failure_count": 17
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_01-A2-1",
+    "case_id": "evaluation_ebgp_prefix_01",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_parse_no_bgp_deterministic_med",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-1/round-1/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-1/round-1/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-1/round-1/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability"
+    ],
+    "coexisting_candidate_failure_count": 17
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_01-A2-2",
+    "case_id": "evaluation_ebgp_prefix_01",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_parse_no_bgp_deterministic_med",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-2/round-1/record.json",
+    "environment_properties": [
+      "initIssues",
+      "parse_warnings"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-2/round-1/evaluation/batfish/initIssues-0.json",
+      "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-2/round-1/evaluation/batfish/parseWarning-1.json"
+    ],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability"
+    ],
+    "coexisting_candidate_failure_count": 17
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-0",
+    "case_id": "evaluation_ebgp_prefix_03",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_lab_disagreement",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/record.json",
+    "environment_properties": [],
+    "evidence": [],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability",
+      "traffic:1:reachability",
+      "traffic:2:reachability",
+      "traffic:3:reachability",
+      "traffic:4:reachability",
+      "traffic:5:reachability"
+    ],
+    "coexisting_candidate_failure_count": 22
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-1",
+    "case_id": "evaluation_ebgp_prefix_03",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_lab_disagreement",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-1/round-1/record.json",
+    "environment_properties": [],
+    "evidence": [],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability",
+      "traffic:1:reachability",
+      "traffic:2:reachability",
+      "traffic:3:reachability",
+      "traffic:4:reachability",
+      "traffic:5:reachability"
+    ],
+    "coexisting_candidate_failure_count": 24
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_03-A2-2",
+    "case_id": "evaluation_ebgp_prefix_03",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_lab_disagreement",
+    "record": "runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-2/round-1/record.json",
+    "environment_properties": [],
+    "evidence": [],
+    "disagreement_properties": [
+      "R1:prefix:192.168.2.0/24",
+      "R1:prefix:192.168.3.0/24",
+      "R2:prefix:192.168.1.0/24",
+      "R2:prefix:192.168.2.0/24",
+      "R2:prefix:192.168.3.0/24",
+      "R3:prefix:192.168.1.0/24",
+      "R3:prefix:192.168.2.0/24",
+      "R3:prefix:192.168.3.0/24",
+      "R4:prefix:192.168.1.0/24",
+      "R4:prefix:192.168.3.0/24",
+      "R5:prefix:192.168.1.0/24",
+      "R5:prefix:192.168.2.0/24",
+      "R5:prefix:192.168.3.0/24",
+      "R6:prefix:192.168.1.0/24",
+      "R6:prefix:192.168.2.0/24",
+      "traffic:0:reachability",
+      "traffic:1:reachability",
+      "traffic:2:reachability",
+      "traffic:3:reachability",
+      "traffic:4:reachability",
+      "traffic:5:reachability"
+    ],
+    "coexisting_candidate_failure_count": 22
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_04-A2-2",
+    "case_id": "evaluation_ebgp_prefix_04",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_04-A2-2/round-2/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_04-A2-2/round-2/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 13
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_05-A2-0",
+    "case_id": "evaluation_ebgp_prefix_05",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-0/round-1/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-0/round-1/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 20
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_05-A2-1",
+    "case_id": "evaluation_ebgp_prefix_05",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-1/round-1/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-1/round-1/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 20
+  },
+  {
+    "trial": "evaluation_ebgp_prefix_05-A2-2",
+    "case_id": "evaluation_ebgp_prefix_05",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-2/round-1/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-2/round-1/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 20
+  },
+  {
+    "trial": "evaluation_path_regression_01-B0-0",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-B1-0",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A1-0",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A2-0",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-B0-1",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-B1-1",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A1-1",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A2-1",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-B0-2",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-B1-2",
+    "case_id": "evaluation_path_regression_01",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A1-2",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_01-A2-2",
+    "case_id": "evaluation_path_regression_01",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_02-B0-0",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_02-B1-0",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A1-0",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A2-0",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-B0-1",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_02-B1-1",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A1-1",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A2-1",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-B0-2",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_02-B1-2",
+    "case_id": "evaluation_path_regression_02",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A1-2",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_02-A2-2",
+    "case_id": "evaluation_path_regression_02",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_03-B0-0",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_03-B1-0",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A1-0",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A2-0",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-B0-1",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_03-B1-1",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A1-1",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A2-1",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-B0-2",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_03-B1-2",
+    "case_id": "evaluation_path_regression_03",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A1-2",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_03-A2-2",
+    "case_id": "evaluation_path_regression_03",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_04-B0-0",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_04-B1-0",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A1-0",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A2-0",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-B0-1",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_04-B1-1",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A1-1",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A2-1",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-B0-2",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_04-B1-2",
+    "case_id": "evaluation_path_regression_04",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A1-2",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_04-A2-2",
+    "case_id": "evaluation_path_regression_04",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 5
+  },
+  {
+    "trial": "evaluation_path_regression_05-B0-0",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_05-B1-0",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A1-0",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A2-0",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-B0-1",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_05-B1-1",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A1-1",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A2-1",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-B0-2",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_05-B1-2",
+    "case_id": "evaluation_path_regression_05",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A1-2",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_05-A2-2",
+    "case_id": "evaluation_path_regression_05",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 4
+  },
+  {
+    "trial": "evaluation_path_regression_06-B0-0",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B0",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-0/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-0/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_06-B1-0",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A1-0",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A1",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A2-0",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A2",
+    "repeat": 0,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-0/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-0/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-B0-1",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B0",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-1/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-1/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_06-B1-1",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A1-1",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A1",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A2-1",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A2",
+    "repeat": 1,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-1/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-1/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-B0-2",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B0",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-2/summary.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-2/verification/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 0
+  },
+  {
+    "trial": "evaluation_path_regression_06-B1-2",
+    "case_id": "evaluation_path_regression_06",
+    "method": "B1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A1-2",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A1",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  },
+  {
+    "trial": "evaluation_path_regression_06-A2-2",
+    "case_id": "evaluation_path_regression_06",
+    "method": "A2",
+    "repeat": 2,
+    "cause": "batfish_connection_refused",
+    "record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-2/round-0/record.json",
+    "environment_properties": [
+      "batfish_environment"
+    ],
+    "evidence": [
+      "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-2/round-0/evaluation/batfish/report.json"
+    ],
+    "disagreement_properties": [],
+    "coexisting_candidate_failure_count": 2
+  }
+]

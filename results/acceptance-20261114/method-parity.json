@@ -1,0 +1,1028 @@
+[
+  {
+    "run": "evaluation-official-vietnamese-power-continuation-01",
+    "matched_case_repeats": 72,
+    "all_initial_requests_equal": true,
+    "all_B1_one_call": true,
+    "all_budget_valid": true,
+    "checks": [
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      }
+    ]
+  },
+  {
+    "run": "evaluation-official-structured-continuation-02",
+    "matched_case_repeats": 72,
+    "all_initial_requests_equal": true,
+    "all_B1_one_call": true,
+    "all_budget_valid": true,
+    "checks": [
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_static_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ospf_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_ebgp_prefix_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_01",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_02",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_03",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_04",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_05",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 0,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 1,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      },
+      {
+        "case_id": "evaluation_path_regression_06",
+        "repeat": 2,
+        "same_initial_request": true,
+        "B1_exactly_one_generation": true,
+        "within_max5repairs": true
+      }
+    ]
+  }
+]

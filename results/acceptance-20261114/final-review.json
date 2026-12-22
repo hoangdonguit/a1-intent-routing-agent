@@ -1,0 +1,13 @@
+{
+  "index_unchanged": true,
+  "staging_unchanged": true,
+  "markdown_links_checked": 338,
+  "broken_links": [],
+  "git_diff_check_exit_code": 0,
+  "report_pages": 8,
+  "slides_pages": 10,
+  "source_tests": 125,
+  "fresh_source": "results/acceptance-20261114/fresh-source-v3/summary.json",
+  "fresh_host_lab_accepted": false,
+  "dev_new_trials_completed": 0
+}

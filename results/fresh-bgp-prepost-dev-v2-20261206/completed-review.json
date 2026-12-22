@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "calls_observed": 3,
+  "full_pass": 0,
+  "atomic_patch_calls": 0,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-prepost-dev-v2-20261206-01/session-1796575933604210361"
+  },
+  "inflight": null,
+  "cases": [
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "terminal": "context_blocked_before_call",
+      "recorded_context_error": "Cannot invent an unattached policy",
+      "diagnosis": "policy-view adapter rejects unattached none; not demonstrated context overflow",
+      "reports": [
+        {
+          "tool": "syntax_checker",
+          "status": "pass",
+          "checks": {
+            "pass": 18
+          }
+        },
+        {
+          "tool": "protocol_scope",
+          "status": "pass",
+          "checks": {
+            "pass": 20
+          }
+        },
+        {
+          "tool": "lab_ping_tester",
+          "status": "fail",
+          "checks": {
+            "pass": 55,
+            "fail": 13
+          }
+        },
+        {
+          "tool": "batfish_verifier",
+          "status": "environment_error",
+          "checks": {
+            "pass": 31,
+            "environment_error": 1,
+            "fail": 14
+          }
+        },
+        {
+          "tool": "bgp_export_tester",
+          "status": "fail",
+          "checks": {
+            "pass": 13,
+            "fail": 16
+          }
+        }
+      ],
+      "disagreements": 0,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-prepost-dev-v2-20261206-01/cases/dev_ebgp_prefix_02/round-1/result.json",
+      "sha256": "e1e8f4d15e7a84f15b22a3fa3fc8796bf3e1cfd03790cac0f15587834e953dbf"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "terminal": "no_verified_failure_target",
+      "recorded_context_error": null,
+      "diagnosis": "coverage/disagreement only; no verified fail target",
+      "reports": [
+        {
+          "tool": "syntax_checker",
+          "status": "pass",
+          "checks": {
+            "pass": 18
+          }
+        },
+        {
+          "tool": "protocol_scope",
+          "status": "pass",
+          "checks": {
+            "pass": 20
+          }
+        },
+        {
+          "tool": "lab_ping_tester",
+          "status": "pass",
+          "checks": {
+            "pass": 68
+          }
+        },
+        {
+          "tool": "batfish_verifier",
+          "status": "environment_error",
+          "checks": {
+            "pass": 26,
+            "environment_error": 1,
+            "fail": 19
+          }
+        },
+        {
+          "tool": "bgp_export_tester",
+          "status": "pass",
+          "checks": {
+            "pass": 1
+          }
+        }
+      ],
+      "disagreements": 17,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-prepost-dev-v2-20261206-01/cases/dev_ebgp_prefix_01/round-0/result.json",
+      "sha256": "e1ca902dc62939049376715449dc9a71a4e5892d37bf208455e42fdb9fdc31c5"
+    }
+  ],
+  "primary_and_grader": "unchanged"
+}

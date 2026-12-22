@@ -1,0 +1,11 @@
+........................................................................BLOCKED Batfish readiness down
+.START evaluation_static_01 B0 0
+BLOCKED Batfish service incident; no next trial
+..resume skip /tmp/tmpdwd75h5a/run/evaluation_static_01-B0-0
+BLOCKED Batfish readiness API down
+....................unit dev_static_01 fail calls 1 evidence /tmp/tmpcuqpcp2j/run
+................................................................................
+----------------------------------------------------------------------
+Ran 175 tests in 5.219s
+
+OK

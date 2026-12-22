@@ -1,0 +1,851 @@
+{
+  "errors": [
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R1",
+      "path": "$.devices.0.peers.0.import",
+      "peer_id": "peer_R2_1",
+      "peer_address": "10.6.1.2",
+      "direction": "import",
+      "observed": "192.168.1.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R1",
+      "path": "$.devices.0.peers.0.export",
+      "peer_id": "peer_R2_1",
+      "peer_address": "10.6.1.2",
+      "direction": "export",
+      "observed": "192.168.1.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R1",
+      "path": "$.devices.0.peers.1.import",
+      "peer_id": "peer_R6_2",
+      "peer_address": "10.6.6.1",
+      "direction": "import",
+      "observed": "192.168.1.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R1",
+      "path": "$.devices.0.peers.1.export",
+      "peer_id": "peer_R6_2",
+      "peer_address": "10.6.6.1",
+      "direction": "export",
+      "observed": "192.168.1.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.0.import",
+      "peer_id": "peer_R1_3",
+      "peer_address": "10.6.1.1",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.0.export",
+      "peer_id": "peer_R1_3",
+      "peer_address": "10.6.1.1",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.1.import",
+      "peer_id": "peer_R3_4",
+      "peer_address": "10.6.2.2",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.1.export",
+      "peer_id": "peer_R3_4",
+      "peer_address": "10.6.2.2",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.2.import",
+      "peer_id": "peer_R5_5",
+      "peer_address": "10.6.7.2",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R2",
+      "path": "$.devices.1.peers.2.export",
+      "peer_id": "peer_R5_5",
+      "peer_address": "10.6.7.2",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R3",
+      "path": "$.devices.2.peers.0.import",
+      "peer_id": "peer_R2_6",
+      "peer_address": "10.6.2.1",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R3",
+      "path": "$.devices.2.peers.0.export",
+      "peer_id": "peer_R2_6",
+      "peer_address": "10.6.2.1",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R3",
+      "path": "$.devices.2.peers.1.import",
+      "peer_id": "peer_R4_7",
+      "peer_address": "10.6.3.2",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R3",
+      "path": "$.devices.2.peers.1.export",
+      "peer_id": "peer_R4_7",
+      "peer_address": "10.6.3.2",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R4",
+      "path": "$.devices.3.peers.0.import",
+      "peer_id": "peer_R3_8",
+      "peer_address": "10.6.3.1",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R4",
+      "path": "$.devices.3.peers.0.export",
+      "peer_id": "peer_R3_8",
+      "peer_address": "10.6.3.1",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R4",
+      "path": "$.devices.3.peers.1.import",
+      "peer_id": "peer_R5_9",
+      "peer_address": "10.6.4.2",
+      "direction": "import",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R4",
+      "path": "$.devices.3.peers.1.export",
+      "peer_id": "peer_R5_9",
+      "peer_address": "10.6.4.2",
+      "direction": "export",
+      "observed": "192.168.2.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.0.import",
+      "peer_id": "peer_R4_10",
+      "peer_address": "10.6.4.1",
+      "direction": "import",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.0.export",
+      "peer_id": "peer_R4_10",
+      "peer_address": "10.6.4.1",
+      "direction": "export",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.1.import",
+      "peer_id": "peer_R6_11",
+      "peer_address": "10.6.5.2",
+      "direction": "import",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.1.export",
+      "peer_id": "peer_R6_11",
+      "peer_address": "10.6.5.2",
+      "direction": "export",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.2.import",
+      "peer_id": "peer_R2_12",
+      "peer_address": "10.6.7.1",
+      "direction": "import",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R5",
+      "path": "$.devices.4.peers.2.export",
+      "peer_id": "peer_R2_12",
+      "peer_address": "10.6.7.1",
+      "direction": "export",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R6",
+      "path": "$.devices.5.peers.0.import",
+      "peer_id": "peer_R5_13",
+      "peer_address": "10.6.5.1",
+      "direction": "import",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R6",
+      "path": "$.devices.5.peers.0.export",
+      "peer_id": "peer_R5_13",
+      "peer_address": "10.6.5.1",
+      "direction": "export",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R6",
+      "path": "$.devices.5.peers.1.import",
+      "peer_id": "peer_R1_14",
+      "peer_address": "10.6.6.2",
+      "direction": "import",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    },
+    {
+      "tool": "output_validator",
+      "property": "undefined_policy_reference",
+      "device": "R6",
+      "path": "$.devices.5.peers.1.export",
+      "peer_id": "peer_R1_14",
+      "peer_address": "10.6.6.2",
+      "direction": "export",
+      "observed": "192.168.3.0/24",
+      "expected": {
+        "declared_policy_ids": [
+          "policy_h1_h3"
+        ],
+        "unattached_sentinel": "none"
+      }
+    }
+  ],
+  "payload": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Return JSON matching the supplied BGP plan schema. Choose every ASN, peer address, remote ASN, IPv4 activation, originated prefix and policy decision from the public intent/topology/base. The renderer preserves public interface addresses; it does not infer peers, policy actions or origin locations.\nRules match exact IPv4 prefixes in order; first match decides, otherwise the explicit default action decides. An attached import policy controls received routes; an attached export policy controls sent routes. Use meaningful stable policy IDs. A policy that is not attached has no filtering effect. Preserve all public requirements, including allowed traffic and forbidden prefix export.\nFor repairs, the fixed schema always permits a full plan, complete policy/origin tables, or one existing policy object. Choose the repair scope yourself. Existing object IDs identify replacements; the client never converts incorrect choices into correct ones. Full plans can change peering/ASNs; object/table updates preserve other objects.\nThe pinned verifier has calibrated exact connected IPv4 network origination. Other origin forms can be valid FRR but remain unverified coverage; do not confuse a coverage observation with a missing prefix. Stop claiming success until all required tools verify it.\n"
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\":\"dev_ebgp_prefix_02\",\"task_group\":\"ebgp_prefix\",\"intent\":\"Yêu cầu kết nối H1 (192.168.1.10) tới H3 (192.168.3.10). Yêu cầu kết nối H3 (192.168.3.10) tới H1 (192.168.1.10). Chỉ dùng bgp; giữ nguyên địa chỉ interface và gateway host, chỉ sửa định tuyến. Thiết lập phiên eBGP IPv4 ở cả hai đầu của mọi link router–router có ASN khác nhau trong topology, dùng ASN cố định được cung cấp riêng; quảng bá LAN H1/H2/H3. Mọi router khác phải học các LAN được phép bằng BGP; prefix bị cấm export không được học qua BGP. Không export prefix LAN của H2 qua bất kỳ phiên eBGP nào.\",\"topology\":{\"topology_id\":\"sixrouter\",\"nodes\":[{\"name\":\"R1\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.1.1/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.6.2/30\"},{\"name\":\"eth3\",\"ipv4\":\"192.168.1.1/24\"}],\"gateway\":null},{\"name\":\"R2\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.1.2/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.2.1/30\"},{\"name\":\"eth3\",\"ipv4\":\"10.6.7.1/30\"}],\"gateway\":null},{\"name\":\"R3\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.2.2/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.3.1/30\"}],\"gateway\":null},{\"name\":\"R4\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.3.2/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.4.1/30\"},{\"name\":\"eth3\",\"ipv4\":\"192.168.2.1/24\"}],\"gateway\":null},{\"name\":\"R5\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.4.2/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.5.1/30\"},{\"name\":\"eth3\",\"ipv4\":\"10.6.7.2/30\"}],\"gateway\":null},{\"name\":\"R6\",\"kind\":\"router\",\"interfaces\":[{\"name\":\"eth1\",\"ipv4\":\"10.6.5.2/30\"},{\"name\":\"eth2\",\"ipv4\":\"10.6.6.1/30\"},{\"name\":\"eth3\",\"ipv4\":\"192.168.3.1/24\"}],\"gateway\":null},{\"name\":\"H1\",\"kind\":\"host\",\"interfaces\":[{\"name\":\"eth0\",\"ipv4\":\"192.168.1.10/24\"}],\"gateway\":\"192.168.1.1\"},{\"name\":\"H2\",\"kind\":\"host\",\"interfaces\":[{\"name\":\"eth0\",\"ipv4\":\"192.168.2.10/24\"}],\"gateway\":\"192.168.2.1\"},{\"name\":\"H3\",\"kind\":\"host\",\"interfaces\":[{\"name\":\"eth0\",\"ipv4\":\"192.168.3.10/24\"}],\"gateway\":\"192.168.3.1\"}],\"physical_links_by_router\":{\"R1\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.1.1/30\",\"remote_node\":\"R2\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.1.2/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.6.2/30\",\"remote_node\":\"R6\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.6.1/30\"},{\"local_interface\":\"eth3\",\"local_ipv4\":\"192.168.1.1/24\",\"remote_node\":\"H1\",\"remote_interface\":\"eth0\",\"remote_ipv4\":\"192.168.1.10/24\"}],\"R2\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.1.2/30\",\"remote_node\":\"R1\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.1.1/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.2.1/30\",\"remote_node\":\"R3\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.2.2/30\"},{\"local_interface\":\"eth3\",\"local_ipv4\":\"10.6.7.1/30\",\"remote_node\":\"R5\",\"remote_interface\":\"eth3\",\"remote_ipv4\":\"10.6.7.2/30\"}],\"R3\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.2.2/30\",\"remote_node\":\"R2\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.2.1/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.3.1/30\",\"remote_node\":\"R4\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.3.2/30\"}],\"R4\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.3.2/30\",\"remote_node\":\"R3\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.3.1/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.4.1/30\",\"remote_node\":\"R5\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.4.2/30\"},{\"local_interface\":\"eth3\",\"local_ipv4\":\"192.168.2.1/24\",\"remote_node\":\"H2\",\"remote_interface\":\"eth0\",\"remote_ipv4\":\"192.168.2.10/24\"}],\"R5\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.4.2/30\",\"remote_node\":\"R4\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.4.1/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.5.1/30\",\"remote_node\":\"R6\",\"remote_interface\":\"eth1\",\"remote_ipv4\":\"10.6.5.2/30\"},{\"local_interface\":\"eth3\",\"local_ipv4\":\"10.6.7.2/30\",\"remote_node\":\"R2\",\"remote_interface\":\"eth3\",\"remote_ipv4\":\"10.6.7.1/30\"}],\"R6\":[{\"local_interface\":\"eth1\",\"local_ipv4\":\"10.6.5.2/30\",\"remote_node\":\"R5\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.5.1/30\"},{\"local_interface\":\"eth2\",\"local_ipv4\":\"10.6.6.1/30\",\"remote_node\":\"R1\",\"remote_interface\":\"eth2\",\"remote_ipv4\":\"10.6.6.2/30\"},{\"local_interface\":\"eth3\",\"local_ipv4\":\"192.168.3.1/24\",\"remote_node\":\"H3\",\"remote_interface\":\"eth0\",\"remote_ipv4\":\"192.168.3.10/24\"}]},\"inter_as_physical_peers\":{\"R1\":[{\"remote_node\":\"R2\",\"neighbor_address\":\"10.6.1.2\",\"remote_as\":65002},{\"remote_node\":\"R6\",\"neighbor_address\":\"10.6.6.1\",\"remote_as\":65006}],\"R2\":[{\"remote_node\":\"R1\",\"neighbor_address\":\"10.6.1.1\",\"remote_as\":65001},{\"remote_node\":\"R3\",\"neighbor_address\":\"10.6.2.2\",\"remote_as\":65003},{\"remote_node\":\"R5\",\"neighbor_address\":\"10.6.7.2\",\"remote_as\":65005}],\"R3\":[{\"remote_node\":\"R2\",\"neighbor_address\":\"10.6.2.1\",\"remote_as\":65002},{\"remote_node\":\"R4\",\"neighbor_address\":\"10.6.3.2\",\"remote_as\":65004}],\"R4\":[{\"remote_node\":\"R3\",\"neighbor_address\":\"10.6.3.1\",\"remote_as\":65003},{\"remote_node\":\"R5\",\"neighbor_address\":\"10.6.4.2\",\"remote_as\":65005}],\"R5\":[{\"remote_node\":\"R4\",\"neighbor_address\":\"10.6.4.1\",\"remote_as\":65004},{\"remote_node\":\"R6\",\"neighbor_address\":\"10.6.5.2\",\"remote_as\":65006},{\"remote_node\":\"R2\",\"neighbor_address\":\"10.6.7.1\",\"remote_as\":65002}],\"R6\":[{\"remote_node\":\"R5\",\"neighbor_address\":\"10.6.5.1\",\"remote_as\":65005},{\"remote_node\":\"R1\",\"neighbor_address\":\"10.6.6.2\",\"remote_as\":65001}]},\"directly_connected_host_lans\":{\"R1\":[{\"host\":\"H1\",\"network\":\"192.168.1.0/24\",\"local_interface\":\"eth3\"}],\"R2\":[],\"R3\":[],\"R4\":[{\"host\":\"H2\",\"network\":\"192.168.2.0/24\",\"local_interface\":\"eth3\"}],\"R5\":[],\"R6\":[{\"host\":\"H3\",\"network\":\"192.168.3.0/24\",\"local_interface\":\"eth3\"}]}},\"base_configs\":{\"R1\":\"hostname R1\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.1.1/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.6.2/30\\n no shutdown\\nexit\\ninterface eth3\\n ip address 192.168.1.1/24\\n no shutdown\\nexit\\n\",\"R2\":\"hostname R2\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.1.2/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.2.1/30\\n no shutdown\\nexit\\ninterface eth3\\n ip address 10.6.7.1/30\\n no shutdown\\nexit\\n\",\"R3\":\"hostname R3\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.2.2/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.3.1/30\\n no shutdown\\nexit\\n\",\"R4\":\"hostname R4\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.3.2/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.4.1/30\\n no shutdown\\nexit\\ninterface eth3\\n ip address 192.168.2.1/24\\n no shutdown\\nexit\\n\",\"R5\":\"hostname R5\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.4.2/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.5.1/30\\n no shutdown\\nexit\\ninterface eth3\\n ip address 10.6.7.2/30\\n no shutdown\\nexit\\n\",\"R6\":\"hostname R6\\nservice integrated-vtysh-config\\ninterface eth1\\n ip address 10.6.5.2/30\\n no shutdown\\nexit\\ninterface eth2\\n ip address 10.6.6.1/30\\n no shutdown\\nexit\\ninterface eth3\\n ip address 192.168.3.1/24\\n no shutdown\\nexit\\n\"},\"fixed_asns\":{\"R1\":65001,\"R2\":65002,\"R3\":65003,\"R4\":65004,\"R5\":65005,\"R6\":65006}}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"devices\": [{\"asn\": 65001, \"id\": \"R1\", \"originate\": [\"192.168.1.0/24\"], \"peers\": [{\"address\": \"10.6.1.2\", \"export\": \"192.168.1.0/24\", \"id\": \"peer_R2_1\", \"import\": \"192.168.1.0/24\", \"ipv4\": true, \"remote_as\": 65002}, {\"address\": \"10.6.6.1\", \"export\": \"192.168.1.0/24\", \"id\": \"peer_R6_2\", \"import\": \"192.168.1.0/24\", \"ipv4\": true, \"remote_as\": 65006}]}, {\"asn\": 65002, \"id\": \"R2\", \"originate\": [\"192.168.2.0/24\"], \"peers\": [{\"address\": \"10.6.1.1\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R1_3\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65001}, {\"address\": \"10.6.2.2\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R3_4\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65003}, {\"address\": \"10.6.7.2\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R5_5\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65005}]}, {\"asn\": 65003, \"id\": \"R3\", \"originate\": [\"192.168.2.0/24\"], \"peers\": [{\"address\": \"10.6.2.1\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R2_6\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65002}, {\"address\": \"10.6.3.2\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R4_7\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65004}]}, {\"asn\": 65004, \"id\": \"R4\", \"originate\": [\"192.168.2.0/24\"], \"peers\": [{\"address\": \"10.6.3.1\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R3_8\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65003}, {\"address\": \"10.6.4.2\", \"export\": \"192.168.2.0/24\", \"id\": \"peer_R5_9\", \"import\": \"192.168.2.0/24\", \"ipv4\": true, \"remote_as\": 65005}]}, {\"asn\": 65005, \"id\": \"R5\", \"originate\": [\"192.168.3.0/24\"], \"peers\": [{\"address\": \"10.6.4.1\", \"export\": \"192.168.3.0/24\", \"id\": \"peer_R4_10\", \"import\": \"192.168.3.0/24\", \"ipv4\": true, \"remote_as\": 65004}, {\"address\": \"10.6.5.2\", \"export\": \"192.168.3.0/24\", \"id\": \"peer_R6_11\", \"import\": \"192.168.3.0/24\", \"ipv4\": true, \"remote_as\": 65006}, {\"address\": \"10.6.7.1\", \"export\": \"192.168.3.0/24\", \"id\": \"peer_R2_12\", \"import\": \"192.168.3.0/24\", \"ipv4\": true, \"remote_as\": 65002}]}, {\"asn\": 65006, \"id\": \"R6\", \"originate\": [\"192.168.3.0/24\"], \"peers\": [{\"address\": \"10.6.5.1\", \"export\": \"192.168.3.0/24\", \"id\": \"peer_R5_13\", \"import\": \"192.168.3.0/24\", \"ipv4\": true, \"remote_as\": 65005}, {\"address\": \"10.6.6.2\", \"export\": \"192.168.3.0/24\", \"id\": \"peer_R1_14\", \"import\": \"192.168.3.0/24\", \"ipv4\": true, \"remote_as\": 65001}]}], \"policies\": [{\"default\": \"deny\", \"id\": \"policy_h1_h3\", \"rules\": [{\"action\": \"permit\", \"id\": \"rule_h1_to_h3\", \"prefix\": \"192.168.1.0/24\"}, {\"action\": \"permit\", \"id\": \"rule_h3_to_h1\", \"prefix\": \"192.168.3.0/24\"}]}], \"version\": \"bgp-plan-v1\"}"
+      },
+      {
+        "role": "user",
+        "content": "{\"status\":\"fail\",\"findings\":[{\"tool\":\"output_validator\",\"device\":\"R1\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.1.0/24\",\"path\":\"$.devices.0.peers.0.import\",\"peer_id\":\"peer_R2_1\",\"peer_address\":\"10.6.1.2\",\"direction\":\"import\"},{\"tool\":\"output_validator\",\"device\":\"R1\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.1.0/24\",\"path\":\"$.devices.0.peers.0.export\",\"peer_id\":\"peer_R2_1\",\"peer_address\":\"10.6.1.2\",\"direction\":\"export\"},{\"tool\":\"output_validator\",\"device\":\"R1\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.1.0/24\",\"path\":\"$.devices.0.peers.1.import\",\"peer_id\":\"peer_R6_2\",\"peer_address\":\"10.6.6.1\",\"direction\":\"import\"},{\"tool\":\"output_validator\",\"device\":\"R1\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.1.0/24\",\"path\":\"$.devices.0.peers.1.export\",\"peer_id\":\"peer_R6_2\",\"peer_address\":\"10.6.6.1\",\"direction\":\"export\"},{\"tool\":\"output_validator\",\"device\":\"R2\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.2.0/24\",\"path\":\"$.devices.1.peers.0.import\",\"peer_id\":\"peer_R1_3\",\"peer_address\":\"10.6.1.1\",\"direction\":\"import\"},{\"tool\":\"output_validator\",\"device\":\"R2\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.2.0/24\",\"path\":\"$.devices.1.peers.0.export\",\"peer_id\":\"peer_R1_3\",\"peer_address\":\"10.6.1.1\",\"direction\":\"export\"},{\"tool\":\"output_validator\",\"device\":\"R2\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.2.0/24\",\"path\":\"$.devices.1.peers.1.import\",\"peer_id\":\"peer_R3_4\",\"peer_address\":\"10.6.2.2\",\"direction\":\"import\"},{\"tool\":\"output_validator\",\"device\":\"R2\",\"property\":\"undefined_policy_reference\",\"expected\":{\"declared_policy_ids\":[\"policy_h1_h3\"],\"unattached_sentinel\":\"none\"},\"observed\":\"192.168.2.0/24\",\"path\":\"$.devices.1.peers.1.export\",\"peer_id\":\"peer_R3_4\",\"peer_address\":\"10.6.2.2\",\"direction\":\"export\"}],\"selection\":\"bounded root observations; full result retained locally\"}"
+      }
+    ],
+    "format": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "plan"
+              ]
+            },
+            "plan": {
+              "type": "object",
+              "properties": {
+                "version": {
+                  "type": "string",
+                  "enum": [
+                    "bgp-plan-v1"
+                  ]
+                },
+                "policies": {
+                  "type": "array",
+                  "maxItems": 64,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                      },
+                      "rules": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                            },
+                            "prefix": {
+                              "type": "string"
+                            },
+                            "action": {
+                              "type": "string",
+                              "enum": [
+                                "permit",
+                                "deny"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "prefix",
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "default": {
+                        "type": "string",
+                        "enum": [
+                          "permit",
+                          "deny"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "rules",
+                      "default"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "devices": {
+                  "type": "array",
+                  "minItems": 6,
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "enum": [
+                          "R1",
+                          "R2",
+                          "R3",
+                          "R4",
+                          "R5",
+                          "R6"
+                        ]
+                      },
+                      "asn": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4294967295
+                      },
+                      "originate": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "uniqueItems": true,
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "peers": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                            },
+                            "address": {
+                              "type": "string"
+                            },
+                            "remote_as": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 4294967295
+                            },
+                            "ipv4": {
+                              "type": "boolean"
+                            },
+                            "import": {
+                              "type": "string"
+                            },
+                            "export": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "address",
+                            "remote_as",
+                            "ipv4",
+                            "import",
+                            "export"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "asn",
+                      "originate",
+                      "peers"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "version",
+                "policies",
+                "devices"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "plan"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "tables"
+              ]
+            },
+            "tables": {
+              "type": "object",
+              "properties": {
+                "version": {
+                  "enum": [
+                    "bgp-complete-policy-origin-tables-v1"
+                  ]
+                },
+                "policies": {
+                  "type": "array",
+                  "maxItems": 64,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                      },
+                      "rules": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                            },
+                            "prefix": {
+                              "type": "string"
+                            },
+                            "action": {
+                              "type": "string",
+                              "enum": [
+                                "permit",
+                                "deny"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "prefix",
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "default": {
+                        "type": "string",
+                        "enum": [
+                          "permit",
+                          "deny"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "rules",
+                      "default"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "originate": {
+                  "type": "array",
+                  "minItems": 6,
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "device_id": {
+                        "enum": [
+                          "R1",
+                          "R2",
+                          "R3",
+                          "R4",
+                          "R5",
+                          "R6"
+                        ]
+                      },
+                      "prefixes": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "uniqueItems": true,
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "required": [
+                      "device_id",
+                      "prefixes"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "version",
+                "policies",
+                "originate"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "tables"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "policy"
+              ]
+            },
+            "policy": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                },
+                "rules": {
+                  "type": "array",
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+                      },
+                      "prefix": {
+                        "type": "string"
+                      },
+                      "action": {
+                        "type": "string",
+                        "enum": [
+                          "permit",
+                          "deny"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "prefix",
+                      "action"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "default": {
+                  "type": "string",
+                  "enum": [
+                    "permit",
+                    "deny"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "rules",
+                "default"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "policy"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "stream": false,
+    "think": false,
+    "options": {
+      "num_ctx": 12288,
+      "num_predict": 3072,
+      "temperature": 0,
+      "seed": 539,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repeat_penalty": 1.0
+    },
+    "keep_alive": "30m"
+  },
+  "context": {
+    "prompt_tokens": 5272,
+    "rendered_sha256": "cda9aaa95498b6607b157b1a8f4c290cb1eec099e85e49b7a02ebc95aefeeadc",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+    "context_limit": 12288,
+    "reserved_output": 3072,
+    "margin": 64,
+    "within_budget": true
+  }
+}

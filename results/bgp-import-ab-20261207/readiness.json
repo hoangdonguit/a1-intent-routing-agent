@@ -1,0 +1,77 @@
+{
+  "status": "offline_ready_root_AB_pending",
+  "model_calls": 0,
+  "deploys_used": 0,
+  "max_deploys": 2,
+  "candidate_ir_sha256": "ba614b4d2e5b7a7f4ab8e215baa7493ef0ebf68e0dc5fc153ea2cb103cb46536",
+  "retained_parent_ir_sha256": "35b5e54cc861c7d062cae77b3abedf4725f8c69dbce8ff2e1bface343f03c2d1",
+  "A_config_sha256": {
+    "R3": "2c0a0ec0bb9cf200dfcbc64c317ebefbb3e745d70fd5f420110fe8098be82c6d",
+    "R2": "f661fb11224d541f7b5ae20c63bb9a4b155a06e3585300d368abdf7dc5aeca49",
+    "R1": "db3e9dc3ec5137c5bfedaf56621a4201f985bd90080a7abe5ca493e38db9beb6",
+    "R5": "da36b5d9bad3b332d9404fc2a06e41bc202d8c10c53d3d6d69d591cf931037e1",
+    "R4": "ebc9bfd4467c1cb0596fb58568c36ad596898b9ef97da5842f50b62bb1382169",
+    "R6": "f8e0f30b7d5e39a4b1eb9970b558d0d9fd84ab9fe27922732aec77a00db621fb"
+  },
+  "B_config_sha256": {
+    "R3": "6ba7a15b4cd74a5cfd6944495cc6d8c34b61f7b881b5253eb9267b8298f7a23c",
+    "R2": "10e6337440a71bd940d15bb4651f7d1e10bc84fcfacccf0f383fc3f66776884a",
+    "R1": "a0903e8ef396579ecf58ba0cc38a0dd2eed468b069e1dd0d922ec67b25bbefe4",
+    "R5": "d7ab7a9c011c6665952ec09a6ff7b87878630c89651baba31fc7364ab6580514",
+    "R4": "47f0fac83eb9cc12edce7732e2a8fc15b9c503ca973dbb16f5367a5b524f1da0",
+    "R6": "d27d67424c9bd3ecf18e10bd281775c74736eb91fcdc8cf8192304c1ba680f68"
+  },
+  "retained_parent_config_sha256": {
+    "R3": "284d53937a3830d9993b9474d256aacae3c4626537dada7f8c0242b1d9ec1660",
+    "R2": "8d0b10f020473df710568b04729007d3399bf315984d8e42717263899c590475",
+    "R1": "c582ba9a724391519fd520cf6f7db63af174b7230172234f18ba85ebf1691bb0",
+    "R5": "30eb4306e98bf311f546744fcc7827f4afcee7b5a4124c6772897bbf69a4a74d",
+    "R4": "f7a30106559ca15a74f6a2a50eb0e5e9f7a9cde1e58e162cd83e8775af684bfe",
+    "R6": "e42a0120f57767019ae3980ede0b5e17333844a471e73ab7823e944bbf10281a"
+  },
+  "native_fail_ids": [
+    "None:convergence",
+    "R1:prefix:192.168.3.0/24",
+    "R2:prefix:192.168.1.0/24",
+    "R2:prefix:192.168.3.0/24",
+    "R3:prefix:192.168.1.0/24",
+    "R3:prefix:192.168.3.0/24",
+    "R4:prefix:192.168.1.0/24",
+    "R4:prefix:192.168.3.0/24",
+    "R5:prefix:192.168.1.0/24",
+    "R5:prefix:192.168.3.0/24",
+    "R6:prefix:192.168.1.0/24",
+    "traffic:0:reachability",
+    "traffic:1:reachability"
+  ],
+  "insufficient_counts": {
+    "incomplete_Batfish_report": 1,
+    "coverage_or_infrastructure": 45,
+    "unavailable": 1
+  },
+  "missing_evidence_entries": 0,
+  "unmatched_entries": 0,
+  "A_reuse_audit": {
+    "config_exact": true,
+    "original_report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-global-policy-lab-20261207-01/session-1796581454774540995/candidate/result.json",
+    "original_Batfish_status": "environment_error",
+    "native_assertions_reused": true,
+    "accepted_route_queries_present": 0,
+    "causal_A_reused": false,
+    "reason": "Need paired per-peer accepted routes and neighbor detail, missing from original evidence; redeploy A and B once each"
+  },
+  "tests": {
+    "offline_unit_contract": 6,
+    "partial_summary_smoke": "42unknownrows,no pass",
+    "real_B_isolated_FRR_checks": 18
+  },
+  "Batfish": {
+    "A_existing": "environment_error",
+    "A_new": "not_run",
+    "B": "not_run",
+    "coverage_guard": "unchanged"
+  },
+  "summary_after_root": "runs/bgp-import-ab-20261207-01/summary.json",
+  "diff": "runs/bgp-import-ab-20261207-01/config.diff",
+  "restore_scope": "sixrouter destroyed,triangle3 left stopped; no third deploy"
+}

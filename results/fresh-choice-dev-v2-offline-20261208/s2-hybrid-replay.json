@@ -1,0 +1,81 @@
+{
+  "version": "fresh-choice-v2-s2-hybrid-replay-v1",
+  "scope": "codec acceptance of saved hybrid OSPF/path passes (frr-system-v4); does not show the v4 prompt makes a model generate them",
+  "source": "runs/dev-hybrid-20261124-02",
+  "replayed": 12,
+  "accepted_and_equal": 12,
+  "entries": [
+    {
+      "trajectory": "dev_ospf_02--A1--0",
+      "round": 2,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_ospf_02--A1--1",
+      "round": 2,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_ospf_02--A1--2",
+      "round": 2,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--0",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--1",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_ospf_02--A2--2",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A1--0",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A1--1",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A1--2",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A2--0",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A2--1",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    },
+    {
+      "trajectory": "dev_path_regression_02--A2--2",
+      "round": 1,
+      "parse_configs": "accepted",
+      "configs_equal_saved": true
+    }
+  ]
+}

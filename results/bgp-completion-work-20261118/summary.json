@@ -1,0 +1,586 @@
+{
+  "scope": "Dev diagnostic completion work only; raw primary216/288 and dev72 unchanged. No new full BGP pass observed. Compilers are opt-in transformations, not raw output acceptance.",
+  "candidate_calls": 12,
+  "preflight_calls": 1,
+  "candidate_metrics_total": {
+    "input_tokens": 75660,
+    "output_tokens": 23336,
+    "llm_seconds": 3754.2888234200004
+  },
+  "preflight_metrics_separate": {
+    "input_tokens": 19,
+    "output_tokens": 3,
+    "api_total_seconds": 32.927480397,
+    "api_load_seconds": 14.256172022,
+    "api_prompt_eval_seconds": 9.279586,
+    "api_eval_seconds": 9.389817
+  },
+  "model7b": {
+    "tag": "qwen2.5:7b-instruct-q4_K_M",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "bytes": 4683087332,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    },
+    "actual_context": 12288,
+    "tokenizer_api_match": true,
+    "survey_cases": 2,
+    "repeats": 1,
+    "initial_raw_syntax_pass": 0,
+    "scope": "BGPdev subset only, not a general model ranking; preflight warmed7B separately"
+  },
+  "phases": {
+    "bgp-compact-v10-20261118": {
+      "scope": "2dev initial calls, compact public representation and new generic prefix-list grammar; not single-factor attribution or official evaluation; no reference/oracle in payload",
+      "first_error": null,
+      "records": [
+        {
+          "path": "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_01/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 0,
+          "raw_status": "fail",
+          "raw_tools": {},
+          "metrics": {
+            "input_tokens": 2683,
+            "output_tokens": 3072,
+            "api_total_seconds": 292.264600816,
+            "api_load_seconds": 4.589486615,
+            "api_prompt_eval_seconds": 2.74057,
+            "api_eval_seconds": 284.924563
+          }
+        },
+        {
+          "path": "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 0,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 2699,
+            "output_tokens": 2530,
+            "api_total_seconds": 220.398959017,
+            "api_load_seconds": 0.000873842,
+            "api_prompt_eval_seconds": 2.441612,
+            "api_eval_seconds": 217.538361
+          }
+        }
+      ],
+      "pipeline_records": null
+    },
+    "model-survey-7b-20261118": {
+      "scope": "2BGPdev cases,1repeat,change model only relative to actual4Bcontrols; same input/systemprompt/options; no general8dev or official success claim",
+      "first_error": null,
+      "records": [
+        {
+          "path": "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 0,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 3404,
+            "output_tokens": 1687,
+            "api_total_seconds": 198.473860826,
+            "api_load_seconds": 0.000680294,
+            "api_prompt_eval_seconds": 5.651923,
+            "api_eval_seconds": 192.811704
+          }
+        },
+        {
+          "path": "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 0,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 3420,
+            "output_tokens": 1531,
+            "api_total_seconds": 179.012899422,
+            "api_load_seconds": 0.000769419,
+            "api_prompt_eval_seconds": 4.661602,
+            "api_eval_seconds": 174.1883
+          }
+        }
+      ],
+      "pipeline_records": null
+    },
+    "model-survey-7b-repairs-20261118": {
+      "scope": "2dev7B structured-feedback pilot trajectories,1repeat; same initial/model/options as7B B1 controls, fixed feedback contract with actual errors/public interface facts; not8dev comparison or official evaluation",
+      "first_error": null,
+      "records": [
+        {
+          "path": "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 1,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 8147,
+            "output_tokens": 1669,
+            "api_total_seconds": 348.11013737,
+            "api_load_seconds": 4.873080737,
+            "api_prompt_eval_seconds": 13.79422,
+            "api_eval_seconds": 329.415538
+          }
+        },
+        {
+          "path": "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 2,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 8165,
+            "output_tokens": 1669,
+            "api_total_seconds": 336.768711024,
+            "api_load_seconds": 0.00091364,
+            "api_prompt_eval_seconds": 8.524261,
+            "api_eval_seconds": 327.941901
+          }
+        },
+        {
+          "path": "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 1,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 7861,
+            "output_tokens": 1960,
+            "api_total_seconds": 388.407772424,
+            "api_load_seconds": 0.000875365,
+            "api_prompt_eval_seconds": 12.589981,
+            "api_eval_seconds": 375.520242
+          }
+        },
+        {
+          "path": "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 2,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 8388,
+            "output_tokens": 1960,
+            "api_total_seconds": 419.797386094,
+            "api_load_seconds": 0.000896866,
+            "api_prompt_eval_seconds": 8.787137,
+            "api_eval_seconds": 410.701506
+          }
+        }
+      ],
+      "pipeline_records": null
+    },
+    "bgp-compiled-repairs-20261118": {
+      "scope": "2dev branches from7Brepair2, compiler enabled only here; index3..5 at most6calls. Raw statuses preserved; transformed pipeline results are separate, not standard A2 or official continuation.",
+      "first_error": null,
+      "records": [
+        {
+          "path": "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 3,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 9005,
+            "output_tokens": 1669,
+            "api_total_seconds": 387.336876748,
+            "api_load_seconds": 4.755839601,
+            "api_prompt_eval_seconds": 15.322274,
+            "api_eval_seconds": 367.227223
+          }
+        },
+        {
+          "path": "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 3,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 6616,
+            "output_tokens": 1960,
+            "api_total_seconds": 312.402023163,
+            "api_load_seconds": 0.001037559,
+            "api_prompt_eval_seconds": 10.176789,
+            "api_eval_seconds": 301.914175
+          }
+        }
+      ],
+      "pipeline_records": [
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 3,
+          "raw_status": "fail",
+          "pipeline_status": "fail",
+          "pipeline_gate": "observed_candidate_failure",
+          "pipeline_tools": {
+            "syntax_checker": "pass",
+            "protocol_scope": "pass",
+            "batfish_verifier": "fail"
+          },
+          "compiled_unchanged": true,
+          "directory": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3",
+          "metrics": {
+            "input_tokens": 9005,
+            "output_tokens": 1669,
+            "api_total_seconds": 387.336876748,
+            "api_load_seconds": 4.755839601,
+            "api_prompt_eval_seconds": 15.322274,
+            "api_eval_seconds": 367.227223
+          },
+          "compiler_and_extra_tool_seconds": 8.933305329002906
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 3,
+          "raw_status": "fail",
+          "pipeline_status": "fail",
+          "pipeline_gate": "observed_candidate_failure",
+          "pipeline_tools": {
+            "syntax_checker": "fail"
+          },
+          "compiled_unchanged": true,
+          "directory": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3",
+          "metrics": {
+            "input_tokens": 6616,
+            "output_tokens": 1960,
+            "api_total_seconds": 312.402023163,
+            "api_load_seconds": 0.001037559,
+            "api_prompt_eval_seconds": 10.176789,
+            "api_eval_seconds": 301.914175
+          },
+          "compiler_and_extra_tool_seconds": 6.654180633995566
+        }
+      ]
+    },
+    "bgp-causal-repairs-20261118": {
+      "scope": "2dev branches fromcompiler repair3, causal read-only witnesses added; index4..5 at most4calls. Raw statuses preserved; transformed pipeline results are separate, not standard A2 or official continuation.",
+      "first_error": null,
+      "records": [
+        {
+          "path": "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/record.json",
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 4,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 9003,
+            "output_tokens": 1669,
+            "api_total_seconds": 379.496753091,
+            "api_load_seconds": 4.743743221,
+            "api_prompt_eval_seconds": 15.214219,
+            "api_eval_seconds": 359.503601
+          }
+        },
+        {
+          "path": "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/record.json",
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 4,
+          "raw_status": "fail",
+          "raw_tools": {
+            "syntax_checker": "fail"
+          },
+          "metrics": {
+            "input_tokens": 6269,
+            "output_tokens": 1960,
+            "api_total_seconds": 291.818843425,
+            "api_load_seconds": 0.000880817,
+            "api_prompt_eval_seconds": 10.405206,
+            "api_eval_seconds": 281.149052
+          }
+        }
+      ],
+      "pipeline_records": [
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "repair_index": 4,
+          "raw_status": "fail",
+          "pipeline_status": "fail",
+          "pipeline_gate": "observed_candidate_failure",
+          "pipeline_tools": {
+            "syntax_checker": "pass",
+            "protocol_scope": "pass",
+            "batfish_verifier": "fail"
+          },
+          "compiled_unchanged": true,
+          "directory": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4",
+          "metrics": {
+            "input_tokens": 9003,
+            "output_tokens": 1669,
+            "api_total_seconds": 379.496753091,
+            "api_load_seconds": 4.743743221,
+            "api_prompt_eval_seconds": 15.214219,
+            "api_eval_seconds": 359.503601
+          },
+          "compiler_and_extra_tool_seconds": 9.01986131099693
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "repair_index": 4,
+          "raw_status": "fail",
+          "pipeline_status": "fail",
+          "pipeline_gate": "observed_candidate_failure",
+          "pipeline_tools": {
+            "syntax_checker": "fail"
+          },
+          "compiled_unchanged": true,
+          "directory": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4",
+          "metrics": {
+            "input_tokens": 6269,
+            "output_tokens": 1960,
+            "api_total_seconds": 291.818843425,
+            "api_load_seconds": 0.000880817,
+            "api_prompt_eval_seconds": 10.405206,
+            "api_eval_seconds": 281.149052
+          },
+          "compiler_and_extra_tool_seconds": 6.713801838996005
+        }
+      ]
+    }
+  },
+  "compiler_controls": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "reference",
+      "status": "environment_error",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "pass"
+      },
+      "control_assertion": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "fault",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "control_assertion": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "7b-final",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "control_assertion": null
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "4b-v9",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "fail"
+      },
+      "control_assertion": null
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "reference",
+      "status": "environment_error",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "pass"
+      },
+      "control_assertion": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "fault",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "control_assertion": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "7b-final",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "fail"
+      },
+      "control_assertion": null
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "4b-v9",
+      "status": "fail",
+      "tool_statuses": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "control_assertion": null
+    }
+  ],
+  "core_tests": 175,
+  "ops_tests": 17,
+  "pending_real_lab_entries": 19,
+  "source_sha256": {
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_01/record.json": "2f634fc0490f236cbc5f75cdb70a846a8f352cb7773104123382f0c272fa8659",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_01/request.json": "59171d3c4f6ef3804cc1391ae8c2ca4d6de69ceba40ae99d01d231b9555b6bf8",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_01/raw-response.json": "9f3240d45eaaccf6b52884397cdd6a517ef699fe6916e2ad403e1bd1b0b2ddd3",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/record.json": "2c1cd68ae6d371b5c4d4c7720586fdc71bfcb7ed6352ff02e6c469bed3077cdc",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/request.json": "8d14bbe3a5745b9a496100311246d7a19804e13edcf4ee1201bf761508cf8b23",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/raw-response.json": "25145eaa0a7fb49a3664aed1b74b82a97d4fe8b5d3869c2d37f9c8f4535fa709",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R1.conf": "13b154c22b736a3b3be1ee78b54363f80ce483a7f54ee7df6d4b5a6661cee218",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R2.conf": "6cdd0eb994b4c1583284ba17e877b42dd6024d69596537a3981a5f4d23ab973a",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R3.conf": "8703ad622e6e6dcdf0f2aa719e41ad43df379661ab44e537c384ff574d789bcc",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R4.conf": "73124d1c3a04c589602fa44c0db55b561601e988e063aa3dfd0f6a96937770d0",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R5.conf": "b6d0680956a81d867c7a28d6dff34c55b038da20f0989535c5a2ca8751ce5f31",
+    "runs/bgp-compact-v10-20261118/dev_ebgp_prefix_02/candidate/R6.conf": "d3759e20b30cc0742aa1d124ea9f129f8b1d1f31fa238238d34e5d9c558fe61a",
+    "runs/bgp-compact-v10-20261118/plan.json": "606d7f68d4704fa22e0c10a6be2c1c95e97cc74320620fa0b2d74d0b53437798",
+    "runs/bgp-compact-v10-20261118/summary.json": "a567ab40e2170eca3be16a95c23b86f2fbe654cde0a7a8f38195a85c4cba6d4a",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/record.json": "abb1f4a330aff3d35d8fa4d00b8c30d84b36181df069119ebc20cb35868d6df2",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/request.json": "0e9b7ff5c5f38ac10ac811a33c6cf87b85ee56a49f8bad23dca50bc62ecf2d39",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/raw-response.json": "9c60f0a0b261e4a642fd957302d945a47e898cdc8e6e8a1bdd0de36414bf0d07",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R1.conf": "3043f9bf0ecd1eabe4ad9d068a5c0056bb43e726bea313d9dcb7b5aa9784f67f",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R2.conf": "9814fb1bac9d82ecd599c9a317e07c7f0001db1630ca06e7d4d9dcb4885a862f",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R3.conf": "3a35fb5a4d16aad861ad88a654a65824a86ac93ee8970ca9e9ccc2a9cf96651c",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R4.conf": "8ffc0a4838dba734f57bb1491accb2cd495db9fc1915ccbda30effa2849721cb",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R5.conf": "885037051d9ce0b8c515bffc0bc0ccec3b07442e7b1e1a7264656fee14d97ec0",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_01/candidate/R6.conf": "fbe2039ba6c8a667ecf62aa0540675dc5af11841d20bb62fa52b5e900891d42d",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/record.json": "f01e1b8938118a8423df78de5c64718ec13c9ea5f4f9ed397c0e881d2e3f3f07",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/request.json": "6805adbeb412c7ce03a872d48f7da4acb39934952b572c0c6dfc00ecc8bc11e7",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/raw-response.json": "8bb46d9b96a2ba1fa4cb69d343199b3914a8b24d01bc5700e1b0183ecfdf1e98",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R1.conf": "551929282aa3917613f472ae4183a7ded470231065ee2bfc063c6f79f7b1c51e",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R2.conf": "aefb7a70dafc20efcb4e71a0670e60fdcd47b18f001ed61f354594ba0c00bfc4",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R3.conf": "d2f30c614c65191e811decda59a79d7c3fd4d774f53a9bf0cf1b57a75e440c94",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R4.conf": "2c87412217a836c1d53bd2438ad8d7423e7fd10961da29b58a68e2fc22019fc9",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R5.conf": "c1327bb718f0fb13c2b39ef33af5baa80aad1a947b5ce5ad9ebbcb4d6e675185",
+    "runs/model-survey-7b-20261118/dev_ebgp_prefix_02/candidate/R6.conf": "a1c0259632c039192d23d296af96be8ebf6f068511b5a614b53d3e16d270294e",
+    "runs/model-survey-7b-20261118/plan.json": "150034ad6b96f24197b0b7755c842833a2a83057b7189224b09f69252caf7188",
+    "runs/model-survey-7b-20261118/summary.json": "20b0b44c79b662a4a6bd0d4ea7848060971ab5d19eae641af06552978d75a073",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/record.json": "18219706d42aadd0e5d0625d5a39a5346e5fb5a8a5a03d87be9b1afc698a599e",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/request.json": "ee15c8e2bfe223b6d068b2f775576207ca4f30a2671c79555a8b039a45d9612b",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/raw-response.json": "34e0e26bea8883201017f6aa74301e3af36e0bc644c342153e92fb5359e16a90",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R1.conf": "9771dd850490db5ab6e77b97c8dcce9d7d63997f17899e45f725d8bd849c2c8f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R2.conf": "9814fb1bac9d82ecd599c9a317e07c7f0001db1630ca06e7d4d9dcb4885a862f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R3.conf": "3a35fb5a4d16aad861ad88a654a65824a86ac93ee8970ca9e9ccc2a9cf96651c",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R4.conf": "8ffc0a4838dba734f57bb1491accb2cd495db9fc1915ccbda30effa2849721cb",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R5.conf": "885037051d9ce0b8c515bffc0bc0ccec3b07442e7b1e1a7264656fee14d97ec0",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-1/candidate/R6.conf": "fbe2039ba6c8a667ecf62aa0540675dc5af11841d20bb62fa52b5e900891d42d",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/record.json": "d3b2a46c2f4402884675b1b9ecdae542bae24240aafbef45a05082bc65029848",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/request.json": "8eb32d88f5d3a93c70ec803852fbb8bd1a5e3407cba279a27b525c492a81da2f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/raw-response.json": "72facff3e4d2d125f05f87c88ca1b623fb74b9a80ee9c4fc2d61ece196111962",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R1.conf": "9771dd850490db5ab6e77b97c8dcce9d7d63997f17899e45f725d8bd849c2c8f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R2.conf": "9814fb1bac9d82ecd599c9a317e07c7f0001db1630ca06e7d4d9dcb4885a862f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R3.conf": "3a35fb5a4d16aad861ad88a654a65824a86ac93ee8970ca9e9ccc2a9cf96651c",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R4.conf": "8ffc0a4838dba734f57bb1491accb2cd495db9fc1915ccbda30effa2849721cb",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R5.conf": "885037051d9ce0b8c515bffc0bc0ccec3b07442e7b1e1a7264656fee14d97ec0",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_01/round-2/candidate/R6.conf": "fbe2039ba6c8a667ecf62aa0540675dc5af11841d20bb62fa52b5e900891d42d",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/record.json": "cd55612ce1df268060494959ba0b4d3b52d2b01eaad77123d093278bf490c997",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/request.json": "11e1d69b91fdb8eb6586510564bb2a3b7b17c5a6b018d317c31dbb9892de5157",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/raw-response.json": "de5f6a85f9de6eed03e7dc8693f17f4bc8d0f49d83641f631c73f9c1d1e7933a",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R1.conf": "2cf0243f7a5843198864be063449974bc3326c4e347e33a0992b716a90078939",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R2.conf": "1b1ce2b1a93f4f3ae3421cd54003eb7f7884d375077d12998c5caa3d79392259",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R3.conf": "c7ee7704e2f06636b6caece09d2ba0986a6c1e3b7f1a0665afc120ab57f6f2ed",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R4.conf": "5534ed177effa69abdcac6023d9151bb22b08628b3eb372c017c3b3abfe8efa9",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R5.conf": "90b9f33b81b13ee9005e3c33d704a8ccdab91f13bdc3c5ca3e35f07fa651bada",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-1/candidate/R6.conf": "09c01e7f9fe4b5d241c36e6ff5838de1f2b0dc667079bc762d23982deab0d5a0",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/record.json": "ba034ecf7cb887cd4436142e33c4aeb42af0c2d49c0a2494bb8535bd1f44ca9f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/request.json": "3dc343f90c67ab70368543478075ca0313a0e20fa7592dec18a10be808d9006f",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/raw-response.json": "993c2cd68f0c0da604b9244dc696cec30889eda22a0bb440750c0dbfdf4e147d",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R1.conf": "2cf0243f7a5843198864be063449974bc3326c4e347e33a0992b716a90078939",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R2.conf": "1b1ce2b1a93f4f3ae3421cd54003eb7f7884d375077d12998c5caa3d79392259",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R3.conf": "c7ee7704e2f06636b6caece09d2ba0986a6c1e3b7f1a0665afc120ab57f6f2ed",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R4.conf": "5534ed177effa69abdcac6023d9151bb22b08628b3eb372c017c3b3abfe8efa9",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R5.conf": "90b9f33b81b13ee9005e3c33d704a8ccdab91f13bdc3c5ca3e35f07fa651bada",
+    "runs/model-survey-7b-repairs-20261118/dev_ebgp_prefix_02/round-2/candidate/R6.conf": "09c01e7f9fe4b5d241c36e6ff5838de1f2b0dc667079bc762d23982deab0d5a0",
+    "runs/model-survey-7b-repairs-20261118/plan.json": "30730f960c77b25eb2ef7009a818811909597da6eca0c00c7258fecb6412b228",
+    "runs/model-survey-7b-repairs-20261118/summary.json": "a7b19c4e5ef51471e6c3d0f23bc6874156ae2924f8a6d9885a34cc479ea57052",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/record.json": "d3c428ad97a95a0ad1d78117a0b77dd061f2ce967ce1e21c3eac282ec95383f6",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/request.json": "b9663d8dcaf9d2484a193e8980f8af7c2619a2b28b7275f26bb30564f9b54e9a",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/raw-response.json": "d25ac4c07e9fdb5aaf404c6ff5aca49dab1f5ad5aa7280e75e48b6427b46e743",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R1.conf": "9771dd850490db5ab6e77b97c8dcce9d7d63997f17899e45f725d8bd849c2c8f",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R2.conf": "9814fb1bac9d82ecd599c9a317e07c7f0001db1630ca06e7d4d9dcb4885a862f",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R3.conf": "3a35fb5a4d16aad861ad88a654a65824a86ac93ee8970ca9e9ccc2a9cf96651c",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R4.conf": "8ffc0a4838dba734f57bb1491accb2cd495db9fc1915ccbda30effa2849721cb",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R5.conf": "885037051d9ce0b8c515bffc0bc0ccec3b07442e7b1e1a7264656fee14d97ec0",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_01/round-3/candidate/R6.conf": "fbe2039ba6c8a667ecf62aa0540675dc5af11841d20bb62fa52b5e900891d42d",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/record.json": "d14b3ca667d0566c3a1f2de063187c53ea4bb9f1e1c46387bf1937244c96eede",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/request.json": "3fdb11c618dbd3153cbf0d24999e0350ce643fa60484cdd49cd836c107d58221",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/raw-response.json": "5bfa3524a1b22c8c580766cb15fd69a0b34c8d43ea552f99103f88df3d8ab599",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R1.conf": "2cf0243f7a5843198864be063449974bc3326c4e347e33a0992b716a90078939",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R2.conf": "1b1ce2b1a93f4f3ae3421cd54003eb7f7884d375077d12998c5caa3d79392259",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R3.conf": "c7ee7704e2f06636b6caece09d2ba0986a6c1e3b7f1a0665afc120ab57f6f2ed",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R4.conf": "5534ed177effa69abdcac6023d9151bb22b08628b3eb372c017c3b3abfe8efa9",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R5.conf": "90b9f33b81b13ee9005e3c33d704a8ccdab91f13bdc3c5ca3e35f07fa651bada",
+    "runs/bgp-compiled-repairs-20261118/dev_ebgp_prefix_02/round-3/candidate/R6.conf": "09c01e7f9fe4b5d241c36e6ff5838de1f2b0dc667079bc762d23982deab0d5a0",
+    "runs/bgp-compiled-repairs-20261118/plan.json": "0d54860c20431877946222639d71b0343290c9c49da3a253f37a7adbb6576ec9",
+    "runs/bgp-compiled-repairs-20261118/summary.json": "843f9cf2dfbc159aa7ec6e0465a2870444629976da5e1d608e53e307f6655194",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/record.json": "b015ee18746f3b0b514798fc6a0f4c23cbaa563762cb631a050da44cf72a5c4d",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/request.json": "bf432cb5784f8aaf1430d5bcdde1c7d670210e046cd2c10eb8d942ae8d347ddd",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/raw-response.json": "9be642ae4e0c06375a44bd5c38d4eef4ed25aa043c86bfc4a38b90ce5766c6d6",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R1.conf": "9771dd850490db5ab6e77b97c8dcce9d7d63997f17899e45f725d8bd849c2c8f",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R2.conf": "9814fb1bac9d82ecd599c9a317e07c7f0001db1630ca06e7d4d9dcb4885a862f",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R3.conf": "3a35fb5a4d16aad861ad88a654a65824a86ac93ee8970ca9e9ccc2a9cf96651c",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R4.conf": "8ffc0a4838dba734f57bb1491accb2cd495db9fc1915ccbda30effa2849721cb",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R5.conf": "885037051d9ce0b8c515bffc0bc0ccec3b07442e7b1e1a7264656fee14d97ec0",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_01/round-4/candidate/R6.conf": "fbe2039ba6c8a667ecf62aa0540675dc5af11841d20bb62fa52b5e900891d42d",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/record.json": "1d43082cf08c240eddedb0ebe68e19ad3c89ab0579bd02c4e0d2192fa930a30c",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/request.json": "9f9b4b201868f1d5795b2516e387776b2384c3a65de9119b1f69cea0a9af5631",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/raw-response.json": "45829f12b1499ea130cc692aaa9121b1265ddb9a63233696b5f35a141fe6a924",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R1.conf": "2cf0243f7a5843198864be063449974bc3326c4e347e33a0992b716a90078939",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R2.conf": "1b1ce2b1a93f4f3ae3421cd54003eb7f7884d375077d12998c5caa3d79392259",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R3.conf": "c7ee7704e2f06636b6caece09d2ba0986a6c1e3b7f1a0665afc120ab57f6f2ed",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R4.conf": "5534ed177effa69abdcac6023d9151bb22b08628b3eb372c017c3b3abfe8efa9",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R5.conf": "90b9f33b81b13ee9005e3c33d704a8ccdab91f13bdc3c5ca3e35f07fa651bada",
+    "runs/bgp-causal-repairs-20261118/dev_ebgp_prefix_02/round-4/candidate/R6.conf": "09c01e7f9fe4b5d241c36e6ff5838de1f2b0dc667079bc762d23982deab0d5a0",
+    "runs/bgp-causal-repairs-20261118/plan.json": "e2300756664df18dcbe49257c16249d1902cae4050a4f55ba68d72486e05ec3d",
+    "runs/bgp-causal-repairs-20261118/summary.json": "392157d6b671698811bb0cf38c7abf536ecf0a42945f79c9f08e62dfefb42dc2",
+    "runs/model-survey-7b-20261118/model-metadata.json": "7e3e5ee2a6ecc19bba3b619ca6bd73faaa9cdd113ab082e7b8fb7ad020938367",
+    "runs/model-survey-7b-20261118/preflight-metrics.json": "fa8f2bb36e5325790ba229f89bfb455169ad74b351202a942985f1ee85839735",
+    "runs/model-survey-7b-20261118/hardware-during-preflight.json": "3a036fe058fe0c6c39a1ee02b641552b4668b0249799035a49e41b23af5d509f",
+    "runs/bgp-compiler-dev-20261118/plan.json": "28baef549252d9fc5102e36285c454eccf18161ff5289b892fb2ee1a4ccf028f",
+    "runs/bgp-compiler-dev-20261118/summary.json": "338f4c65e0c842c373357b9dbf0c491db97b22656528c0fb1947d0023fe52c32",
+    "runs/bgp-semantic-calibration-20261118/plan.json": "14494701645fe17c49e392a23e79b730e4f3065a4f493844f807307224240b5f",
+    "runs/bgp-compiler-lab-20261118/plan.json": "06bebba7bb0624a71039eb2836d94c36e53b83c476f1698297afcc09aa8ebebb"
+  },
+  "comparison_limits": {
+    "candidate_http_deadline_7b": 1800,
+    "control_http_deadline_4b": 900,
+    "initial_7b_responses_below_control_deadline": true,
+    "warmup": "7B has one separately measured warmup; not an isolated cold-start latency comparison",
+    "repair_contracts": "Tool/feedback versions changed between diagnostic branches; not standard A2 benchmark trajectories",
+    "later_unobserved_repairs": "Unavailable, never imputed after repeated-candidate stopping"
+  }
+}

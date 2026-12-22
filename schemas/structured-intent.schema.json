@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public synthesis specification, never evaluator results",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "allowed_protocols",
+    "traffic",
+    "protocol_requirements",
+    "mutable",
+    "fixed",
+    "source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "allowed_protocols": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "static",
+          "ospf",
+          "bgp"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "traffic": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "destination",
+          "reachability",
+          "required_path",
+          "direction",
+          "ecmp"
+        ]
+      }
+    },
+    "protocol_requirements": {
+      "type": "array"
+    },
+    "mutable": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fixed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "string"
+    },
+    "ospf": {
+      "type": "object",
+      "required": [
+        "area",
+        "interface_costs",
+        "passive_host_interfaces",
+        "advertise_all_lans"
+      ]
+    }
+  }
+}

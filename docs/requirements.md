@@ -83,3 +83,12 @@ Rubric: bài toán 15%, hệ thống 25%, evaluation 30%, giới hạn 15%, trì
 phản hồi nhưng evaluator chấm cùng oracle. Đề dùng VLAN/ACL làm ví dụ, proposal
 chọn phạm vi routing; không tự mở rộng sang firewall. Slide/bài ZIP không thêm
 cam kết. Yêu cầu hiện tại chỉ hoàn thành chặng 01, dừng trước chặng 02.
+
+## Đặc tả triển khai cập nhật — 2026-11-10
+
+Phạm vi foundation ở trên là lịch sử. Theo yêu cầu trực tiếp hiện tại: B0 SyNET
+gốc, B1 Qwen one-pass, A1 chỉ đạt/không đạt, A2 lỗi có cấu trúc. Không tải model
+khác. Giữ 32 ca/8 dev/24 evaluation và hai topology; structured synthesis và
+Vietnamese end-to-end phải được báo riêng. Proposal SyNET đúng đã được đối chiếu sau khi tìm rộng ra docs cấp trên;
+xem docs/source-review.md và results/proposal-source.json. Pass cần property bắt buộc có
+bằng chứng đủ; unsupported/timeout/hạ tầng có mẫu số và trạng thái riêng.

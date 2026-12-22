@@ -1,0 +1,14 @@
+{
+  "version": "frr-system-v1",
+  "initial_prompt": "frr-system-v1.txt",
+  "sha256": "761babde30e5a758987c5f7421d094e00abebc3aec624079b01a14d2cba781dc",
+  "repair_feedback": {
+    "A1": [
+      "PASS",
+      "FAIL"
+    ],
+    "A2": "observed violations: device/property/expected/observed/evidence/tool"
+  },
+  "history": "retain prior raw assistant candidate and method-specific feedback; independent per method/case/repeat",
+  "budget": "initial generation plus at most five repairs; milestones from same trajectory"
+}

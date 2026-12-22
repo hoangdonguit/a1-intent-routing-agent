@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-14T12:59:30.378543+07:00",
+  "scope": "isolated grammar only; no protocol convergence or intent claim",
+  "entries": [
+    {
+      "label": "static_connected_peer",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/static_connected_peer/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_network_cidr",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_network_cidr/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_interface_area",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_interface_area/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_area_option",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_area_option/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_area_bare",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_area_bare/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_wildcard_network",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_wildcard_network/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_numbered_instance",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/ospf_numbered_instance/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_minimal",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/bgp_minimal/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_explicit_policy",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/bgp_explicit_policy/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_self_neighbor",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/bgp_self_neighbor/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_invented_neighbor_keyword",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar-v4/bgp_invented_neighbor_keyword/syntax/syntax-result.json"
+    }
+  ],
+  "all_assertions_pass": true,
+  "existing_containers_unchanged": true
+}

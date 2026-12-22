@@ -1,0 +1,911 @@
+{
+  "p1": "../runs/fresh-choice-ext_holdout_p1-20261221-02",
+  "p2": "../runs/fresh-choice-ext_holdout_v14-20261221-01",
+  "unit": "case",
+  "groups": {
+    "ospf": {
+      "cases": 4,
+      "comparisons": {
+        "P2-P1 B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A2": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2 A2-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2 A2-A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2 A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "path_regression": {
+      "cases": 4,
+      "comparisons": {
+        "P2-P1 B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A2": {
+          "mean_diff": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "better": 4,
+          "equal": 0,
+          "worse": 0,
+          "sign_test_p": 0.125
+        },
+        "P2 A2-B1": {
+          "mean_diff": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "better": 4,
+          "equal": 0,
+          "worse": 0,
+          "sign_test_p": 0.125
+        },
+        "P2 A2-A1": {
+          "mean_diff": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "better": 4,
+          "equal": 0,
+          "worse": 0,
+          "sign_test_p": 0.125
+        },
+        "P2 A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "static": {
+      "cases": 4,
+      "comparisons": {
+        "P2-P1 B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A2": {
+          "mean_diff": 0.75,
+          "ci95": [
+            0.25,
+            1.0
+          ],
+          "better": 3,
+          "equal": 1,
+          "worse": 0,
+          "sign_test_p": 0.25
+        },
+        "P2 A2-B1": {
+          "mean_diff": 0.75,
+          "ci95": [
+            0.25,
+            1.0
+          ],
+          "better": 3,
+          "equal": 1,
+          "worse": 0,
+          "sign_test_p": 0.25
+        },
+        "P2 A2-A1": {
+          "mean_diff": 0.75,
+          "ci95": [
+            0.25,
+            1.0
+          ],
+          "better": 3,
+          "equal": 1,
+          "worse": 0,
+          "sign_test_p": 0.25
+        },
+        "P2 A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "all_12_cases_supplement": {
+      "cases": 12,
+      "comparisons": {
+        "P2-P1 B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 12,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 12,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "P2-P1 A2": {
+          "mean_diff": 0.5833333333333334,
+          "ci95": [
+            0.3333333333333333,
+            0.8333333333333334
+          ],
+          "better": 7,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 0.015625
+        },
+        "P2 A2-B1": {
+          "mean_diff": 0.5833333333333334,
+          "ci95": [
+            0.3333333333333333,
+            0.8333333333333334
+          ],
+          "better": 7,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 0.015625
+        },
+        "P2 A2-A1": {
+          "mean_diff": 0.5833333333333334,
+          "ci95": [
+            0.3333333333333333,
+            0.8333333333333334
+          ],
+          "better": 7,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 0.015625
+        },
+        "P2 A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 12,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      }
+    }
+  },
+  "cases": {
+    "extension_ospf_01": {
+      "group": "ospf",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": true
+      }
+    },
+    "extension_ospf_02": {
+      "group": "ospf",
+      "detour": false,
+      "P1 B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      },
+      "P2 B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ],
+        "any_ip_ospf_cost": false
+      }
+    },
+    "extension_ospf_03": {
+      "group": "ospf",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": true
+      }
+    },
+    "extension_ospf_06": {
+      "group": "ospf",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": false
+      },
+      "P2 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [],
+        "any_ip_ospf_cost": true
+      }
+    },
+    "extension_path_regression_01": {
+      "group": "path_regression",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "extension_path_regression_05": {
+      "group": "path_regression",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "extension_path_regression_06": {
+      "group": "path_regression",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "extension_path_regression_07": {
+      "group": "path_regression",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "extension_static_03": {
+      "group": "static",
+      "detour": false,
+      "P1 B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P1 A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P1 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P2 B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P2 A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "extension_static_05": {
+      "group": "static",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "extension_static_06": {
+      "group": "static",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "extension_static_08": {
+      "group": "static",
+      "detour": true,
+      "P1 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P1 A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": []
+      },
+      "P2 A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "pass_rounds": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "cost": {
+    "P1 B1": {
+      "input_tokens_per_traj": 1877.0,
+      "output_tokens_per_traj": 518.3333333333334,
+      "elapsed_seconds_per_traj": 183.5219506859163,
+      "unmeasured_token_calls": 0
+    },
+    "P1 A1": {
+      "input_tokens_per_traj": 4549.333333333333,
+      "output_tokens_per_traj": 1090.5833333333333,
+      "elapsed_seconds_per_traj": 345.49174231077797,
+      "unmeasured_token_calls": 0
+    },
+    "P1 A2": {
+      "input_tokens_per_traj": 8250.25,
+      "output_tokens_per_traj": 1754.5833333333333,
+      "elapsed_seconds_per_traj": 601.0259080929175,
+      "unmeasured_token_calls": 0
+    },
+    "P2 B1": {
+      "input_tokens_per_traj": 2372.0,
+      "output_tokens_per_traj": 511.6666666666667,
+      "elapsed_seconds_per_traj": 188.04112090272227,
+      "unmeasured_token_calls": 0
+    },
+    "P2 A1": {
+      "input_tokens_per_traj": 5516.833333333333,
+      "output_tokens_per_traj": 1081.9166666666667,
+      "elapsed_seconds_per_traj": 352.83702325608334,
+      "unmeasured_token_calls": 0
+    },
+    "P2 A2": {
+      "input_tokens_per_traj": 9121.666666666666,
+      "output_tokens_per_traj": 1448.1944444444443,
+      "elapsed_seconds_per_traj": 604.2448639840551,
+      "unmeasured_token_calls": 0
+    }
+  }
+}

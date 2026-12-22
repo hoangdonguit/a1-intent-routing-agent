@@ -1,0 +1,2623 @@
+{
+  "version": "unified-public-bgp-v1",
+  "completed": 6,
+  "planned": 6,
+  "counts": {
+    "fail": 6
+  },
+  "calls_observed": 14,
+  "schema_valid": 14,
+  "materialized": 0,
+  "rendered_syntax": "unavailable; materialization rejected all outputs",
+  "full_verifier": "not reached",
+  "repair_successes": 0,
+  "stagnated_trajectories": 4,
+  "metrics_total": {
+    "input_tokens": 57352,
+    "output_tokens": 25386,
+    "api_total_seconds": 3345.401132292,
+    "api_load_seconds": 4.599938981999998,
+    "api_prompt_eval_seconds": 20.264649,
+    "api_eval_seconds": 3317.008884
+  },
+  "http_seconds_total": 3345.412777254998,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/session-1795573702801529228"
+  },
+  "inflight": null,
+  "primary_updated": false,
+  "cause": "Prefix strings used as policy references, not declared IDs; A2 feedback omitted PlanError.path",
+  "records": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--B1--0",
+      "round": 0,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "864aac593c353d3a0e99d1f56f07ba247fdaa68d22170cf06d4504ccf3fdd5f6",
+      "wire_hash": "a9e90ad7f4a168ffc48d2b5ae50a5407b59ad23b6da70efbd853c3f34c2793c0",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--B1--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 0,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "9900a7abc40b620b904be28b8b0978032cdcad6917c498836c200ef18e7b4742",
+      "wire_hash": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 1,
+      "messages_hash": "5883f8c30f23136a45b3ef97fe6649fecf84a728a33ef630ff99bf6799c98619",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "b96fc2c4a5d7402e94e097af33e89619f06cc4e1d6989c7564bac651a5d803c0",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-1/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 2,
+      "messages_hash": "aaa76d1396204708d75d44e7d15ddb224cc2cddd9a27c1616b99c669797b2697",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "0d04e7ad52a319805fd3390e964aba7c12b590d2ebb2440bbc50209629968630",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-2/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 0,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "a5f8ff8db76c2b6a166b8af61b75c731ac10f893c73aecb14ddf50948fd260b2",
+      "wire_hash": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 1,
+      "messages_hash": "a2475a53a2f3d6d4c98f6716b8683b1ad9692aaea5cfe068b02b558fd6b9826b",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "f5ce19e026803ba98608f5fe9938e8410e6ef33201a3b8496f110fa1d84e64bd",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-1/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 2,
+      "messages_hash": "b598be78010224f3223bf465ea01b0fccdaf1f99b0e1d0b9f0deb2428bde43a2",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "acf398d8438b309a5b312f8bff2b65001c98a6f4c44be5e508d907229c978f17",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer-R2-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer-R6-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer-R1-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer-R3-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer-R5-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer-R2-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer-R4-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer-R3-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer-R5-eth1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer-R4-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer-R6-eth1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer-R2-eth3",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer-R5-eth2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer-R1-eth2",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy-192-168-1-0-24",
+        "policy-192-168-2-0-24",
+        "policy-192-168-3-0-24"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-2/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--B1--0",
+      "round": 0,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "81010f1692cd4cbc5059751c59a2dbc75dc16f4a9faf5426588ab6be2593c19c",
+      "wire_hash": "ffaa03efc576c96163f42225f502cb1cad5089be79e0a391968a0ec55ad37bd1",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_1",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_1",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_2",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_2",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_2",
+          "observed": "192.168.1.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--B1--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 0,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "6d9e6a9678b52cb00d05ddc783317d40fa42cfbc4becac7b121e8c4f9c933afb",
+      "wire_hash": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 1,
+      "messages_hash": "b29f7a6a8dad031f0c9ca7ca02fb83690b0cf0c4fdc367b29cd3e01e3d479914",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "ca8ebba76c577b150d2a57016b20f763b7d530aa5b943b64bf807dee22416d49",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-1/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 2,
+      "messages_hash": "22f651353e8683583fe9f525de6599a74809400bc18c10e144cb4bcf42a36c5a",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "297d9e56915a2712b345183dba2b77fcd7498b17678a27ae63a22ebe5b9b0dad",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-2/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 0,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "7def92474136e0fa0a977d7d7544a818dc33e0b9703d3bebd87765efa1a248c3",
+      "wire_hash": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-0/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 1,
+      "messages_hash": "e54cc3dd652ec73a8dba09ebbae65881c551de325e4788125b8374c767ddb6a5",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "0f0606323a006952f0133ed6c87c8b06be012686b08075347984507ad8c44b9b",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-1/result.json"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 2,
+      "messages_hash": "e77048108a91b54459366266a625daaf648231339eaff0dcc0799014e773b4ec",
+      "options_hash": "7123af917c87261d40fd1075b425f0b84b44a87e000310660e2c2b22ea822228",
+      "raw_sha256": "338d843a9bacf12fcd8f3effde2b29ccb3357ca9ba2643acf1780a2b164ff0a8",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "raw_ir_schema_valid": true,
+      "materialization_valid": false,
+      "undefined_policy_references": [
+        {
+          "path": "$.devices.0.peers.0.import",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.0.export",
+          "device": "R1",
+          "peer": "peer_R2_1",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.import",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.0.peers.1.export",
+          "device": "R1",
+          "peer": "peer_R6_2",
+          "observed": "192.168.1.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.import",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.0.export",
+          "device": "R2",
+          "peer": "peer_R1_3",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.import",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.1.export",
+          "device": "R2",
+          "peer": "peer_R3_4",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.import",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.1.peers.2.export",
+          "device": "R2",
+          "peer": "peer_R5_5",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.import",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.0.export",
+          "device": "R3",
+          "peer": "peer_R2_6",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.import",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.2.peers.1.export",
+          "device": "R3",
+          "peer": "peer_R4_7",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.import",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.0.export",
+          "device": "R4",
+          "peer": "peer_R3_8",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.import",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.3.peers.1.export",
+          "device": "R4",
+          "peer": "peer_R5_9",
+          "observed": "192.168.2.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.import",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.0.export",
+          "device": "R5",
+          "peer": "peer_R4_10",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.import",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.1.export",
+          "device": "R5",
+          "peer": "peer_R6_11",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.import",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.4.peers.2.export",
+          "device": "R5",
+          "peer": "peer_R2_12",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.import",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.0.export",
+          "device": "R6",
+          "peer": "peer_R5_13",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.import",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        },
+        {
+          "path": "$.devices.5.peers.1.export",
+          "device": "R6",
+          "peer": "peer_R1_14",
+          "observed": "192.168.3.0/24"
+        }
+      ],
+      "declared_policy_ids": [
+        "policy_h1_h3"
+      ],
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-2/result.json"
+    }
+  ]
+}

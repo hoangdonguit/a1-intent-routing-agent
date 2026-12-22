@@ -106,3 +106,24 @@ riêng. Mỗi routing property gồm router, protocol static/ospf, prefix subnet
 topology và next_hop kề trực tiếp; OSPF có area 0.0.0.0. Đây là hợp đồng RIB/area
 cho evaluator sau này, không phải kiểm chứng route tồn tại hoặc adjacency FULL.
 Chưa có model payload builder. Không serialize oracle/solution vào payload tương lai.
+
+## Pilot verification: syntax + lab
+
+`verifiers.py` hiện thực hai tool bằng subprocess Docker/FRR thật, `verify_dev.py`
+điều phối syntax gate → reset sạch → apply → hội tụ → oracle traffic/RIB.
+Report JSON có checks và errors với device/property/expected/observed/evidence;
+không thay RunRecord của thí nghiệm LLM. Scope/status/ECMP và lệnh integration
+được mô tả tại [giai đoạn kiểm chứng](phases/03-verification.md). Batfish và
+model orchestrator chưa có. Các đoạn schema gốc phía trên mô tả foundation;
+không dùng chúng để suy verifier từng được triển khai ở mốc đó.
+
+## Hiện thực mở rộng — 2026-11-10
+
+Sơ đồ README và docs/reproducibility/ mô tả kiến trúc hiện tại. one_pass.py đọc
+prompt versioned trong prompts/, agent.py giữ quỹ đạo độc lập 0..5, evaluation.py
+lọc phản hồi A1/A2 và kết hợp property-level reports, batfish.py xây snapshot
+FRR/hosts/physical links, synet.py chỉ chuyển public facts/solver tuples.
+Model builder không nhận oracle/reference; evaluator đọc oracle sau generation.
+Benchmark v2 ở data/benchmark; legacy data/dev được giữ để tái lập pilot cũ.
+RunRecord foundation chưa đại diện mọi artifact mới: runner lưu JSON manifest,
+round record và summary; thiếu field API giữ null/unavailable, không giả token.

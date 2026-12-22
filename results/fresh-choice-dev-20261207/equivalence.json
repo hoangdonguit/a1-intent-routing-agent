@@ -1,0 +1,20 @@
+{
+  "status": "exact_roundtrip_verified",
+  "version": "bgp-fresh-host-source-v1",
+  "scope": "verifier-only replay, not fresh generation or new model score",
+  "checkpoint": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-model-full-lab-20261207-01/accepted-parent.json",
+  "checkpoint_sha256": "92d8b49937bee385b14deb1513da9ab803276f131114072a1013292b282ac608",
+  "ir_sha256": "26e804f73a5fd3cad969e26fccf2db7bcf226402e41d4bacca881a09b19c3784",
+  "configs_byte_equal": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true
+  },
+  "historical_evidence_files_verified": 141,
+  "calls_started": 0,
+  "lab_deploys": 0,
+  "limitations": "Equivalence for this accepted IR only; not calibration of every new output."
+}

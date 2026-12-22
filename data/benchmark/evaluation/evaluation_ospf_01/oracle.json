@@ -1,0 +1,74 @@
+{
+  "case_id": "evaluation_ospf_01",
+  "checks": [
+    {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H3",
+        "interface": "eth0",
+        "ip": "192.168.3.10"
+      },
+      "reachability": true,
+      "required_path": [
+        "H2",
+        "R2",
+        "R3",
+        "H3"
+      ],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    }
+  ],
+  "regression_checks": [],
+  "routing_checks": [
+    {
+      "node": "R2",
+      "protocol": "ospf",
+      "prefix": "192.168.3.0/24",
+      "next_hop": "10.0.23.2",
+      "area": "0.0.0.0"
+    }
+  ],
+  "prefix_checks": [
+    {
+      "node": "R1",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "ospf"
+    },
+    {
+      "node": "R1",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "ospf"
+    },
+    {
+      "node": "R2",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "ospf"
+    },
+    {
+      "node": "R2",
+      "prefix": "192.168.3.0/24",
+      "present": true,
+      "protocol": "ospf"
+    },
+    {
+      "node": "R3",
+      "prefix": "192.168.1.0/24",
+      "present": true,
+      "protocol": "ospf"
+    },
+    {
+      "node": "R3",
+      "prefix": "192.168.2.0/24",
+      "present": true,
+      "protocol": "ospf"
+    }
+  ]
+}

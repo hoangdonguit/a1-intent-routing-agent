@@ -1,0 +1,209 @@
+{
+  "run": "runs/fresh-choice-ext_holdout_p1-20261221-02",
+  "seed": 539,
+  "samples": 10000,
+  "unit": "case (pass fraction over repeats)",
+  "groups": {
+    "ospf": {
+      "cases": 4,
+      "trajectories": {
+        "B1": 12,
+        "A1": 12,
+        "A2": 12
+      },
+      "environment_errors": {
+        "B1": 0,
+        "A1": 0,
+        "A2": 0
+      },
+      "pass_rate": {
+        "B1": 0.25,
+        "A1": 0.25,
+        "A2": 0.25
+      },
+      "pairs": {
+        "A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      },
+      "repair_success_among_B1_fail_cases": {
+        "A1": {
+          "cases": 3,
+          "mean_pass": 0.0
+        },
+        "A2": {
+          "cases": 3,
+          "mean_pass": 0.0
+        }
+      },
+      "repaired_pass_trajectories": {
+        "A1": 0,
+        "A2": 0
+      }
+    },
+    "path_regression": {
+      "cases": 4,
+      "trajectories": {
+        "B1": 12,
+        "A1": 12,
+        "A2": 12
+      },
+      "environment_errors": {
+        "B1": 0,
+        "A1": 0,
+        "A2": 0
+      },
+      "pass_rate": {
+        "B1": 0.0,
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "pairs": {
+        "A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      },
+      "repair_success_among_B1_fail_cases": {
+        "A1": {
+          "cases": 4,
+          "mean_pass": 0.0
+        },
+        "A2": {
+          "cases": 4,
+          "mean_pass": 0.0
+        }
+      },
+      "repaired_pass_trajectories": {
+        "A1": 0,
+        "A2": 0
+      }
+    },
+    "static": {
+      "cases": 4,
+      "trajectories": {
+        "B1": 12,
+        "A1": 12,
+        "A2": 12
+      },
+      "environment_errors": {
+        "B1": 0,
+        "A1": 0,
+        "A2": 0
+      },
+      "pass_rate": {
+        "B1": 0.25,
+        "A1": 0.25,
+        "A2": 0.25
+      },
+      "pairs": {
+        "A1-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-B1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        },
+        "A2-A1": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 1.0
+        }
+      },
+      "repair_success_among_B1_fail_cases": {
+        "A1": {
+          "cases": 3,
+          "mean_pass": 0.0
+        },
+        "A2": {
+          "cases": 3,
+          "mean_pass": 0.0
+        }
+      },
+      "repaired_pass_trajectories": {
+        "A1": 0,
+        "A2": 0
+      }
+    }
+  }
+}

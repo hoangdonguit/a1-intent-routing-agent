@@ -1,0 +1,37 @@
+{
+  "task": "BGP02 local7B repair remains unresolved; model adds existing origins instead of correcting policy cut",
+  "closed_checks": [
+    "BGP01v3 full native+BF pass",
+    "4native projection controls passed",
+    "all new payloads fit12288 with3072outputreserve",
+    "mapped OUTprobe14peers/28routes DENY confirmed"
+  ],
+  "minimal_reproducer": {
+    "source_ir": "runs/bgp02-grouped-feedback-20261124-01/dev_ebgp_prefix_02/ir.json",
+    "payload": "runs/bgp02-rejected-transaction-20261124-01/dev_ebgp_prefix_02/payload.json",
+    "raw_response": "runs/bgp02-rejected-transaction-20261124-01/dev_ebgp_prefix_02/raw-response.json",
+    "wire": "runs/bgp02-rejected-transaction-20261124-01/dev_ebgp_prefix_02/wire.json",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "options": {
+      "num_ctx": 12288,
+      "num_predict": 3072,
+      "temperature": 0,
+      "seed": 539,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repeat_penalty": 1.0
+    }
+  },
+  "expected": "valid model-selected transaction preserving public H1/H3 traffic and forbidding H2 export; full verification required",
+  "observed": [
+    "v4all14outbound bindings deny testedH1/H3 prefixes",
+    "v5andv6 duplicate additions rejected before materialization"
+  ],
+  "preserve": [
+    "no oracle/reference in payload",
+    "no automatic add→remove conversion",
+    "no settings changes or hidden retry",
+    "no historical score replacement"
+  ]
+}

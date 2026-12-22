@@ -1,0 +1,104 @@
+{
+  "version": "bgp-inline-native-review-v1",
+  "primary_updated": false,
+  "lab_tools": {
+    "syntax_checker": "pass",
+    "protocol_scope": "pass",
+    "lab_ping_tester": "fail",
+    "batfish_verifier": "environment_error",
+    "bgp_export_tester": "pass"
+  },
+  "established_directed_sessions": 14,
+  "stable_kernel_fib": true,
+  "protocol_ready": false,
+  "native_failed_properties": [
+    "convergence",
+    "prefix:192.168.3.0/24",
+    "prefix:192.168.3.0/24",
+    "prefix:192.168.3.0/24",
+    "prefix:192.168.3.0/24",
+    "prefix:192.168.3.0/24"
+  ],
+  "retained_disagreement_ids": [
+    "R2:prefix:192.168.2.0/24",
+    "traffic:0:reachability"
+  ],
+  "export_scope": "not applicable: deny_export_hosts empty for BGP01; no sender-advertisement success claim",
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/bgp-inline-full-lab-20261122-01/session-1795339746326216576"
+  },
+  "native_repair": {
+    "new_calls": 1,
+    "exact_parent_equal": true,
+    "network_decisions_changed": false,
+    "metrics": {
+      "input_tokens": 4209,
+      "output_tokens": 1630,
+      "api_total_seconds": 240.413734257,
+      "api_load_seconds": 4.56276059,
+      "api_prompt_eval_seconds": 7.517287,
+      "api_eval_seconds": 228.318727
+    },
+    "full_verified_pass": false
+  },
+  "manual_offline_causal_controls": [
+    {
+      "label": "import_only",
+      "syntax": "pass",
+      "batfish": "environment_error",
+      "failed_properties": [
+        "bgp_origination_coverage",
+        "prefix:192.168.2.0/24",
+        "traffic:0:reachability",
+        "traffic:0:path"
+      ],
+      "model_output": false,
+      "new_model_calls": 0,
+      "full_verified_pass": false,
+      "lab_status": "not_run"
+    },
+    {
+      "label": "coverage_adaptation_only",
+      "syntax": "pass",
+      "batfish": "fail",
+      "failed_properties": [
+        "prefix:192.168.3.0/24",
+        "prefix:192.168.3.0/24",
+        "prefix:192.168.3.0/24",
+        "prefix:192.168.3.0/24",
+        "prefix:192.168.3.0/24"
+      ],
+      "model_output": false,
+      "new_model_calls": 0,
+      "full_verified_pass": false,
+      "lab_status": "not_run"
+    },
+    {
+      "label": "both",
+      "syntax": "pass",
+      "batfish": "pass",
+      "failed_properties": [],
+      "model_output": false,
+      "new_model_calls": 0,
+      "full_verified_pass": false,
+      "lab_status": "not_run"
+    }
+  ],
+  "manual_controls_are_model_outputs": false,
+  "new_lab_evaluations_after_user_replay": 0,
+  "unit_contract_tests_passed": 151,
+  "artifact_hashes": {
+    "runs/bgp-inline-full-lab-20261122-01/state.json": "b3c721f8cb219a58c918cb4fba48a0186436cedb9ea8466e745fb7744e6f2dd0",
+    "runs/bgp-inline-full-lab-20261122-01/session-1795339746326216576/A2/result.json": "7e94b85b58409c50688691d0b58a6636b438021574f6ea2cd1b2f85a1f5cf390",
+    "runs/bgp-native-import-repair-20261122-01/request.json": "c1380b74810ad4dd348c5109004e2a040c665a92d29a12bf2d36622ef7c0e665",
+    "runs/bgp-native-import-repair-20261122-01/raw-response.json": "c0151dbc51911b5fe6f3e9fd9ad883b6b1112d02b8764a46003b14c6586a380c",
+    "runs/bgp-native-import-repair-20261122-01/actions.json": "31a3d1f030dea31c8dafa1e47323b5b84b8746dc5ee0e8573afc54e28d08ee88",
+    "runs/bgp-native-import-repair-20261122-01/summary.json": "900a5085f5db87aeea2b6f5849e834ee7b565a2194a55880cb4812a77a61b39a",
+    "runs/bgp-native-import-repair-20261122-01/feedback.json": "476a1219dcf19cdb095b4b73c41158e29491129a9e010a4774eb94502361f07d",
+    "runs/bgp-import-causal-controls-20261122-01/summary.json": "fd9c92350e0edec375fe4b2ae5d25638dd3c464f745eb522f8b558d0415400db",
+    "runs/bgp-import-causal-controls-20261122-01/import_only/batfish.json": "2f3191ab3d7198621b020c963a5d4067ddeda31e4b09a884cc933abb5af68591",
+    "runs/bgp-import-causal-controls-20261122-01/coverage_adaptation_only/batfish.json": "ca1683b798f2521c27df3e928e3ea814eb0ac480b00ad78aef3a87234ab36593",
+    "runs/bgp-import-causal-controls-20261122-01/both/batfish.json": "4f3364be64ad96253859678649210f1fda4cce9f4bc10e589e05583b5194d526"
+  }
+}

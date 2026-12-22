@@ -1,0 +1,178 @@
+{
+  "adapter_version": "frr-cumulus-default-policy-v3",
+  "scope": "fresh Batfish plus exact-config independent lab evidence from v2; no model or new lab",
+  "parent_plan_sha256": "73c4ae8ac98418f248ec72fda584b5d5c7221e9e8c84a4ce059d0fe72424e630",
+  "current_adapter_sha256": "613247b32321bbc31c73d5de2c348c852e8825427237f1f4cb74eee37a73d152",
+  "records": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "reference",
+      "expected": "pass",
+      "before_status": "pass",
+      "status": "pass",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/reference/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "missing_import",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 17,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_import/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "missing_export",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 17,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_export/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "missing_both",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 17,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_both/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "wrong_remote_as",
+      "expected": "fail",
+      "before_status": "fail",
+      "status": "fail",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/wrong_remote_as/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "variant": "prefix_fault",
+      "expected": "fail",
+      "before_status": "fail",
+      "status": "fail",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/prefix_fault/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "reference",
+      "expected": "pass",
+      "before_status": "pass",
+      "status": "pass",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/reference/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "missing_import",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 12,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_import/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "missing_export",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 17,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_export/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "missing_both",
+      "expected": "fail",
+      "before_status": "environment_error",
+      "status": "fail",
+      "disagreements_before": 17,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_both/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "wrong_remote_as",
+      "expected": "fail",
+      "before_status": "fail",
+      "status": "fail",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/wrong_remote_as/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "variant": "prefix_fault",
+      "expected": "fail",
+      "before_status": "fail",
+      "status": "fail",
+      "disagreements_before": 0,
+      "disagreements_after": 0,
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/prefix_fault/result.json"
+    }
+  ],
+  "calibrated": true,
+  "canonicalized_from": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-parity-v3/summary.json",
+  "lab_control_count": 12,
+  "new_lab_rerun_during_v3": false,
+  "restore": [
+    {
+      "script": "six_lab.py",
+      "exit_code": 0,
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-lab-v2/restore/six_lab.py/0001-command.json"
+    },
+    {
+      "script": "lab.py",
+      "exit_code": 0,
+      "evidence": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/ebgp-lab-v2/restore/lab.py/0001-command.json"
+    }
+  ],
+  "coverage_limits": [
+    "direct IPv4 unicast, numeric peer ASN, FRR traditional defaults",
+    "peer-group/VRF/alternate defaults or filters unsupported",
+    "snapshot-only projection; candidates unchanged"
+  ],
+  "canonical_prefix_ids_verified": true,
+  "source_sha256": {
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/summary.json": "8c215609f04bbbb4989b08bed5e3b087792e7469b6ff67e1a58f32887888f925",
+    "runs/acceptance-20261114/ebgp-lab-v2/summary.json": "ab873dfb14ef64f6ddd43770efb6fbe93606fb343b09aa69447066f4675444dd",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/reference/result.json": "7a4879c080dde0448d804a938d44d79dce5dfbebad6189985351f799e7d864ee",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_import/result.json": "085e00d272ab768dd3a2735d1062db8b1cd38e3d725bae9793b8d60982e4f931",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_export/result.json": "67993085cbb013d832a6e81852eeb00bb8778fe7de519577fdc2066e84590021",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/missing_both/result.json": "cd3dadf9e1ef3ff2e456a03c26421617f481f1333d50b76b87f13b986c3635a4",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/wrong_remote_as/result.json": "57f0ae9dd71cc46a88991cb4ea6afcc695ce63dda8160bbcfe765e168abc7554",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_01/prefix_fault/result.json": "e15db8d6372e997f0bdc44172a85c4e72c004d4205cf25fa5b17395d743e16d4",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/reference/result.json": "0adb8aefc07f0c4104b10f70f7fac350fa49d75cf5667def8f7202fdbe27b0a3",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_import/result.json": "df338090cb3f4f5d7402bd9c2af9416dea9894e4648d8e2b7847da936ad1e5b4",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_export/result.json": "d90737bae4fe42feebf840e6eab679c73f5c1384b07616b2a2f142e220e404b4",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/missing_both/result.json": "f4e6022b7b63e13d39b93c44acacce5ff7e006251788dad5290f4c5715b65170",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/wrong_remote_as/result.json": "48289cdc768a01cf20f03e76ef3621c5810ea50d7711ce9a9597861500c64091",
+    "runs/acceptance-20261114/ebgp-parity-v3-canonical/dev_ebgp_prefix_02/prefix_fault/result.json": "996f763f8d944f23cbf8e7fdc4a127d40cc928d6f109604c86fe16e1a92f8cd2"
+  }
+}

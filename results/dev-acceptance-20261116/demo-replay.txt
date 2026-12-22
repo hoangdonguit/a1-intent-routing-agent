@@ -1,0 +1,11 @@
+SAVED EVIDENCE REPLAY — no new generation; not a live self-repair demonstration
+dev_static_01 A2 repeat 0 terminal pass
+round 0 status fail metrics {'input_tokens': 1107, 'output_tokens': 464, 'api_total_seconds': 25.194869674, 'api_load_seconds': 0.000552369, 'api_prompt_eval_seconds': 0.070248, 'api_eval_seconds': 25.117639}
+record: /home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-0/record.json
+error: lab_ping_tester H1 intent.reachability
+error: lab_ping_tester H1 intent.path
+error: lab_ping_tester H2 intent.reachability
+round 1 status pass metrics {'input_tokens': 2657, 'output_tokens': 463, 'api_total_seconds': 34.144948035, 'api_load_seconds': 0.000597429, 'api_prompt_eval_seconds': 1.859623, 'api_eval_seconds': 32.274461}
+record: /home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/acceptance-20261114/dev-agents-v3/dev_static_01-A2-0/round-1/record.json
+feedback: {'policy': 'initial_plus_latest', 'errors_available': 8, 'errors_sent': 8, 'observed_char_limit': 1200, 'evidence_per_error': 1}
+observed fail-to-pass: True

@@ -1,0 +1,31 @@
+{
+  "primary_results_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+  "counts": {
+    "parser_slash32_next_hop": 3,
+    "parser_no_deterministic_med": 3,
+    "tool_disagreement": 3,
+    "connection_refused": 76
+  },
+  "supplement_actions": {
+    "candidate_regrade_diagnostic_then_full_trajectory_only_if_explicitly_authorized": 49,
+    "candidate_regrade_only_complete_B0_or_B1": 36
+  },
+  "by_cause_method": {
+    "parser_slash32_next_hop": {
+      "A2": 3
+    },
+    "parser_no_deterministic_med": {
+      "A2": 3
+    },
+    "tool_disagreement": {
+      "A2": 3
+    },
+    "connection_refused": {
+      "A2": 22,
+      "B0": 18,
+      "B1": 18,
+      "A1": 18
+    }
+  },
+  "missing_future_repairs": 228
+}

@@ -1,0 +1,146 @@
+{
+  "run": "runs/dev-acceptance-v2-03",
+  "scope": "dev verifier controls only; pilot results pending",
+  "source_snapshot": "runs/implementation-audit/v2-03-source",
+  "workflow_manifest_sha256": "2cd982cc5eac01f33a88a9acf1f66330360c8754f3a6f217f811f2e414ed9748",
+  "references": [
+    {
+      "case_id": "dev_static_01",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_static_02",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_ospf_01",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_ospf_02",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "status": "pass"
+    },
+    {
+      "case_id": "dev_path_regression_02",
+      "status": "pass"
+    }
+  ],
+  "faults": [
+    {
+      "case_id": "dev_static_01",
+      "target": {
+        "property": "traffic:0:reachability",
+        "device": null,
+        "fault": "remove required static route"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_static_01/result.json"
+    },
+    {
+      "case_id": "dev_static_02",
+      "target": {
+        "property": "traffic:0:reachability",
+        "device": null,
+        "fault": "remove required static route"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_static_02/result.json"
+    },
+    {
+      "case_id": "dev_ospf_01",
+      "target": {
+        "property": "ospf_interface:eth1",
+        "device": "R1",
+        "fault": "violate explicit operator fixed OSPF cost"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_ospf_01/result.json"
+    },
+    {
+      "case_id": "dev_ospf_02",
+      "target": {
+        "property": "ospf_interface:eth2",
+        "device": "R1",
+        "fault": "make required router adjacency interface passive"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_ospf_02/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "target": {
+        "property": "prefix:192.168.2.0/24",
+        "device": null,
+        "fault": "missing required BGP LAN announcement"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_ebgp_prefix_01/result.json"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "target": {
+        "property": "prefix:192.168.2.0/24",
+        "device": null,
+        "fault": "remove denied-prefix export filter"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_ebgp_prefix_02/result.json"
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "target": {
+        "property": "traffic:2:reachability",
+        "device": null,
+        "fault": "remove required static route"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_path_regression_01/result.json"
+    },
+    {
+      "case_id": "dev_path_regression_02",
+      "target": {
+        "property": "traffic:2:reachability",
+        "device": null,
+        "fault": "remove required static route"
+      },
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-acceptance-v2-03/faults/dev_path_regression_02/result.json"
+    }
+  ],
+  "all_targeted_faults_detected": true,
+  "coverage": [
+    "syntax",
+    "batfish",
+    "lab"
+  ],
+  "disagreements": [],
+  "audit_integration": {
+    "passed": 2,
+    "log": "runs/implementation-audit/v2-03-controls-audit.log"
+  },
+  "historical_disagreements_retained": [
+    "runs/dev-acceptance-v2-01",
+    "runs/dev-acceptance-v2-02"
+  ],
+  "limit": "one targeted fault per dev case; does not establish every possible fault or ECMP/all_paths"
+}

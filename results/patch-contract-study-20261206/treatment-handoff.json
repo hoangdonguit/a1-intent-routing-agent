@@ -1,0 +1,68 @@
+{
+  "scope": "negative treatment branch only;control already full pass;do not rerun campaign",
+  "payload": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/payload.json",
+  "patch": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/patch.json",
+  "parent_ir": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/parent-ir.json",
+  "candidate_ir": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/candidate-ir.json",
+  "opposing_evidence": {
+    "sender_leak_before": {
+      "key": "91b18fdd46a369daa78d48930daae7879cc5d982fdc0607305ceee3cdff229e6",
+      "tool": "bgp_export_tester",
+      "device": "R4",
+      "property": "advertised:10.6.3.1:192.168.2.0/24",
+      "property_id": "R4:advertised:10.6.3.1:192.168.2.0/24",
+      "expected": false,
+      "observed": {
+        "advertised": true,
+        "total": 3
+      },
+      "status": "fail",
+      "evidence": [
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/export/0024-command.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/export/0023-command.json"
+      ],
+      "quality": "verified"
+    },
+    "positive_flow_to_keep": {
+      "key": "e63e893f626ec319b4b58dcc6b78f18b8b1134ffa4abbee8ddcef8f612193655",
+      "tool": "lab_ping_tester",
+      "device": "H1",
+      "property": "intent.reachability",
+      "expected": true,
+      "observed": {
+        "directed_delivery": true,
+        "received_probes": 2,
+        "round_trip_ping": {
+          "sent": 2,
+          "received": 2,
+          "reachable": true
+        }
+      },
+      "evidence": [
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/0079-command.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-paths-0.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R1.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R2.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R3.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R4.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R5.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/R6.json",
+        "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/lab/packet-captures/flow-0/H3.json"
+      ],
+      "status": "pass",
+      "property_id": "traffic:0:reachability",
+      "quality": "verified"
+    }
+  },
+  "after_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/evaluation/result.json",
+  "versions": {
+    "codec": "bgp-inline-policy-actions-v2-atomic",
+    "acceptor": "bgp-patch-admission-prepost-v1",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+  },
+  "observed_wrong_choice": "Model put permit for banned H2 and default deny at R4 exports;sender leak persisted, no verified target progress. Second proposal reproduced same candidate.",
+  "hypothesis_not_proven": "Boolean expected=false/observed.advertised=true may be less actionable than current mapped-policy expected=DENY/observed=PERMIT;single sample cannot establish cause.",
+  "minimal_offline_replay": "runs/batfish-venv/bin/python ops/patch_contract_study.py replay-record --record /home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/patch-contract-study-20261206-08/trials/treatment/0/decision.json",
+  "question_for_claude": "How should the counterexample express desired advertisement polarity versus observed packet/policy behavior so a patch does not copy the violating observation? Suggest a scoped representation without changing oracle/grader or leaking reference configs."
+}

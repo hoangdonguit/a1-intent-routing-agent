@@ -1,0 +1,19 @@
+{
+  "trials": 76,
+  "by_method": {
+    "A2": 22,
+    "B0": 18,
+    "B1": 18,
+    "A1": 18
+  },
+  "missing_artifact_trials": 0,
+  "missing_future_repairs": 195,
+  "known_sensitivity": {
+    "evaluation_ebgp_prefix_04-A2-2": "environment_error",
+    "evaluation_path_regression_01-B0-0": "pass",
+    "evaluation_path_regression_04-A2-0": "fail",
+    "evaluation_path_regression_06-B1-2": "fail"
+  },
+  "nine_errors_reviewed": 9,
+  "grading_changes": []
+}

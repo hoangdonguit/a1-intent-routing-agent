@@ -41,18 +41,46 @@ Khi có mâu thuẫn, ghi rõ bằng chứng thay vì âm thầm đổi yêu c�
 
 ## Quy tắc triển khai
 
-- Tôn trọng task buổi hiện tại. Python đơn giản, ít dependency; chưa cần UI,
+- Tôn trọng phạm vi công việc người dùng giao. Python đơn giản, ít dependency; chưa cần UI,
   database, Kubernetes, multi-agent framework hay fine-tuning.
 - Kiểm tra máy thật bằng lệnh đọc có timeout. Phần cứng trong proposal chỉ là
-  khai báo, chưa được xác minh trong phiên này.
-- Chưa có ủy quyền cài hệ thống/chạy lab trong session-01: không sudo, thay Docker,
-  NVIDIA driver, firewall, network namespace/route host; không tải model/image lớn,
-  gọi API trả phí hay chỉnh global Codex config. Không sửa ngoài repo.
+  khai báo; đối chiếu bằng chứng có ngày ghi nhận trong docs/environment.md.
+  Quan sát quá khứ không xác nhận trạng thái môi trường hiện tại.
+- Giới hạn của giai đoạn foundation đã hoàn thành: không cài công cụ/hệ thống,
+  dùng sudo, thay Docker/NVIDIA driver/firewall/network namespace/route host,
+  tải model/image lớn, gọi API trả phí hoặc chỉnh global Codex config; phạm vi
+  chỉnh sửa khi đó chỉ trong repo. Đây là giới hạn của foundation, không áp dụng
+  mặc định cho các giai đoạn sau. Giai đoạn sau thực hiện theo phạm vi người dùng
+  giao và quyền thực thi hiện hành; chỉ dẫn foundation cũ không chặn công việc
+  đã được người dùng giao.
 - Bước cần quyền hoặc thiếu dependency: ghi blocker cụ thể, tiếp tục phần offline
   độc lập. Chỉ hỏi khi câu trả lời thực sự chặn công việc được giao.
-- Không tự tạo commit/push. Cuối buổi cập nhật README, tests và handoff thực tế.
+- Không tự tạo commit/push. Khi hoàn thành phạm vi được giao, cập nhật README, tests phù hợp
+  và docs/progress.md theo kết quả thực tế.
   Giữ các chỉnh sửa sẵn có của người dùng. Không reset/clean hoặc force push.
 - Không đưa references, secrets, models, raw runs vào Git. Commit benchmark, oracle,
   reference configs và fixtures nhỏ. Results tổng hợp nhỏ có thể theo dõi trong Git.
 - Phân biệt rõ unit/contract test, smoke test có fixture, và kiểm chứng lab thật.
   Không tuyên bố baseline/agent đã hoạt động nếu mới có schema/fixture.
+
+## Quy ước tài liệu
+
+- Dùng văn phong kỹ thuật, tổ chức theo chức năng/giai đoạn, trạng thái hiện tại
+  và bước tiếp theo; không gắn kế hoạch với thời điểm sinh hoạt.
+- Không đặt timebox hoặc quy định dừng theo thời điểm cho giai đoạn triển khai.
+  Giữ timeout kỹ thuật của từng lệnh/tool và điều kiện kết thúc theo phạm vi.
+- Giữ ngày ghi nhận, bằng chứng và kết quả thực tế; không suy trạng thái môi
+  trường hiện tại từ quan sát quá khứ. Không sửa nội dung gốc trong references/.
+
+## Thiết kế cập nhật theo đặc tả người dùng — 2026-11-10
+
+- Bốn phương pháp: B0 SyNET gốc không LLM, B1 Qwen one-pass, A1 PASS/FAIL,
+  A2 structured errors. B0 không được thay bằng template/reference solver tự viết.
+- Proposal SyNET đúng đã tìm thấy trong thư mục docs cấp trên, được sao chép byte-exact
+  vào references/Group12_Proposal_SyNET_Baseline.docx; hash/đối chiếu tại results/proposal-source.json.
+- Structured synthesis và Vietnamese end-to-end là hai input mode riêng.
+- Prompt giao việc local tại docs/prompts bị ignore đúng đường dẫn. Prompt thực
+  nghiệm tại prompts/ phải version hóa và lưu hash; không ignore mọi prompts/.
+- Benchmark đầy đủ ở data/benchmark; ba ca data/dev là compatibility pilot cũ.
+  Chỉ VERIFIED phần có evidence tool thật; không chạy LLM evaluation khi chưa
+  hoàn tất readiness. Xem docs/reproducibility/experiments.md.

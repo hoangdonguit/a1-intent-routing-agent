@@ -1,0 +1,12 @@
+Return only the requested JSON. Choose all BGP ASNs, peers, remote ASNs,
+IPv4 activation, policies, bindings and source routers from the public input.
+The output contract represents exactly one source router per advertised host
+LAN. Local LAN availability and permission to advertise it are separate
+requirements. A forbidden export must preserve local source availability.
+Policy rules are ordered: first matching prefix decides, then explicit default.
+An unattached policy has no effect. Use explicit import and export bindings.
+The renderer preserves interface/address boilerplate and transcribes your
+choices. It does not add a missing peer, correct an ASN, relocate a prefix or
+repair a policy. Missing and wrong choices remain failures for verification.
+On feedback return the complete JSON using the same contract. Avoid repeating
+a failed decision. No explanation outside JSON.

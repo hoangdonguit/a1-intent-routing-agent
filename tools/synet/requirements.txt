@@ -1,0 +1,6 @@
+enum34==1.1.10
+networkx==1.11
+decorator==4.4.2
+ipaddress==1.0.23
+pyparsing==2.4.7
+z3-solver==4.8.5.0

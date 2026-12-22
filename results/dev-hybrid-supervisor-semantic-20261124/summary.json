@@ -1,0 +1,20 @@
+{
+  "version": "reviewed-stop-supervisor-v5",
+  "completed": 48,
+  "planned": 72,
+  "pass": 15,
+  "fail": 9,
+  "environment_error": 24,
+  "cause": "BGP02 A2 differs only by policy/rule identifiers; same reviewed semantic digest but different rendered byte hash",
+  "semantic_digest": "e4f61ac827462124d8bda3ef165c9acc21e3230022629fc5a60f23cefffd5cdd",
+  "gate": "same reviewed IR semantics AND exact equality of saved FRR to pinned renderer(public base, saved IR), plus prior five tool and coverage guards",
+  "checks": {
+    "tests": 7,
+    "passed": 7,
+    "frozen_sources": "unchanged"
+  },
+  "verdicts_changed": false,
+  "new_generation_calls": 0,
+  "source_sha256": "d0a91825b630ab2fc73477b527d32741fa8390d443c334980eb028874509a093",
+  "next": "bash ops/continue_dev_hybrid.sh"
+}

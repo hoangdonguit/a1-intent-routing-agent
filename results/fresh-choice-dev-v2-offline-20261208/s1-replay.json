@@ -1,0 +1,1093 @@
+{
+  "version": "fresh-choice-v2-s1-replay-v1",
+  "scope": "verifier-only replay of saved v1 outputs; zero model calls, zero lab deploys; not a v2 result",
+  "closed_campaign_hashes": {
+    "before": {
+      "manifest.json": "54b88b838a50d9cf2a7362993d3ccb5694006d236d69f21fe611ae444c4f72df",
+      "manifest.sha256": "25264373a687f294bc3f9b18e58386cfa12302957758a7ba71bc36b19a0586fa",
+      "summary.json": "3bb99b2c83b6c656530da06781be3512a5884fbdecd80f390bd6897b01aff301",
+      "state.json": "53275c9f5faa7825d7a31d0b767b65ad6efa2b06c4a665148688e2190f64942a",
+      "freeze.json": "c06e9e28889f4de3e836a5882d351b7ea1d38969f0532b10d9c5d32f07c11f9d"
+    },
+    "after": {
+      "manifest.json": "54b88b838a50d9cf2a7362993d3ccb5694006d236d69f21fe611ae444c4f72df",
+      "manifest.sha256": "25264373a687f294bc3f9b18e58386cfa12302957758a7ba71bc36b19a0586fa",
+      "summary.json": "3bb99b2c83b6c656530da06781be3512a5884fbdecd80f390bd6897b01aff301",
+      "state.json": "53275c9f5faa7825d7a31d0b767b65ad6efa2b06c4a665148688e2190f64942a",
+      "freeze.json": "c06e9e28889f4de3e836a5882d351b7ea1d38969f0532b10d9c5d32f07c11f9d"
+    },
+    "unchanged": true
+  },
+  "ebgp_codec_replay": {
+    "replayed": 77,
+    "still_rejected_same_error": 77,
+    "mismatches": [],
+    "by_error": {
+      "Undefined policy ID": 77
+    },
+    "undefined_values": {
+      "H4-Policy": 39,
+      "H5-Policy": 39,
+      "H6-Policy": 39,
+      "all": 38
+    },
+    "entries": [
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--0",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--1",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A1--2",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--0",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--1",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--A2--2",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--B1--0",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--B1--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_01--B1--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "H4-Policy",
+          "H5-Policy",
+          "H6-Policy"
+        ],
+        "undefined_binding_count": 11
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--0",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--1",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A1--2",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--0",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--1",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 1,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 2,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 3,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 4,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--A2--2",
+        "round": 5,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--B1--1",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      },
+      {
+        "trajectory": "dev_ebgp_prefix_02--B1--2",
+        "round": 0,
+        "recorded_error": "Undefined policy ID",
+        "raw_sha256_matches_record": true,
+        "replayed": "rejected",
+        "replayed_error": "Undefined policy ID",
+        "undefined_binding_values": [
+          "all"
+        ],
+        "undefined_binding_count": 19
+      }
+    ]
+  },
+  "guard_estimate": {
+    "rule": "repair request messages_sha256 already sent earlier in the same trajectory -> stop, no model call",
+    "skipped_calls": 48,
+    "skipped_trajectories": 12,
+    "skipped_statuses": {
+      "fail/codec_rejected": 48
+    },
+    "skipped_tokens": {
+      "input": 186384,
+      "output": 58800,
+      "total": 245184,
+      "unavailable_calls": 0
+    },
+    "campaign_tokens": {
+      "input": 461463,
+      "output": 148747,
+      "total": 610210
+    },
+    "campaign_calls": 178,
+    "per_method": {
+      "A1": {
+        "skipped_calls": 24,
+        "input": {
+          "tokens": 92544,
+          "known_calls": 24,
+          "unavailable_calls": 0
+        },
+        "output": {
+          "tokens": 29400,
+          "known_calls": 24,
+          "unavailable_calls": 0
+        }
+      },
+      "A2": {
+        "skipped_calls": 24,
+        "input": {
+          "tokens": 93840,
+          "known_calls": 24,
+          "unavailable_calls": 0
+        },
+        "output": {
+          "tokens": 29400,
+          "known_calls": 24,
+          "unavailable_calls": 0
+        }
+      }
+    },
+    "assumptions": [
+      "the saved v1 prompt/payloads are replayed; the model is deterministic at temperature 0",
+      "upper-bound estimate for v1; v2 prompt may change round-0 output and the duplicate pattern",
+      "guard never hides a pass: every skipped round was recorded as fail"
+    ],
+    "guard_hides_no_pass": true
+  }
+}

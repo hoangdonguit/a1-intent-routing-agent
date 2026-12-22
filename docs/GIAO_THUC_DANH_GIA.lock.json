@@ -1,0 +1,25 @@
+{
+  "locked_on": "2026-12-12",
+  "document": "docs/GIAO_THUC_DANH_GIA.md",
+  "document_sha256": "cd3a878c804c7afe075c93368a37c21ca73468c8b42de0fe1b617607f96dc41b",
+  "rows": {
+    "M1-L1": {
+      "run": "runs/fresh-choice-eval_l1-20261212-01",
+      "manifest_sha256": "a8f898e4c6c237f070167d13c71543738adf63639226b5f9fff8f29f81c6a8a8",
+      "freeze_sha256": "2880c67bcff6caeab85db169d35724766fe120152ecc4bfd559158ed7cc8bc14",
+      "runs_allowed": 1
+    },
+    "M1-L0": {
+      "run": "runs/fresh-choice-eval_l0-20261212-01",
+      "manifest_sha256": "b6d9de844da0b16f700220e6b2399fc8208b0da25471c585d36b83933fcac0fa",
+      "freeze_sha256": "f2603d62ee2a0ed5a05546317611f317f602e2b7a0350065a89ea6aabee712e1",
+      "runs_allowed": 1
+    }
+  },
+  "not_covered": [
+    "eBGP evaluation cases",
+    "Vietnamese end-to-end (M2)",
+    "M3-M6 rows"
+  ],
+  "rule": "resume/recover of the same run directory is the same run, not a new run; a new run directory for a locked row requires a disclosed addendum and keeps the old result"
+}

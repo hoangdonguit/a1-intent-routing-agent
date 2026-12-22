@@ -1,0 +1,13 @@
+{
+  "v8_vs_v9": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "only_system_prompt_changed": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "only_system_prompt_changed": true
+    }
+  ],
+  "scope": "prepared payload comparison only; v9 generation not yet run"
+}

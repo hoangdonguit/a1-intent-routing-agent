@@ -1,0 +1,6 @@
+{
+  "source": "runs/bgp-host-lans-v8-lab-20261117/replay/dev_ebgp_prefix_01/syntax/0017-command.json",
+  "source_sha256": "cdcc489742e324cee59550a1105df946a07ac7fea88ad3dc22069a65c628e0cb",
+  "scope": "Final running-config from real pinned FRR isolated load, exit0 with undefined policy references",
+  "fixture_sha256": "32e743b08184e835b0535de0f57585028011f9d4edca990936b4cd79d0b8628e"
+}

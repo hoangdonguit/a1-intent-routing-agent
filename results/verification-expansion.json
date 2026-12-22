@@ -1,0 +1,569 @@
+{
+  "recorded_date": "2026-11-10",
+  "scope": "real syntax/Batfish checks only; lab not verified by these runs",
+  "reference_runs": [
+    {
+      "evidence": "runs/benchmark/dev-reference-01/summary.json",
+      "records": [
+        {
+          "case_id": "dev_static_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_static_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_ospf_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_ospf_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "environment_error",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "environment_error",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_path_regression_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_path_regression_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        }
+      ]
+    },
+    {
+      "evidence": "runs/benchmark/dev-ebgp-reference-02/summary.json",
+      "records": [
+        {
+          "case_id": "dev_ebgp_prefix_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "dev_ebgp_prefix_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        }
+      ]
+    },
+    {
+      "evidence": "runs/benchmark/evaluation-reference-01/summary.json",
+      "records": [
+        {
+          "case_id": "evaluation_static_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_static_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_static_03",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_static_04",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_static_05",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_static_06",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_03",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_04",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_05",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ospf_06",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_03",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_04",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_05",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_06",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_03",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_04",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_05",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_path_regression_06",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        }
+      ]
+    },
+    {
+      "evidence": "runs/benchmark/evaluation-distinct-bgp-02/summary.json",
+      "records": [
+        {
+          "case_id": "evaluation_ebgp_prefix_01",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_03",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_05",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        },
+        {
+          "case_id": "evaluation_ebgp_prefix_06",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        }
+      ]
+    },
+    {
+      "evidence": "runs/benchmark/evaluation-distinct-path-02/summary.json",
+      "records": [
+        {
+          "case_id": "evaluation_path_regression_02",
+          "scope": [
+            "syntax",
+            "batfish"
+          ],
+          "status": "pass",
+          "lab": "not_run"
+        }
+      ]
+    }
+  ],
+  "legacy_batfish_calibration": {
+    "entries": [
+      {
+        "case_id": "dev_static_01",
+        "variant": "reference",
+        "expected": "pass",
+        "observed": "pass",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/0-reference/report.json"
+      },
+      {
+        "case_id": "dev_ospf_01",
+        "variant": "reference",
+        "expected": "pass",
+        "observed": "pass",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/1-reference/report.json"
+      },
+      {
+        "case_id": "dev_path_regression_01",
+        "variant": "reference",
+        "expected": "pass",
+        "observed": "pass",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/2-reference/report.json"
+      },
+      {
+        "case_id": "dev_static_01",
+        "variant": "syntax",
+        "expected": "environment_error",
+        "observed": "environment_error",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/3-syntax/report.json"
+      },
+      {
+        "case_id": "dev_static_01",
+        "variant": "missing_route",
+        "expected": "fail",
+        "observed": "fail",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/4-missing_route/report.json"
+      },
+      {
+        "case_id": "dev_static_01",
+        "variant": "wrong_path",
+        "expected": "fail",
+        "observed": "fail",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/5-wrong_path/report.json"
+      },
+      {
+        "case_id": "dev_path_regression_01",
+        "variant": "regression",
+        "expected": "fail",
+        "observed": "fail",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/6-regression/report.json"
+      },
+      {
+        "case_id": "dev_static_01",
+        "variant": "ecmp",
+        "expected": "fail",
+        "observed": "fail",
+        "assertion_pass": true,
+        "report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish/calibration-01/7-ecmp/report.json"
+      }
+    ],
+    "all_assertions_pass": true,
+    "scope": "Batfish model only; lab comparison needs separate real lab records"
+  },
+  "benchmark_dev_faults": {
+    "entries": [
+      {
+        "case_id": "dev_static_01",
+        "target": {
+          "property": "traffic:0:reachability",
+          "device": null,
+          "fault": "remove required static route"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_static_01/result.json"
+      },
+      {
+        "case_id": "dev_static_02",
+        "target": {
+          "property": "traffic:0:reachability",
+          "device": null,
+          "fault": "remove required static route"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_static_02/result.json"
+      },
+      {
+        "case_id": "dev_ospf_01",
+        "target": {
+          "property": "ospf_interface:eth1",
+          "device": "R1",
+          "fault": "wrong fixed OSPF interface cost"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_ospf_01/result.json"
+      },
+      {
+        "case_id": "dev_ospf_02",
+        "target": {
+          "property": "ospf_interface:eth1",
+          "device": "R1",
+          "fault": "wrong fixed OSPF interface cost"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_ospf_02/result.json"
+      },
+      {
+        "case_id": "dev_ebgp_prefix_01",
+        "target": {
+          "property": "prefix:192.168.2.0/24",
+          "device": null,
+          "fault": "missing required BGP LAN announcement"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_ebgp_prefix_01/result.json"
+      },
+      {
+        "case_id": "dev_ebgp_prefix_02",
+        "target": {
+          "property": "prefix:192.168.2.0/24",
+          "device": null,
+          "fault": "remove denied-prefix export filter"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_ebgp_prefix_02/result.json"
+      },
+      {
+        "case_id": "dev_path_regression_01",
+        "target": {
+          "property": "traffic:2:reachability",
+          "device": null,
+          "fault": "remove required static route"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_path_regression_01/result.json"
+      },
+      {
+        "case_id": "dev_path_regression_02",
+        "target": {
+          "property": "traffic:2:reachability",
+          "device": null,
+          "fault": "remove required static route"
+        },
+        "observed": "fail",
+        "assertion_pass": true,
+        "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/benchmark/dev-faults-01/dev_path_regression_02/result.json"
+      }
+    ],
+    "all_assertions_pass": true,
+    "coverage": [
+      "syntax",
+      "batfish"
+    ],
+    "split": "dev",
+    "scope": "one targeted fault per case; not every possible error"
+  },
+  "benchmark_contracts": {
+    "validated_cases": 32,
+    "counts": {
+      "('dev', 'static')": 2,
+      "('evaluation', 'static')": 6,
+      "('dev', 'ospf')": 2,
+      "('evaluation', 'ospf')": 6,
+      "('dev', 'ebgp_prefix')": 2,
+      "('evaluation', 'ebgp_prefix')": 6,
+      "('dev', 'path_regression')": 2,
+      "('evaluation', 'path_regression')": 6
+    },
+    "errors": [],
+    "scope": "offline contracts/equivalence only; references UNVERIFIED"
+  },
+  "llm_evaluation_requests": 0,
+  "new_agent_pilot": "pending terminal sudo run",
+  "raw_artifacts": "local runs/ (ignored); failures retained"
+}

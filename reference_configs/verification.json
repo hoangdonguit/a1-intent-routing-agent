@@ -1,0 +1,111 @@
+{
+  "recorded_at": "2026-11-10T14:26:27.248511+07:00",
+  "frr": "10.7.1_git",
+  "coverage": [
+    "syntax",
+    "lab"
+  ],
+  "batfish": "UNVERIFIED/not_implemented",
+  "sets": [
+    {
+      "case_id": "dev_static_01",
+      "phase": "solution",
+      "syntax": "pass",
+      "lab_scope": "full_oracle",
+      "lab": "pass",
+      "evidence": "runs/verifiers/20261110T142207-982267+0700/00-dev_static_01-reference/result.json",
+      "configs": {
+        "R1": {
+          "checked_sha256": "7bd2e9d27d5233b310f5aa03d1523d19519c4964bc7e774b4d9f5c4d6a490312",
+          "current_sha256": "db9ce6e3c36aed121fde5069e0c0f021a46a37a24a39bd76bef2124026b86304",
+          "only_verification_comment_changed": true
+        },
+        "R2": {
+          "checked_sha256": "a021bf2ed359aab1d3c61b40e9a32f1fb99ef0fa30835ec2f732fe6bdae15ca2",
+          "current_sha256": "726bab5e9f991091a521ca516bbb032b0c366d4e436f9626203ac1ffca2cb9b1",
+          "only_verification_comment_changed": true
+        },
+        "R3": {
+          "checked_sha256": "31d331bdf918ee400beabd2bc105d183c523dda567a0a93166aaf072689bccb2",
+          "current_sha256": "a8010440b3b1efc504f7466f35a90d9fefc45fcf310272287947f141d6df6fc7",
+          "only_verification_comment_changed": true
+        }
+      }
+    },
+    {
+      "case_id": "dev_ospf_01",
+      "phase": "solution",
+      "syntax": "pass",
+      "lab_scope": "full_oracle",
+      "lab": "pass",
+      "evidence": "runs/verifiers/20261110T142207-982267+0700/01-dev_ospf_01-reference/result.json",
+      "configs": {
+        "R1": {
+          "checked_sha256": "4a68d88147bddfc8908ff927a0e22835306ca1e5e8d3dbc9f313f632bcd44663",
+          "current_sha256": "4b3166a6916eade1981846e81ef264c7c078152b9964cc0d19ab2541cd6550dd",
+          "only_verification_comment_changed": true
+        },
+        "R2": {
+          "checked_sha256": "71d55b20cba497968467b651d5cb47cbb9555ac6ae841e5dca43db3c3961a6a3",
+          "current_sha256": "80f4623e89306de3e388b641b2a3a5d1d098632d1db6d1ef4c8a49d78b6e8b3b",
+          "only_verification_comment_changed": true
+        },
+        "R3": {
+          "checked_sha256": "0a562b9bb8907a20bc1af788d4f131861d2c884a79c73afbaa394667de42c68b",
+          "current_sha256": "c424abe4426cc3bd6755ea54c79babb874f0cb949953755e69d66151b355e6ba",
+          "only_verification_comment_changed": true
+        }
+      }
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "phase": "base",
+      "syntax": "pass",
+      "lab_scope": "regression_only",
+      "lab": "pass",
+      "evidence": "runs/verifiers/20261110T142207-982267+0700/02-dev_path_regression_01-base_regression/result.json",
+      "configs": {
+        "R1": {
+          "checked_sha256": "dda972db2c9349bd723c6d5e358176e89749baa26fde80e5e9a1f81a6a78706d",
+          "current_sha256": "eaadfa0bcb00234658c92aacb9107e364052ec97898beb4633fa435e8119cc30",
+          "only_verification_comment_changed": true
+        },
+        "R2": {
+          "checked_sha256": "60cf141f408344f781357d94e022894fa21100c6613a93209220c6f5707db02b",
+          "current_sha256": "d59119505795ee368d03d5ebf993be7134e8c89a1277d9a53fd49ada8407fa78",
+          "only_verification_comment_changed": true
+        },
+        "R3": {
+          "checked_sha256": "d5fd0d89d90434226f2826f2e1bbec9de03f8708e856297bc44fe3262e2796c3",
+          "current_sha256": "fdb0d0fe7ea200e418cfaa5941b8f5ff45044080537aae854612419c361d1371",
+          "only_verification_comment_changed": true
+        }
+      }
+    },
+    {
+      "case_id": "dev_path_regression_01",
+      "phase": "solution",
+      "syntax": "pass",
+      "lab_scope": "full_oracle",
+      "lab": "pass",
+      "evidence": "runs/verifiers/20261110T142207-982267+0700/03-dev_path_regression_01-reference/result.json",
+      "configs": {
+        "R1": {
+          "checked_sha256": "7bd2e9d27d5233b310f5aa03d1523d19519c4964bc7e774b4d9f5c4d6a490312",
+          "current_sha256": "db9ce6e3c36aed121fde5069e0c0f021a46a37a24a39bd76bef2124026b86304",
+          "only_verification_comment_changed": true
+        },
+        "R2": {
+          "checked_sha256": "a4e842fc2d5830c33b1c3ee8d0d00894f1f0026a0455d4eb0c944c0776ff46be",
+          "current_sha256": "f32b8080f53b8bcecb90e8352b092572cfe16b0803d739aba8e37202f9f54a2d",
+          "only_verification_comment_changed": true
+        },
+        "R3": {
+          "checked_sha256": "d5fd0d89d90434226f2826f2e1bbec9de03f8708e856297bc44fe3262e2796c3",
+          "current_sha256": "eaeaad50b6cdbf83ac951fb14cd04b667ced478d44de1ded151ea0003605e4e6",
+          "only_verification_comment_changed": true
+        }
+      }
+    }
+  ]
+}

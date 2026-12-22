@@ -1,0 +1,126 @@
+{
+  "version": "unified-public-bgp-inline-v3",
+  "controls": [
+    {
+      "control": "dev_ebgp_prefix_01--reference",
+      "status": "pass",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_01--reference/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass",
+        "bgp_export_tester": "pass"
+      },
+      "result_sha256": "c07e48f95c5a9d76d37ad643867329af0ebb9ee2547fa3dbeec1daf36af3a2df"
+    },
+    {
+      "control": "dev_ebgp_prefix_01--leak",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_01--leak/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "bgp_public_precheck": "fail"
+      },
+      "result_sha256": "cb1d9a0d6d7bd6b6b96c43ed03d1b968f81ed93388088fa3712795f0f3d996d5"
+    },
+    {
+      "control": "dev_ebgp_prefix_01--wrong-asn",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_01--wrong-asn/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "fail"
+      },
+      "result_sha256": "548f0492f48f59cb2a3ff6329106171f3da965856c5c67767f5f54559af3e33e"
+    },
+    {
+      "control": "dev_ebgp_prefix_01--missing-peer",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_01--missing-peer/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "bgp_public_precheck": "fail"
+      },
+      "result_sha256": "601382ece6aba206ca3c1e572e809ae4a3af1f4a06353fc402eab76e30973b71"
+    },
+    {
+      "control": "dev_ebgp_prefix_02--reference",
+      "status": "pass",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--reference/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass",
+        "bgp_export_tester": "pass"
+      },
+      "result_sha256": "8ef5a233f79cda72577475c0c589ae670adab92b79112f8a8792b30130b5af23"
+    },
+    {
+      "control": "dev_ebgp_prefix_02--leak",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--leak/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail",
+        "bgp_export_tester": "fail"
+      },
+      "result_sha256": "ce26c8c50b9b2b55b12c7027c1d9611bc181e68da7172ae8264038032a27aefd"
+    },
+    {
+      "control": "dev_ebgp_prefix_02--wrong-asn",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--wrong-asn/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "fail"
+      },
+      "result_sha256": "57fbb720fee79de707cf92738d44dea6c35350c3284db4f3ed5e41e390d62e6a"
+    },
+    {
+      "control": "dev_ebgp_prefix_02--missing-peer",
+      "status": "fail",
+      "assertion_pass": true,
+      "target_detected": true,
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/calibration/dev_ebgp_prefix_02--missing-peer/evaluation/result.json",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "bgp_public_precheck": "fail"
+      },
+      "result_sha256": "75db6be6d5090f7568da2f18a92321fb4f5c71f1ae35ef51fb2c537598a9fb17"
+    }
+  ],
+  "controls_passed": 8,
+  "reference_full_pass": 2,
+  "negative_controls_detected": 6,
+  "calls_observed": 0,
+  "planned_trajectories": 6,
+  "max_calls": 26,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-inline-20261201-02/session-1796110332480526247"
+  },
+  "inflight": null,
+  "freeze_sha256": "c872c62cfd6bcdbd23584de4657f63be6b7b2f15636965e501703dc30b879eae",
+  "limits": "Calibration controls are not model outputs; model efficacy unmeasured. BGP01 leak label is all-export-blocked; BGP02 leak reaches native/Batfish/sender export checks."
+}

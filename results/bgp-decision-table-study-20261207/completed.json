@@ -1,0 +1,93 @@
+{
+  "version": "bgp-decision-table-v1",
+  "scope": "one diagnostic table proposal;not primary/A2 protocol replacement",
+  "status": "complete_choices_but_wrong_decisions_rejected_offline",
+  "model_calls": 1,
+  "new_native_deploys": 0,
+  "parent_promoted": false,
+  "full_pass": false,
+  "raw_table_schema_valid": true,
+  "derived_atomic_actions": 20,
+  "atomic_transaction_and_render": "pass",
+  "rendered_FRR_syntax": "not_run;ledger blocked first",
+  "offline_batfish": "not_run;ledger blocked first",
+  "metrics": {
+    "input_tokens": 5865,
+    "output_tokens": 907,
+    "api_total_seconds": 138.202905038,
+    "api_load_seconds": 4.541117968,
+    "api_prompt_eval_seconds": 10.270148,
+    "api_eval_seconds": 123.369454
+  },
+  "http_seconds": 138.21232469800452,
+  "schema_completeness": {
+    "router_origin_keys": 6,
+    "peer_binding_keys": 14,
+    "policy_slots": 2
+  },
+  "ledger_counts": {
+    "IN": {
+      "resolved": 14
+    },
+    "OUT": {
+      "open": 14
+    },
+    "ORIGINATION": {
+      "coverage_blocked": 15
+    },
+    "KEEP": {
+      "resolved": 3,
+      "open": 10
+    }
+  },
+  "decision_errors": [
+    "All14 IN use p2 denying H1/H3;having an attached policy does not mean routes can transfer.",
+    "All14 OUT use p1 permitting H2 while all6 routers still declare H2 origin.",
+    "All15 nonconnected originate coverage pairs remain."
+  ],
+  "fixed_repair_scope": "Verified parent peer IDs/addresses/remote ASNs/activation copied unchanged;policy decisions and all originate values chosen by model. Missing table choices fail;no renderer network inference.",
+  "transport_audit": {
+    "messages_transmitted_exactly": true,
+    "format_transmitted_exactly": true,
+    "options_transmitted_exactly": true,
+    "final_role": "user",
+    "final_user_feedback_bytes": 4455,
+    "counter_prompt_tokens": 5865,
+    "API_prompt_tokens": 5865,
+    "done_reason": "stop",
+    "notes": "These checks prove payload and token metadata consistency,not that inference internally attended to or understood the feedback."
+  },
+  "literal_policy_selection_matches": 28,
+  "tests_passed": 135,
+  "new_contract_tests": 4,
+  "source_hashes": {
+    "runs/bgp-decision-table-study-20261207-01/loaded-model.json": "d7f7e97a493eb8fe5b27d781df54be19f64c9e38292b495cbcf550a4367be305",
+    "runs/bgp-decision-table-study-20261207-01/parent-frame.json": "0b346aa7e6486bcfca54d80940315fffa5a698a37b8c38f2f61817b96e804b56",
+    "runs/bgp-decision-table-study-20261207-01/summary.json": "5608f06cc71be4318a07cf45f42e8c4c5539acf39c23e248f22e256c88535cd1",
+    "runs/bgp-decision-table-study-20261207-01/call-started.json": "4b93192dc1ecebd23ac0fe0a188f85cb4c1ab6d48f21864f04e85c41991d36ba",
+    "runs/bgp-decision-table-study-20261207-01/seen-before.json": "8c15ba01fbfc06023c3d3521d2d6cce88cf21ac1eb52e34878f8fca25d19e8de",
+    "runs/bgp-decision-table-study-20261207-01/decision-table.json": "80cd5fed755be37dad3fa236c0b672f87117a661b9bea20f40bc86309e57b86c",
+    "runs/bgp-decision-table-study-20261207-01/candidate-delta.json": "d9956fa3c168e96d3dcc88daa046691a0280f66c9bc3d1970f2ac94c4f7da1c8",
+    "runs/bgp-decision-table-study-20261207-01/outcome.json": "297a3419d4a86373bd42cce9b973e3fb6725589533e04335a6df2644e55d4fd0",
+    "runs/bgp-decision-table-study-20261207-01/transport-request.json": "87a7e88baa63959a99f40772b145a7b166de22be2096772732a695d060a68dd1",
+    "runs/bgp-decision-table-study-20261207-01/binding.json": "84c04f5a270d903c5191576c5052448a418e81c77763333faf61ce838ccf1a39",
+    "runs/bgp-decision-table-study-20261207-01/parent-ledger.json": "4140491323ecdc3b477020c9065b7a8bdd3488c71c19baccaf5c4b09397ca991",
+    "runs/bgp-decision-table-study-20261207-01/context.json": "89559298f4992779c68920b77af33bfd95489050c33cbd31d5b86de4b4578ddb",
+    "runs/bgp-decision-table-study-20261207-01/manifest.json": "6173b33d51921c4fc4cce7bf80aa888ee3a1c5811683d21df45ad6277f44ebe3",
+    "runs/bgp-decision-table-study-20261207-01/transport-and-lowering-audit.json": "c1d995d3e9dbb4a9eaed822fe1473b50b1fc7c15bc85f6e8bc8980c45a5c6eab",
+    "runs/bgp-decision-table-study-20261207-01/stream-progress.json": "9008bdf976870017090608e9e9de88bdd984bd731597acdf687a37f24de18b5f",
+    "runs/bgp-decision-table-study-20261207-01/parent-ir.json": "9f75d1fd00841a2836da3d4268e6b7f53c2e6b37fe87adcaca5da4c73f1a76af",
+    "runs/bgp-decision-table-study-20261207-01/raw-response.json": "cf7c35abea3aced5f155abdffbf3afbe16cbab1e0485cd98d070c5309e02477f",
+    "runs/bgp-decision-table-study-20261207-01/patch.json": "d5f5d884632cfdd3d6d25f189e493f17ee6566f1599dda742dfee8f14cd94626",
+    "runs/bgp-decision-table-study-20261207-01/feedback.json": "fc42b183e10cca978511d360010762cb8fa7d2813695da42bd6fd80441fb2e93",
+    "runs/bgp-decision-table-study-20261207-01/candidate-ledger.json": "ac0d604d5add2e99d9fcce2f89e8a85444d7b2f852c688e5215c33272f0d698c",
+    "runs/bgp-decision-table-study-20261207-01/candidate-ir.json": "3f8231eff1b08d607b115ab2ad0d953165dfffdedcb9662f755f3373632e5117",
+    "runs/bgp-decision-table-study-20261207-01/payload.json": "8355594766352dbde140c25d525c9e40b6bde69f9e43228d9a6e3e459c5d92f9",
+    "runs/bgp-decision-table-study-20261207-01/configs/R3.conf": "c9c4b9f7ba72bdcaa0174983278bf89173f9d03cd4ce23372392134cd9839991",
+    "runs/bgp-decision-table-study-20261207-01/configs/R2.conf": "42ddee5b942c7cfbe0a9775a1301c6744316f04ed9d49d684497f377f5109f1c",
+    "runs/bgp-decision-table-study-20261207-01/configs/R1.conf": "9cea0ed03956a8a7b0b6e47db3e98c83f2337490fcf5e15e7546f73d2b1626f3",
+    "runs/bgp-decision-table-study-20261207-01/configs/R5.conf": "09da6ce6a265268c3c595e67100cd9b89fe2d1198a09e3b08c3d70f73bf6b7ec",
+    "runs/bgp-decision-table-study-20261207-01/configs/R4.conf": "90a7539275f7ca7cdac3abe7354546d3dba99cdbd47ce37264b0e708982a3fc3",
+    "runs/bgp-decision-table-study-20261207-01/configs/R6.conf": "82505a0a882863e2017d26990385c9bfb545b7203f0d000c7ce6729e8f4d3545"
+  }
+}

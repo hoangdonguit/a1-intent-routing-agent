@@ -1,0 +1,27 @@
+{
+  "scope": "one real fresh BGP02 trajectory; no calibration replacement",
+  "parent": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/parent-ir.json",
+  "payload": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/payload.json",
+  "patch": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/patch.json",
+  "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/candidate-ir.json",
+  "before_report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-prepost-dev-v2-20261206-01/cases/dev_ebgp_prefix_02/round-1/result.json",
+  "after_report": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/result.json",
+  "versions": {
+    "manifest": "runs/fresh-bgp-global-continuation-20261207-02/manifest.json",
+    "atomic": "bgp-inline-policy-actions-v2-atomic",
+    "transport": "fresh-global-parent-transport-v1",
+    "grader": "unchanged"
+  },
+  "observed": "14/14 sender advertised H2 checks pass, one export policy PERMIT remains; H1/H3 traffic still fails; BF origination coverage E; no candidate promotion",
+  "question": "How should model scope its atomic decisions to preserve public H1/H3 connectivity while denying H2 on every eBGP direction, without treating nonconnected origination coverage as missing prefix? Inspect real payload/patch, do not repeat closed parser/adapter controls.",
+  "evidence_sha256": {
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/payload.json": "7228a5bd5f67a909f5330c5514195d56a5e6082f42190e8c15e8d5d27462e25e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/patch.json": "9215da3b88e788b960db6e3d48cf08f1b0686b91d8f1d2751b5c500a262cf816",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/parent-ir.json": "9f75d1fd00841a2836da3d4268e6b7f53c2e6b37fe87adcaca5da4c73f1a76af",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/candidate-ir.json": "04d845d3065ae286e9503241e40d35b1684fb096c7211072cd6cc04eae2d0976",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/frame.json": "7530d02123a0a3f504fef5c1283dcf939034e5e99f22b8f5a3f963e221de3184",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/result.json": "446f3eb7cb7637a0032fa2fab18205a04d9cd2e4d1a1c586f46d90fa04b42a17",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/record.json": "189f8d0609aaf59495804ff0a0d4b88840400ffafcbf45fc6198bca865c01cab",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/fresh-bgp-global-continuation-20261207-02/cases/dev_ebgp_prefix_02/round-2/raw-response.json": "336e485d9614b95ff6cc58b0589f8148c00804f93c58953ce4b371738e6d20a3"
+  }
+}

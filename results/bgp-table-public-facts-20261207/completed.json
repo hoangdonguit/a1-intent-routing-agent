@@ -1,0 +1,92 @@
+{
+  "scope": "one diagnostic input ablation,not primary/standardA2",
+  "status": "partial_necessary_policy_improvement_still_rejected_offline",
+  "model_calls": 1,
+  "new_native_deploys": 0,
+  "parent_promoted": false,
+  "full_pass": false,
+  "controlled_input_delta": {
+    "changed_message_indexes": [
+      2
+    ],
+    "same_model_options_format_system_public_final_feedback": true,
+    "context_tokens_control": 5865,
+    "context_tokens_treatment": 5210,
+    "note": "One-case input ablation; removing bad routing choices also shortens context. Not proof of general causal mechanism or superiority."
+  },
+  "transport_messages_match": true,
+  "counter_matches_API": true,
+  "control_ledger": {
+    "IN": {
+      "resolved": 14
+    },
+    "OUT": {
+      "open": 14
+    },
+    "ORIGINATION": {
+      "coverage_blocked": 15
+    },
+    "KEEP": {
+      "resolved": 3,
+      "open": 10
+    }
+  },
+  "treatment_ledger": {
+    "IN": {
+      "resolved": 14
+    },
+    "OUT": {
+      "open": 14
+    },
+    "ORIGINATION": {
+      "coverage_blocked": 15
+    },
+    "KEEP": {
+      "resolved": 13
+    }
+  },
+  "metrics": {
+    "input_tokens": 5210,
+    "output_tokens": 1007,
+    "api_total_seconds": 143.614290544,
+    "api_load_seconds": 4.936902848,
+    "api_prompt_eval_seconds": 9.236171,
+    "api_eval_seconds": 129.422357
+  },
+  "http_seconds": 143.62391564800055,
+  "table_keys": {
+    "router_origins": 6,
+    "peer_bindings": 14
+  },
+  "remaining": "All14OUTstillpermitH2,15nonconnectedoriginsremain. Necessary H1/H3 graph now unblocked but not native-verified.",
+  "native_status": "not_run because offline gate failed",
+  "source_hashes": {
+    "runs/bgp-table-public-facts-20261207-01/loaded-model.json": "1c050126eade8f692686a42d48972dfd2a19cf11972f8341c2c9533567a63bfe",
+    "runs/bgp-table-public-facts-20261207-01/parent-frame.json": "0b346aa7e6486bcfca54d80940315fffa5a698a37b8c38f2f61817b96e804b56",
+    "runs/bgp-table-public-facts-20261207-01/summary.json": "d431ee921ab3658acf6953a19695ecf8e847258c690f5474cc01ebaa623f4794",
+    "runs/bgp-table-public-facts-20261207-01/call-started.json": "4b93192dc1ecebd23ac0fe0a188f85cb4c1ab6d48f21864f04e85c41991d36ba",
+    "runs/bgp-table-public-facts-20261207-01/seen-before.json": "ca88a52e1b6c4779f8bf3e75f9e7c793dc88f3098353154949e92f2c2997ff61",
+    "runs/bgp-table-public-facts-20261207-01/decision-table.json": "a51af3806d014758c86e015ab1317a3ba4adda015283e24516498d40c4ad86b7",
+    "runs/bgp-table-public-facts-20261207-01/candidate-delta.json": "73ba6a5ed842ee58554cfddba4b83c8076000535c411559c5c4fdd2086413e1d",
+    "runs/bgp-table-public-facts-20261207-01/outcome.json": "8a9178e41548d9d5ae929eed11291a0e4b2f7cf4b572364351b2aee03665f4d6",
+    "runs/bgp-table-public-facts-20261207-01/transport-request.json": "1069d68ba4de5270d1261087ec9b742866282d17d1d0fa34549903d46ba38eba",
+    "runs/bgp-table-public-facts-20261207-01/binding.json": "84c04f5a270d903c5191576c5052448a418e81c77763333faf61ce838ccf1a39",
+    "runs/bgp-table-public-facts-20261207-01/parent-ledger.json": "4140491323ecdc3b477020c9065b7a8bdd3488c71c19baccaf5c4b09397ca991",
+    "runs/bgp-table-public-facts-20261207-01/context.json": "1a71bfd354d30349986a13c6deae414d8eb8ebd7c345bf71835a1b015ab64c4f",
+    "runs/bgp-table-public-facts-20261207-01/manifest.json": "875009ca3915f00410268c76729aacd9ddbe4318057cbee759d53f19f52d5a35",
+    "runs/bgp-table-public-facts-20261207-01/stream-progress.json": "bd8f0525909b27a85aec0d7d1f897c3cdd63e9cd22d0a831924dabda60d94121",
+    "runs/bgp-table-public-facts-20261207-01/parent-ir.json": "9f75d1fd00841a2836da3d4268e6b7f53c2e6b37fe87adcaca5da4c73f1a76af",
+    "runs/bgp-table-public-facts-20261207-01/raw-response.json": "c40bc002798a59746067695c13aca1edd0c1965365a8f20d35c48f4dcc011583",
+    "runs/bgp-table-public-facts-20261207-01/patch.json": "0a2f86e96c2c37695a100ff04e06477916f051f8104b04656439d7681d6765ca",
+    "runs/bgp-table-public-facts-20261207-01/feedback.json": "fc42b183e10cca978511d360010762cb8fa7d2813695da42bd6fd80441fb2e93",
+    "runs/bgp-table-public-facts-20261207-01/candidate-ledger.json": "203144f8d028419203dc3a222f4759983e3eb14d00cbf6ed68c283d7f72f32d7",
+    "runs/bgp-table-public-facts-20261207-01/candidate-ir.json": "3fe050759e7d1929903b351362a79ded43572e907a347245c8e96e25637f1051",
+    "runs/bgp-table-public-facts-20261207-01/payload.json": "031ecb48bc17b146d1bd36bcb7202ea7755292aa6cf52be4e724c0a51dbc0d12",
+    "runs/bgp-table-public-facts-20261207-01/configs/R3.conf": "8fef7d864d09a6e62cede74b6fc84b85ceb90914c163b325f27b339c6870d419",
+    "runs/bgp-table-public-facts-20261207-01/configs/R2.conf": "32a7a41e3a6053516891f9d04627042ae83aff609d7ce0e528f6fd51701c6890",
+    "runs/bgp-table-public-facts-20261207-01/configs/R1.conf": "cea030b74bdb464fae0baf371fdce2a985dcd3b3c51f017d2a0e719d8f84e16c",
+    "runs/bgp-table-public-facts-20261207-01/configs/R5.conf": "79a062f29444da350b01df925f3adc83bcb7564a84344655df295d9c73e22a4d",
+    "runs/bgp-table-public-facts-20261207-01/configs/R4.conf": "5657509cee5153b82ea1fd27ee63edff2ddd237b6634eacfddf1517d35288abc",
+    "runs/bgp-table-public-facts-20261207-01/configs/R6.conf": "5692213e88e74d16c91e085081d2b05a0c8b6b34fde01ba153d909e717cb330b"
+  }
+}

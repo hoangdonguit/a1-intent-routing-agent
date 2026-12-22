@@ -1,0 +1,24 @@
+{
+  "git_index_unchanged": true,
+  "staging_unchanged": true,
+  "vietnamese_hashes_unchanged": 1845,
+  "structured_primary_hash_unchanged": true,
+  "dev_trials_verified": 72,
+  "successful_repair_trials": 3,
+  "distinct_repaired_cases": 1,
+  "source_tests": 130,
+  "local_markdown_links_checked": 365,
+  "broken_links": [],
+  "git_diff_check_exit_code": 0,
+  "report_pages": 8,
+  "slide_pages": 10,
+  "re_evaluated_endpoints": 85,
+  "endpoint_counts": {
+    "pass": 27,
+    "fail": 51,
+    "environment_error": 7
+  },
+  "new_model_generations_this_turn": 0,
+  "v4_prepared_generation_count": 0,
+  "ready_to_submit": false
+}

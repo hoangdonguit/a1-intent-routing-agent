@@ -1,0 +1,434 @@
+[
+  {
+    "task_group": "ALL",
+    "planned_pairs": 72,
+    "comparison": "A1-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 18,
+      "paired_trials": 54,
+      "environment_or_unsupported_trials": 18
+    },
+    "better": 0,
+    "equal": 18,
+    "worse": 0
+  },
+  {
+    "task_group": "ebgp_prefix",
+    "planned_pairs": 18,
+    "comparison": "A1-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 6,
+    "worse": 0
+  },
+  {
+    "task_group": "ospf",
+    "planned_pairs": 18,
+    "comparison": "A1-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 6,
+    "worse": 0
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "A1-B1",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "A1-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 6,
+    "worse": 0
+  },
+  {
+    "task_group": "ALL",
+    "planned_pairs": 72,
+    "comparison": "A2-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 14,
+      "paired_trials": 41,
+      "environment_or_unsupported_trials": 31
+    },
+    "better": 0,
+    "equal": 14,
+    "worse": 0
+  },
+  {
+    "task_group": "ebgp_prefix",
+    "planned_pairs": 18,
+    "comparison": "A2-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 3,
+      "paired_trials": 8,
+      "environment_or_unsupported_trials": 10
+    },
+    "better": 0,
+    "equal": 3,
+    "worse": 0
+  },
+  {
+    "task_group": "ospf",
+    "planned_pairs": 18,
+    "comparison": "A2-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 6,
+    "worse": 0
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "A2-B1",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "A2-B1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 5,
+      "paired_trials": 15,
+      "environment_or_unsupported_trials": 3
+    },
+    "better": 0,
+    "equal": 5,
+    "worse": 0
+  },
+  {
+    "task_group": "ALL",
+    "planned_pairs": 72,
+    "comparison": "A2-A1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 14,
+      "paired_trials": 41,
+      "environment_or_unsupported_trials": 31
+    },
+    "better": 0,
+    "equal": 14,
+    "worse": 0
+  },
+  {
+    "task_group": "ebgp_prefix",
+    "planned_pairs": 18,
+    "comparison": "A2-A1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 3,
+      "paired_trials": 8,
+      "environment_or_unsupported_trials": 10
+    },
+    "better": 0,
+    "equal": 3,
+    "worse": 0
+  },
+  {
+    "task_group": "ospf",
+    "planned_pairs": 18,
+    "comparison": "A2-A1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 6,
+    "worse": 0
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "A2-A1",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "A2-A1",
+    "input_mode": "structured",
+    "mean_difference": 0,
+    "ci95": [
+      0,
+      0
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 5,
+      "paired_trials": 15,
+      "environment_or_unsupported_trials": 3
+    },
+    "better": 0,
+    "equal": 5,
+    "worse": 0
+  },
+  {
+    "task_group": "ALL",
+    "planned_pairs": 36,
+    "comparison": "B1-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8333333333333334,
+    "ci95": [
+      -1,
+      -0.5
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 18
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 5
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "B1-B0",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "B1-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8333333333333334,
+    "ci95": [
+      -1,
+      -0.5
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 5
+  },
+  {
+    "task_group": "ALL",
+    "planned_pairs": 36,
+    "comparison": "A1-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8333333333333334,
+    "ci95": [
+      -1,
+      -0.5
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 18
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 5
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "A1-B0",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "A1-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8333333333333334,
+    "ci95": [
+      -1,
+      -0.5
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "environment_or_unsupported_trials": 0
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 5
+  },
+  {
+    "task_group": "ALL",
+    "planned_pairs": 36,
+    "comparison": "A2-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8,
+    "ci95": [
+      -1,
+      -0.4
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 5,
+      "paired_trials": 15,
+      "environment_or_unsupported_trials": 21
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 4
+  },
+  {
+    "task_group": "path_regression",
+    "planned_pairs": 18,
+    "comparison": "A2-B0",
+    "unavailable": "No scoreable case pairs"
+  },
+  {
+    "task_group": "static",
+    "planned_pairs": 18,
+    "comparison": "A2-B0",
+    "input_mode": "structured",
+    "mean_difference": -0.8,
+    "ci95": [
+      -1,
+      -0.4
+    ],
+    "bootstrap_unit": "case within task_group; all repeats retained",
+    "samples": 10000,
+    "seed": 539,
+    "denominators": {
+      "paired_cases": 5,
+      "paired_trials": 15,
+      "environment_or_unsupported_trials": 3
+    },
+    "better": 0,
+    "equal": 1,
+    "worse": 4
+  }
+]

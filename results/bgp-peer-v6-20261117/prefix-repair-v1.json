@@ -1,0 +1,23 @@
+{
+  "scope": "One A2 diagnostic from saved v6 BGP02 initial candidate; no lab applied",
+  "case_id": "dev_ebgp_prefix_02",
+  "status": "fail",
+  "tools": {
+    "syntax_checker": "pass",
+    "protocol_scope": "pass",
+    "batfish_verifier": "fail"
+  },
+  "candidate_unchanged": true,
+  "metrics": {
+    "input_tokens": 6507,
+    "output_tokens": 2244,
+    "api_total_seconds": 370.086279123,
+    "api_load_seconds": 4.288104349,
+    "api_prompt_eval_seconds": 6.893316,
+    "api_eval_seconds": 358.88616
+  },
+  "http_seconds": 370.08693325900003,
+  "tool_seconds": 8.761018718999821,
+  "record": "runs/dev-bgp-v6-prefix-repair-20261117/dev_ebgp_prefix_02/record.json",
+  "interpretation": "No successful repair; same five forbidden-prefix violations remain. Transport sent full feedback; output schema constrains structure only, not config text."
+}

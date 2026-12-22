@@ -1,0 +1,126 @@
+{
+  "version": "unified-public-bgp-v2-located-errors",
+  "historical_outputs_audited": 14,
+  "same_initial_payload_as_v1": true,
+  "renderer_unchanged": true,
+  "old_verdicts_unchanged": true,
+  "new_generation_calls": 0,
+  "tests": {
+    "focused": 5,
+    "legacy_contracts_against_v2": 8
+  },
+  "records": [
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-0/raw-response.json",
+      "source_sha256": "9900a7abc40b620b904be28b8b0978032cdcad6917c498836c200ef18e7b4742",
+      "undefined_refs": 28,
+      "prompt_tokens": 5772,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A1--0--round-0.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-1/raw-response.json",
+      "source_sha256": "b96fc2c4a5d7402e94e097af33e89619f06cc4e1d6989c7564bac651a5d803c0",
+      "undefined_refs": 28,
+      "prompt_tokens": 5781,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A1--0--round-1.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A1--0/round-2/raw-response.json",
+      "source_sha256": "0d04e7ad52a319805fd3390e964aba7c12b590d2ebb2440bbc50209629968630",
+      "undefined_refs": 28,
+      "prompt_tokens": 5781,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A1--0--round-2.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-0/raw-response.json",
+      "source_sha256": "a5f8ff8db76c2b6a166b8af61b75c731ac10f893c73aecb14ddf50948fd260b2",
+      "undefined_refs": 28,
+      "prompt_tokens": 5772,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A2--0--round-0.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-1/raw-response.json",
+      "source_sha256": "f5ce19e026803ba98608f5fe9938e8410e6ef33201a3b8496f110fa1d84e64bd",
+      "undefined_refs": 28,
+      "prompt_tokens": 5781,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A2--0--round-1.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--A2--0/round-2/raw-response.json",
+      "source_sha256": "acf398d8438b309a5b312f8bff2b65001c98a6f4c44be5e508d907229c978f17",
+      "undefined_refs": 28,
+      "prompt_tokens": 5781,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--A2--0--round-2.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_01--B1--0/round-0/raw-response.json",
+      "source_sha256": "864aac593c353d3a0e99d1f56f07ba247fdaa68d22170cf06d4504ccf3fdd5f6",
+      "undefined_refs": 28,
+      "prompt_tokens": 5772,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_01--B1--0--round-0.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-0/raw-response.json",
+      "source_sha256": "6d9e6a9678b52cb00d05ddc783317d40fa42cfbc4becac7b121e8c4f9c933afb",
+      "undefined_refs": 28,
+      "prompt_tokens": 5272,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A1--0--round-0.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-1/raw-response.json",
+      "source_sha256": "ca8ebba76c577b150d2a57016b20f763b7d530aa5b943b64bf807dee22416d49",
+      "undefined_refs": 28,
+      "prompt_tokens": 5281,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A1--0--round-1.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A1--0/round-2/raw-response.json",
+      "source_sha256": "297d9e56915a2712b345183dba2b77fcd7498b17678a27ae63a22ebe5b9b0dad",
+      "undefined_refs": 28,
+      "prompt_tokens": 5281,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A1--0--round-2.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-0/raw-response.json",
+      "source_sha256": "7def92474136e0fa0a977d7d7544a818dc33e0b9703d3bebd87765efa1a248c3",
+      "undefined_refs": 28,
+      "prompt_tokens": 5272,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A2--0--round-0.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-1/raw-response.json",
+      "source_sha256": "0f0606323a006952f0133ed6c87c8b06be012686b08075347984507ad8c44b9b",
+      "undefined_refs": 28,
+      "prompt_tokens": 5281,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A2--0--round-1.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--A2--0/round-2/raw-response.json",
+      "source_sha256": "338d843a9bacf12fcd8f3effde2b29ccb3357ca9ba2643acf1780a2b164ff0a8",
+      "undefined_refs": 28,
+      "prompt_tokens": 5281,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--A2--0--round-2.json"
+    },
+    {
+      "source": "runs/unified-dev-20261125-01/trials/dev_ebgp_prefix_02--B1--0/round-0/raw-response.json",
+      "source_sha256": "81010f1692cd4cbc5059751c59a2dbc75dc16f4a9faf5426588ab6be2593c19c",
+      "undefined_refs": 28,
+      "prompt_tokens": 5267,
+      "within_budget": true,
+      "diagnostic": "results/unified-v2-feedback-20261130/dev_ebgp_prefix_02--B1--0--round-0.json"
+    }
+  ]
+}

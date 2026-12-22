@@ -1,0 +1,18 @@
+{
+  "version": "dev-hybrid-reviewed-stop-supervisor-v1",
+  "frozen_method_unchanged": true,
+  "reviewed_candidate_hash": "f7458df65ad5317d5ed21eb7fd74b39a8ecbe285b9874cd298e5b32d706f901f",
+  "scope": "Static02 A2 exact-config only; preserves both E verdicts, no replay or regeneration",
+  "observations": "repeat0 native ECMP coverage; repeat1 native reachability fail vs Batfish pass; configs byte-identical",
+  "checks": {
+    "both_real_reviewed_artifacts_accepted": true,
+    "different_hash_rejected": true,
+    "different_task_rejected": true,
+    "shell_syntax": "pass",
+    "native_supervisor_run": "not_run_requires_terminal_sudo"
+  },
+  "source_sha256": {
+    "ops/continue_dev_hybrid.py": "d9a5d338ac8a33069f0e4a84afcbcc9dbaa7519073242529062940151644023d",
+    "ops/continue_dev_hybrid.sh": "8633073b793c101b6eab28586b3eed14ade6b3c1cb7a1108b4e344260d060266"
+  }
+}

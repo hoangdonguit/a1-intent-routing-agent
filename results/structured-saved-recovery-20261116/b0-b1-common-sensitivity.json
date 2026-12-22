@@ -1,0 +1,682 @@
+{
+  "scope": "B0/B1one-shot only, predeclared12/24cases; newBF+archivedlab on path, unchanged original static endpoint. Not independent newruns; no agent extrapolation.",
+  "original_primary_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+  "paired": {
+    "comparison": "B1-B0",
+    "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+    "mean_difference": -0.8333333333333334,
+    "ci95": [
+      -1,
+      -0.5833333333333334
+    ],
+    "samples": 10000,
+    "seed": 539,
+    "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+    "paired_cases": 12,
+    "paired_trials": 36,
+    "status_by_method": {
+      "B1": {
+        "pass": 6,
+        "fail": 30
+      },
+      "B0": {
+        "pass": 36
+      }
+    },
+    "case_better_equal_worse": [
+      0,
+      2,
+      10
+    ]
+  },
+  "records": [
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_01",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "task_group": "static",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "unchanged original static endpoint"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 0,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-0/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 1,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-1/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B0",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "pass",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-2/result.json"
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "task_group": "path_regression",
+      "method": "B1",
+      "repeat": 2,
+      "input_mode": "structured",
+      "status": "fail",
+      "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-2/result.json"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+--- a/synet/synthesis3.py
++++ b/synet/synthesis3.py
+@@ -233,6 +233,11 @@
+         return c
+ 
+     def _get_function_vals(self, func, model):
++        # Compatibility: newer Z3 uses symbolic else expressions. Enumerate only
++        # finite static/Fwd domains rather than dropping those true tuples.
++        if str(func) in ('SetStaticRoute', 'Fwd'):
++            return [list(args) + [z3.BoolVal(True)]
++                    for args, truth in self.evaluate_function(func, model) if truth] + ['False']
+         """Recursively go through the model to get the values of a function"""
+         vals = []
+         if model[func] is None:

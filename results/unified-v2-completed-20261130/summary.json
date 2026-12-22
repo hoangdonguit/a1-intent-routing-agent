@@ -1,0 +1,251 @@
+{
+  "version": "unified-public-bgp-v2-located-errors",
+  "completed": 6,
+  "counts": {
+    "fail": 6
+  },
+  "calls": 14,
+  "schema_valid": 14,
+  "materialized": 0,
+  "full_verification_reached": 0,
+  "model_repair_successes": 0,
+  "same_plan_as_v1": 14,
+  "metrics_total": {
+    "input_tokens": 60932,
+    "output_tokens": 25386,
+    "api_total_seconds": 4429.908313403001,
+    "api_load_seconds": 4.407596499000001,
+    "api_prompt_eval_seconds": 23.650548999,
+    "api_eval_seconds": 4397.614445
+  },
+  "http_seconds_total": 4429.923097390958,
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/unified-dev-20261130-v2-01/session-1796045606644246985"
+  },
+  "inflight": null,
+  "primary_updated": false,
+  "comparisons": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "round": 0,
+      "same_plan_A1_A2": true,
+      "same_request_messages": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "round": 1,
+      "same_plan_A1_A2": true,
+      "same_request_messages": false
+    },
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "round": 2,
+      "same_plan_A1_A2": true,
+      "same_request_messages": false
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "round": 0,
+      "same_plan_A1_A2": true,
+      "same_request_messages": true
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "round": 1,
+      "same_plan_A1_A2": true,
+      "same_request_messages": false
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "round": 2,
+      "same_plan_A1_A2": true,
+      "same_request_messages": false
+    }
+  ],
+  "records": [
+    {
+      "trajectory": "dev_ebgp_prefix_01--B1--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "a9e90ad7f4a168ffc48d2b5ae50a5407b59ad23b6da70efbd853c3f34c2793c0",
+      "same_plan_as_v1": true,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "wire_hash": "a9e90ad7f4a168ffc48d2b5ae50a5407b59ad23b6da70efbd853c3f34c2793c0",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--B1--0/round-0",
+      "payload_sha256": "6fd6504a79afa99182a1a8e2fae20f62adaebb1e1569b86d8970ebfae193e702"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "wire_hash": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A1--0/round-0",
+      "payload_sha256": "6fd6504a79afa99182a1a8e2fae20f62adaebb1e1569b86d8970ebfae193e702"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 1,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "5883f8c30f23136a45b3ef97fe6649fecf84a728a33ef630ff99bf6799c98619",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "feedback_delivered": "A1",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A1--0/round-1",
+      "payload_sha256": "a1294cf04cdd427faab7790cef1539d3d2f740d962dc30341f2aa5c2ec18fd1b"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A1--0",
+      "round": 2,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "aaa76d1396204708d75d44e7d15ddb224cc2cddd9a27c1616b99c669797b2697",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "feedback_delivered": "A1",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A1--0/round-2",
+      "payload_sha256": "d06a513212f9e7f00ba99e2c195c9601471bdc3bca3faf78071c94bea395ade0"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "c333c1fbc8514896c8a011a811111d65bb6d53d411d19e0e4e79d36ed06b5fa3",
+      "wire_hash": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A2--0/round-0",
+      "payload_sha256": "6fd6504a79afa99182a1a8e2fae20f62adaebb1e1569b86d8970ebfae193e702"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 1,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "98b0fb7adfe234ea67b2b395953d8eccc60d27c2f99916bc60dabb63ae346246",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "feedback_delivered": "A2",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A2--0/round-1",
+      "payload_sha256": "27673b997456281de5345d86480377ec82d4923d1b662d2232074fdf3ffde840"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_01--A2--0",
+      "round": 2,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "e778e038ea404650f34b6549007e21b1f2526a9b7e0de0792e79fdad80e7f6e9",
+      "same_plan_as_v1": true,
+      "messages_hash": "985cb5005f635f10f1de70042e90cdf42649eb99bd53debb39fff0563fb53a16",
+      "wire_hash": "4718d01c583eafe3e457df05ef49b032ca0bd570e2c609529715c55878b9a701",
+      "feedback_delivered": "A2",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_01--A2--0/round-2",
+      "payload_sha256": "801d5611a32fb368f3b554e88320a88d802e656e7478e9b45499e7582c003bdd"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--B1--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "ffaa03efc576c96163f42225f502cb1cad5089be79e0a391968a0ec55ad37bd1",
+      "same_plan_as_v1": true,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "wire_hash": "ffaa03efc576c96163f42225f502cb1cad5089be79e0a391968a0ec55ad37bd1",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--B1--0/round-0",
+      "payload_sha256": "c84d9004bdd1279dfe53be3e6b02049f6942c1056f32c18fa5057364fb0fa99c"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "wire_hash": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A1--0/round-0",
+      "payload_sha256": "c84d9004bdd1279dfe53be3e6b02049f6942c1056f32c18fa5057364fb0fa99c"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 1,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "b29f7a6a8dad031f0c9ca7ca02fb83690b0cf0c4fdc367b29cd3e01e3d479914",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "feedback_delivered": "A1",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A1--0/round-1",
+      "payload_sha256": "531fbf5bf3a3c84b44d0d8c250a7ebc890b20373f5e1390ce495555dbb4e5132"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A1--0",
+      "round": 2,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "22f651353e8683583fe9f525de6599a74809400bc18c10e144cb4bcf42a36c5a",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "feedback_delivered": "A1",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A1--0/round-2",
+      "payload_sha256": "ac5312e4026e28b78c5b955a8eaa34f75dffa1e54fc511ac8b17c9d62cd02c2d"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 0,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "d80696af2a11370190a2cfb692bddcd34f428c0bc22c21158624ae7abe052c05",
+      "wire_hash": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "feedback_delivered": null,
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A2--0/round-0",
+      "payload_sha256": "c84d9004bdd1279dfe53be3e6b02049f6942c1056f32c18fa5057364fb0fa99c"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 1,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "45d506b9e9a62bcf2bc6a8b48853c0b216332108a6522cee640cd5c70b67edde",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "feedback_delivered": "A2",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A2--0/round-1",
+      "payload_sha256": "66c3c1474a95833f66eca406441467ca44f4a30e6a19b440d6289a86cba16d08"
+    },
+    {
+      "trajectory": "dev_ebgp_prefix_02--A2--0",
+      "round": 2,
+      "schema_valid": true,
+      "materialized": false,
+      "plan_sha256": "f7786ded4ccb9f31c77eff5a04bcb2821703e97a2e603f890a82f2b0675b8907",
+      "same_plan_as_v1": true,
+      "messages_hash": "50333c80516f074b96edded55650250395732f0861952533f775b319c0ce7851",
+      "wire_hash": "6463904b6c0f049c346e08fc10b8c1fde7157a49427c6f40e1e13c610e9b297f",
+      "feedback_delivered": "A2",
+      "source": "runs/unified-dev-20261130-v2-01/trials/dev_ebgp_prefix_02--A2--0/round-2",
+      "payload_sha256": "6d25ab6817dccb44847dfcba259bd8f43231083bfe22063837f5d2262d8dbab4"
+    }
+  ],
+  "conclusion": "Located A2 feedback delivered, but generated plans match A1 after repairs; no observed effectiveness improvement. All fail at undefined policy references before FRR."
+}

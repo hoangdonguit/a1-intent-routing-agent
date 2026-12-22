@@ -1,0 +1,740 @@
+{
+  "version": "fixed-denominator-case-cluster-v1",
+  "input_mode": "structured",
+  "source": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/results.json",
+  "source_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+  "note": "Supplement; old scoreable-sensitivity reports and primary statuses unchanged",
+  "records": [
+    {
+      "comparison": "A1-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 24,
+      "paired_trials": 72,
+      "status_by_method": {
+        "A1": {
+          "pass": 3,
+          "fail": 51,
+          "environment_error": 18
+        },
+        "B1": {
+          "pass": 3,
+          "fail": 51,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        24,
+        0
+      ],
+      "task_group": "all",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A1-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "fail": 18
+        },
+        "B1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ebgp_prefix",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A1-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "fail": 18
+        },
+        "B1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ospf",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A1-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "environment_error": 18
+        },
+        "B1": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A1-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "pass": 3,
+          "fail": 15
+        },
+        "B1": {
+          "pass": 3,
+          "fail": 15
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "static",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 24,
+      "paired_trials": 72,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 38,
+          "environment_error": 31
+        },
+        "B1": {
+          "pass": 3,
+          "fail": 51,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        24,
+        0
+      ],
+      "task_group": "all",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "environment_error": 10,
+          "fail": 8
+        },
+        "B1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ebgp_prefix",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "fail": 18
+        },
+        "B1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ospf",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "environment_error": 18
+        },
+        "B1": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-B1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 12,
+          "environment_error": 3
+        },
+        "B1": {
+          "pass": 3,
+          "fail": 15
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "static",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-A1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 24,
+      "paired_trials": 72,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 38,
+          "environment_error": 31
+        },
+        "A1": {
+          "pass": 3,
+          "fail": 51,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        24,
+        0
+      ],
+      "task_group": "all",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-A1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "environment_error": 10,
+          "fail": 8
+        },
+        "A1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ebgp_prefix",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-A1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "fail": 18
+        },
+        "A1": {
+          "fail": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "ospf",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-A1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "environment_error": 18
+        },
+        "A1": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "A2-A1",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 12,
+          "environment_error": 3
+        },
+        "A1": {
+          "pass": 3,
+          "fail": 15
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "static",
+      "scope": "all 24 cases"
+    },
+    {
+      "comparison": "B1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.4166666666666667,
+      "ci95": [
+        -0.5,
+        -0.25
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 12,
+      "paired_trials": 36,
+      "status_by_method": {
+        "B1": {
+          "pass": 3,
+          "fail": 15,
+          "environment_error": 18
+        },
+        "B0": {
+          "pass": 18,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        7,
+        5
+      ],
+      "task_group": "all",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "B1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "B1": {
+          "environment_error": 18
+        },
+        "B0": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "B1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.8333333333333334,
+      "ci95": [
+        -1,
+        -0.5
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "B1": {
+          "pass": 3,
+          "fail": 15
+        },
+        "B0": {
+          "pass": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        1,
+        5
+      ],
+      "task_group": "static",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.4166666666666667,
+      "ci95": [
+        -0.5,
+        -0.25
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 12,
+      "paired_trials": 36,
+      "status_by_method": {
+        "A1": {
+          "pass": 3,
+          "fail": 15,
+          "environment_error": 18
+        },
+        "B0": {
+          "pass": 18,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        7,
+        5
+      ],
+      "task_group": "all",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "environment_error": 18
+        },
+        "B0": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A1-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.8333333333333334,
+      "ci95": [
+        -1,
+        -0.5
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A1": {
+          "pass": 3,
+          "fail": 15
+        },
+        "B0": {
+          "pass": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        1,
+        5
+      ],
+      "task_group": "static",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A2-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.4166666666666667,
+      "ci95": [
+        -0.5,
+        -0.25
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 12,
+      "paired_trials": 36,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 12,
+          "environment_error": 21
+        },
+        "B0": {
+          "pass": 18,
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        7,
+        5
+      ],
+      "task_group": "all",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A2-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "environment_error": 18
+        },
+        "B0": {
+          "environment_error": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        6,
+        0
+      ],
+      "task_group": "path_regression",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    },
+    {
+      "comparison": "A2-B0",
+      "estimand": "verified success, fixed denominator; env is not verified success, NOT relabeled routing failure",
+      "mean_difference": -0.8333333333333334,
+      "ci95": [
+        -1,
+        -0.5
+      ],
+      "samples": 10000,
+      "seed": 539,
+      "bootstrap_unit": "case within task group, all 3 repeats and methods retained",
+      "paired_cases": 6,
+      "paired_trials": 18,
+      "status_by_method": {
+        "A2": {
+          "pass": 3,
+          "fail": 12,
+          "environment_error": 3
+        },
+        "B0": {
+          "pass": 18
+        }
+      },
+      "case_better_equal_worse": [
+        0,
+        1,
+        5
+      ],
+      "task_group": "static",
+      "scope": "predeclared SyNET static/path 12/24 cases"
+    }
+  ]
+}

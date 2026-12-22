@@ -1,0 +1,235 @@
+{
+  "version": "dev-hybrid-calibration-audit-v1",
+  "controls": [
+    {
+      "control": "dev_static_01--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_static_01--reference/evaluation/result.json",
+      "result_sha256": "54b7e4271f3f9ee8f49cd340deecc3b0055d97f459a4d6b4e903ff09656095df",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 44
+    },
+    {
+      "control": "dev_static_01--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_static_01--fault/evaluation/result.json",
+      "result_sha256": "b518dd0756f9900d5979fd4f3c8f796b24e4b687276c487830919ace0507023c",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 44
+    },
+    {
+      "control": "dev_static_02--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_static_02--reference/evaluation/result.json",
+      "result_sha256": "b7a5016b1c38beaef4d94f6c78f9778908487e13ada0efdc85315bc83218ff3f",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 44
+    },
+    {
+      "control": "dev_static_02--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_static_02--fault/evaluation/result.json",
+      "result_sha256": "29730b123103aa32fdc0142ac709d8512d92cafd5f73bd966eb76c2f58938683",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 44
+    },
+    {
+      "control": "dev_ospf_01--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ospf_01--reference/evaluation/result.json",
+      "result_sha256": "26adc00b409a70bac892f598e1f8d19ae5250c4476e9d643084701ac975e1dcc",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 54
+    },
+    {
+      "control": "dev_ospf_01--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ospf_01--fault/evaluation/result.json",
+      "result_sha256": "77c5b7bc499c816c66670f19a01b99b1a3990fec873fc0ae03409a267e0d3c09",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 54
+    },
+    {
+      "control": "dev_ospf_02--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ospf_02--reference/evaluation/result.json",
+      "result_sha256": "242e2a490934475abd94e7f1b966125cec7b68eb1f0923c68596063d637db171",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 54
+    },
+    {
+      "control": "dev_ospf_02--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ospf_02--fault/evaluation/result.json",
+      "result_sha256": "0c74d32f31c307e83fe5a4d051ea48af7db6189e7facd0a0b2740464098d3fa5",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 54
+    },
+    {
+      "control": "dev_ebgp_prefix_01--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ebgp_prefix_01--reference/evaluation/result.json",
+      "result_sha256": "ff71f383268b0e090a5eeba2198e39d6049c44428046ccfa2d04331199ca473e",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass",
+        "bgp_export_tester": "pass"
+      },
+      "evidence_references": 76
+    },
+    {
+      "control": "dev_ebgp_prefix_01--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ebgp_prefix_01--fault/evaluation/result.json",
+      "result_sha256": "fbdde31b9aae925570d1e98085e215695a5bb715f357d11da1d5df0d1ba771ed",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail",
+        "bgp_export_tester": "pass"
+      },
+      "evidence_references": 76
+    },
+    {
+      "control": "dev_ebgp_prefix_02--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ebgp_prefix_02--reference/evaluation/result.json",
+      "result_sha256": "ccf1c1d709f6ccce7825c9d5ddf28dd45e7582df7a04e0028b64a14c9c35b4d6",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass",
+        "bgp_export_tester": "pass"
+      },
+      "evidence_references": 130
+    },
+    {
+      "control": "dev_ebgp_prefix_02--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_ebgp_prefix_02--fault/evaluation/result.json",
+      "result_sha256": "27433ca19c15a309b26fb026e017cc1ed55bd263aa3e0ba0fe5ed602c590f5eb",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail",
+        "bgp_export_tester": "fail"
+      },
+      "evidence_references": 130
+    },
+    {
+      "control": "dev_path_regression_01--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_path_regression_01--reference/evaluation/result.json",
+      "result_sha256": "601d88f0caa0f61e6ef0843d20ef54836d433d87c2b9c20110fdfd7660f0763d",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 61
+    },
+    {
+      "control": "dev_path_regression_01--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_path_regression_01--fault/evaluation/result.json",
+      "result_sha256": "d182819390b42d63a52bc9c0fa2f8d896e922ecf4f2063725125a99b1869a410",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 61
+    },
+    {
+      "control": "dev_path_regression_02--reference",
+      "status": "pass",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_path_regression_02--reference/evaluation/result.json",
+      "result_sha256": "5f072967f0472546ee3edc6664cbd936a99b0d90e54258ee7b95e7f7bc5a8bdc",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "evidence_references": 61
+    },
+    {
+      "control": "dev_path_regression_02--fault",
+      "status": "fail",
+      "result": "runs/dev-hybrid-20261124-02/calibration/dev_path_regression_02--fault/evaluation/result.json",
+      "result_sha256": "4db8b3d1783383feb1893fc0b38d8f5f722e0f8f909c1b1a8b08e2157c8d3fb5",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "evidence_references": 61
+    }
+  ],
+  "positive_pass": 8,
+  "negative_detected": 8,
+  "environment_errors": 0,
+  "disagreements": 0,
+  "missing_evidence": [],
+  "restore": {
+    "status": "pass",
+    "session": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/dev-hybrid-20261124-02/session-1795481335659005582"
+  },
+  "model_calls": 0,
+  "primary_updated": false,
+  "scope": "8 reference and8 targeted fault controls, not exhaustive verifier correctness or model efficacy",
+  "freeze": {
+    "file": "runs/dev-hybrid-20261124-02/freeze.json",
+    "sha256": "16c15ebe7793f917ca05e7cda0c09119d1a83eec9b3fbd5829f748d20eea4b0f",
+    "manifest_sha256": "1f33691f6c721a3d525207d9d28f3030ed10d2425955d955ae08ee3b64d0e695",
+    "artifact_count": 5484
+  }
+}

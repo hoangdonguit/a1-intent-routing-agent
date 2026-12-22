@@ -1,0 +1,193 @@
+{
+  "scope": "2 dev candidates, one independent repair per saved v8 initial config with calibrated FRR feedback; not official evaluation; no lab applied",
+  "counts": {
+    "pass": 0,
+    "fail": 2,
+    "environment_error": 0
+  },
+  "total_input_tokens": 14226,
+  "total_output_tokens": 4589,
+  "total_generation_http_seconds": 1284.422598344001,
+  "records": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "status": "fail",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "batfish_verifier": "fail"
+      },
+      "metrics": {
+        "input_tokens": 7114,
+        "output_tokens": 2419,
+        "api_total_seconds": 705.655991063,
+        "api_load_seconds": 4.595022507,
+        "api_prompt_eval_seconds": 7.651801,
+        "api_eval_seconds": 693.389252
+      },
+      "http_seconds": 705.6566812140009,
+      "tool_seconds": 8.727364186999694,
+      "total_seconds": 714.3851542450011,
+      "within_context": true,
+      "changed_routers": [
+        "R3.conf",
+        "R2.conf",
+        "R1.conf",
+        "R5.conf",
+        "R4.conf",
+        "R6.conf"
+      ],
+      "violations": [
+        {
+          "device": "R1",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R1",
+          "property": "prefix:192.168.3.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.1.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.3.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.1.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.3.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R4",
+          "property": "prefix:192.168.1.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R4",
+          "property": "prefix:192.168.3.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R5",
+          "property": "prefix:192.168.1.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R5",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R6",
+          "property": "prefix:192.168.1.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R6",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "H1",
+          "property": "traffic:0:reachability",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "H1",
+          "property": "traffic:0:path",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "H2",
+          "property": "traffic:1:reachability",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "H2",
+          "property": "traffic:1:path",
+          "tool": "batfish_verifier"
+        }
+      ],
+      "record": "runs/bgp-policy-repair-v2-20261117/generation/dev_ebgp_prefix_01/record.json",
+      "record_sha256": "685888a9e984444cfb0dab4a6c64ddc6ea527c5e2feb04f5e966e06e28124fb2"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "status": "fail",
+      "tools": {
+        "syntax_checker": "fail"
+      },
+      "metrics": {
+        "input_tokens": 7112,
+        "output_tokens": 2170,
+        "api_total_seconds": 578.765265169,
+        "api_load_seconds": 0.000856716,
+        "api_prompt_eval_seconds": 7.189102,
+        "api_eval_seconds": 571.064128
+      },
+      "http_seconds": 578.7659171300002,
+      "tool_seconds": 6.626996072000111,
+      "total_seconds": 585.3940009059988,
+      "within_context": true,
+      "changed_routers": [
+        "R4.conf"
+      ],
+      "violations": [
+        {
+          "device": "R1",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        },
+        {
+          "device": "R2",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        },
+        {
+          "device": "R3",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        },
+        {
+          "device": "R4",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        },
+        {
+          "device": "R5",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        },
+        {
+          "device": "R6",
+          "property": "bgp_policy_references",
+          "tool": "syntax_checker"
+        }
+      ],
+      "record": "runs/bgp-policy-repair-v2-20261117/generation/dev_ebgp_prefix_02/record.json",
+      "record_sha256": "deae210e772e664a0d090c280410aff366273363adb5e60c5eaa8d5702acfee9"
+    }
+  ],
+  "interpretation": "BGP01 fixes missing route-map definitions but filters required LANs; BGP02 changes R4 only, still missing definitions on all six routers. No timeout, truncation or model/context mismatch observed. Do not run lab or repeat same request."
+}

@@ -1,0 +1,84 @@
+{
+  "status": "verified_pass",
+  "source_run": "runs/benchmark-guard-live-20261113-01",
+  "scenarios": [
+    {
+      "scenario": "fresh-start",
+      "stage": "before_trial",
+      "results_count": 0,
+      "readiness_report": "runs/benchmark-guard-live-20261113-01/fresh-start/health-evaluation_path_regression_01-B0-0-1794520150330998909/query/report.json",
+      "readiness_status": "environment_error",
+      "next_trial_absent": true
+    },
+    {
+      "scenario": "resume",
+      "stage": "after_trial",
+      "results_count": 2,
+      "readiness_report": "runs/benchmark-guard-live-20261113-01/resume/health-evaluation_path_regression_01-B0-1-1794520171836350323/query/report.json",
+      "readiness_status": "pass",
+      "next_trial_absent": true
+    }
+  ],
+  "restores": [
+    {
+      "scenario": "fresh_start_unavailable_before_trial",
+      "summary": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/sixrouter/evidence/20261113T044910-778186+0700-six-destroy/summary.json",
+      "status": "pass",
+      "at": "2026-11-13T04:49:11.342958+07:00",
+      "commands": 2,
+      "all_exit_zero": true
+    },
+    {
+      "scenario": "fresh_start_unavailable_before_trial",
+      "summary": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/triangle3/evidence/20261113T044911-399143+0700-benchmark-experiment-final-restore/summary.json",
+      "status": "pass",
+      "at": "2026-11-13T04:49:27.783401+07:00",
+      "commands": 89,
+      "all_exit_zero": true
+    },
+    {
+      "scenario": "resume_real_query_then_actual_transport_outage",
+      "summary": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/sixrouter/evidence/20261113T045003-098258+0700-six-destroy/summary.json",
+      "status": "pass",
+      "at": "2026-11-13T04:50:03.687040+07:00",
+      "commands": 2,
+      "all_exit_zero": true
+    },
+    {
+      "scenario": "resume_real_query_then_actual_transport_outage",
+      "summary": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/triangle3/evidence/20261113T045003-721334+0700-benchmark-experiment-final-restore/summary.json",
+      "status": "pass",
+      "at": "2026-11-13T04:50:20.179329+07:00",
+      "commands": 89,
+      "all_exit_zero": true
+    }
+  ],
+  "restore_command_count": 182,
+  "final_Batfish_recovery": {
+    "status": "pass",
+    "at": "2026-11-13T04:50:24.030076+07:00",
+    "euid": 0,
+    "interpreter": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/batfish-venv/bin/python",
+    "endpoint": "127.0.0.1:9996",
+    "versions": {
+      "Batfish": "2026.11.09.3904",
+      "api_version": "0.0.0"
+    },
+    "image_reference": "batfish/batfish@sha256:105a13d2f6581c7eb82cc36c413c09cdb81044f210f9155f5bf1d148aa726dbb",
+    "image_id": "sha256:b77e52fd1ab80efcb33b47b3405bf8d899a14edc5d536ba679a77e9838c68dc9",
+    "container_id": "0d77afc290cbb6514bc61abdd875269a1313f4d88bdb1e62672fe3b491027255",
+    "snapshot_name": "health-98a8fcf8058d641db5c533a7e83da60a682d1a75d236fd7d99ac4dac036d502b",
+    "route_rows": 20,
+    "reference": "dev_static_01",
+    "scope": "real initIssues+routes; infrastructure readiness, not full lab validation"
+  },
+  "integrity": {
+    "protected_unchanged": true,
+    "code_unchanged": true,
+    "primary_results_unchanged": true,
+    "index_unchanged": true
+  },
+  "scope": "real startup/resume outage guard; saved synthesis fixture; no solver/model; no official results added",
+  "phase_decision": "BLOCKED",
+  "remaining_decision": "phase-gate exception with conservative grading, or calibrated grader extension/new freeze; neither applied"
+}

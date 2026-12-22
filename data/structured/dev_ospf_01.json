@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "case_id": "dev_ospf_01",
+  "allowed_protocols": [
+    "ospf"
+  ],
+  "traffic": [
+    {
+      "source": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "destination": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "reachability": true,
+      "required_path": [
+        "H1",
+        "R1",
+        "R2",
+        "H2"
+      ],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    },
+    {
+      "source": {
+        "node": "H2",
+        "interface": "eth0",
+        "ip": "192.168.2.10"
+      },
+      "destination": {
+        "node": "H1",
+        "interface": "eth0",
+        "ip": "192.168.1.10"
+      },
+      "reachability": true,
+      "required_path": [
+        "H2",
+        "R2",
+        "R1",
+        "H1"
+      ],
+      "direction": "forward",
+      "ecmp": "all_paths"
+    }
+  ],
+  "protocol_requirements": [
+    {
+      "node": "R1",
+      "protocol": "ospf",
+      "prefix": "192.168.2.0/24",
+      "next_hop": "10.0.12.2",
+      "area": "0.0.0.0"
+    },
+    {
+      "node": "R2",
+      "protocol": "ospf",
+      "prefix": "192.168.1.0/24",
+      "next_hop": "10.0.12.1",
+      "area": "0.0.0.0"
+    }
+  ],
+  "mutable": [
+    "routing"
+  ],
+  "fixed": [
+    "interface_addressing",
+    "host_gateway"
+  ],
+  "source": "public CaseInput constraints; Vietnamese intent reviewed for equivalence",
+  "ospf": {
+    "area": "0.0.0.0",
+    "interface_costs": {
+      "R1": {
+        "eth1": 10,
+        "eth2": 10,
+        "eth3": 10
+      },
+      "R2": {
+        "eth1": 10,
+        "eth2": 10,
+        "eth3": 10
+      },
+      "R3": {
+        "eth1": 10,
+        "eth2": 10,
+        "eth3": 10
+      }
+    },
+    "passive_host_interfaces": true,
+    "advertise_all_lans": true
+  }
+}

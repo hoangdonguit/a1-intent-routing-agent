@@ -1,0 +1,30 @@
+{
+  "version": "task-aware-dev-v1",
+  "scope": "New composite dev treatment only; no eval tuning, no best-of aggregation",
+  "split": "dev",
+  "input_mode": "vietnamese",
+  "feedback_contract": "explicit-a2-v2",
+  "groups": {
+    "static": {
+      "prompt_path": "prompts/frr-system-v1.txt",
+      "prompt_sha256": "761babde30e5a758987c5f7421d094e00abebc3aec624079b01a14d2cba781dc",
+      "topology_view": "unchanged"
+    },
+    "ospf": {
+      "prompt_path": "prompts/frr-system-v4-explicit-policy.txt",
+      "prompt_sha256": "a56b9f627d9517176c6c668f4a8d5f1383dfd526583ca61832cf048ce08bb165",
+      "topology_view": "unchanged"
+    },
+    "ebgp_prefix": {
+      "prompt_path": "prompts/frr-bgp-v9-deny-sequence.txt",
+      "prompt_sha256": "0f5727b53c48840c9c6a3bb97d85ed64e67874e66ff529596ac6e026b69f89a4",
+      "topology_view": "bgp-host-lans"
+    },
+    "path_regression": {
+      "prompt_path": "prompts/frr-system-v1.txt",
+      "prompt_sha256": "761babde30e5a758987c5f7421d094e00abebc3aec624079b01a14d2cba781dc",
+      "topology_view": "unchanged"
+    }
+  },
+  "readiness_audit": "results/dev-readiness-completed-20261117/audit.json"
+}

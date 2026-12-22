@@ -1,0 +1,8 @@
+{
+  "before_policy_sha256": "be1a1a83ea7311bae4bdefb2f856ab0fad8c8e2e68a87f5045d46bb48fd54beb",
+  "after_policy_sha256": "5b6f8a4531570e72156702eccc0680924049d29915cb34d39ee95e445997fd12",
+  "new_checker_version": "protocol-public-peer-asn-v2",
+  "scope": "Declared numeric remote-as on known physical router links; no missing-peer or inherited/multihop inference; no original verdict changed",
+  "calibration": "results/bgp-policy-round2-20261117/peer-asn-calibration.json",
+  "impact": "results/bgp-policy-round2-20261117/peer-asn-impact.json"
+}

@@ -1,0 +1,29 @@
+{
+  "last_record": "runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-2/round-0/record.json",
+  "last_record_mtime": "2026-11-12T17:41:10.181109+07:00",
+  "restore_pointer": "runs/evaluation-official-structured-continuation-02/restore.json",
+  "restore_pointer_mtime": "2026-11-12T17:41:27.209590+07:00",
+  "results_mtime": "2026-11-12T17:41:27.246055+07:00",
+  "steps": [
+    {
+      "directory": "runs/sixrouter/evidence/20261112T174110-221667+0700-six-destroy",
+      "status": "pass",
+      "at": "2026-11-12T17:41:10.745269+07:00",
+      "command_count": 2,
+      "all_exit_zero": true,
+      "summary_sha256": "1254425500403040365c8f4c1aa7a5b6bfb1879a1325fdca9e1fd68dea68361f",
+      "first_command_at": "2026-11-12T17:41:10.483254+07:00",
+      "last_command_at": "2026-11-12T17:41:10.725204+07:00"
+    },
+    {
+      "directory": "runs/triangle3/evidence/20261112T174110-796882+0700-benchmark-experiment-final-restore",
+      "status": "pass",
+      "at": "2026-11-12T17:41:27.209323+07:00",
+      "command_count": 89,
+      "all_exit_zero": true,
+      "summary_sha256": "920115a361c090ab1b13f3dcc923a96c9cee60778b2008dd4f60a28fc6c7904d",
+      "first_command_at": "2026-11-12T17:41:11.041477+07:00",
+      "last_command_at": "2026-11-12T17:41:27.207313+07:00"
+    }
+  ]
+}

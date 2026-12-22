@@ -1,0 +1,234 @@
+{
+  "scope": "Small extracts from saved official output; no oracle/prompt changes",
+  "wrapper_cases": [
+    {
+      "case_id": "evaluation_static_05",
+      "configs": {
+        "R3": "hostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.13.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.2/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.3.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.13.1 1\nip route 192.168.2.0/24 10.0.12.2 1\nip route 192.168.3.0/24 192.168.3.10/32 1\n",
+        "R2": "hostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.23.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.2.1/24\n no shutdown\nexit\nip route 192.168.1.0/24 10.0.13.2 1\nip route 192.168.3.0/24 10.0.23.2 1\n",
+        "R1": "hostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.1/30\n no shutdown\nexit\ninterface eth2\n ip address 10.0.13.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.1.1/24\n no shutdown\nexit\nip route 192.168.2.0/24 10.0.23.1 1\nip route 192.168.3.0/24 10.0.23.2 1\n"
+      },
+      "snapshot_configs": {
+        "R3.conf": "r3\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.13.2/30\n!\n!\ninterface eth2\n ip address 10.0.23.2/30\n!\n!\ninterface eth3\n ip address 192.168.3.1/24\n!\n!\nip route 192.168.1.0/24 10.0.13.1 1\nip route 192.168.2.0/24 10.0.12.2 1\nip route 192.168.3.0/24 192.168.3.10/32 1\n",
+        "R2.conf": "r2\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.2/30\n!\n!\ninterface eth2\n ip address 10.0.23.1/30\n!\n!\ninterface eth3\n ip address 192.168.2.1/24\n!\n!\nip route 192.168.1.0/24 10.0.13.2 1\nip route 192.168.3.0/24 10.0.23.2 1\n",
+        "R1.conf": "r1\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.0.12.1/30\n!\n!\ninterface eth2\n ip address 10.0.13.1/30\n!\n!\ninterface eth3\n ip address 192.168.1.1/24\n!\n!\nip route 192.168.2.0/24 10.0.23.1 1\nip route 192.168.3.0/24 10.0.23.2 1\n"
+      },
+      "warnings": [
+        {
+          "Filename": "configs/R3.conf",
+          "Line": 21,
+          "Text": "ip route 192.168.3.0/24 192.168.3.10/32 1",
+          "Parser_Context": "[ip_route s_ip statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "source_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_static_05-A2-0/round-2/record.json",
+      "source_sha256": "0e8a14e57eb9cd63532188240605c8efe53a5354eca0dbf180ea4a6d7c26e3ca"
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_01",
+      "configs": {
+        "R3": "hostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.2.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.3.1/30\n no shutdown\nexit\nrouter bgp 65003\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.2.1 remote-as 65002\n neighbor 10.6.3.2 remote-as 65004\n neighbor 10.6.4.1 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n network 10.6.2.0/30\n network 10.6.3.0/30\n exit\n",
+        "R2": "hostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.1.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.2.1/30\n no shutdown\nexit\ninterface eth3\n ip address 10.6.7.1/30\n no shutdown\nexit\nrouter bgp 65002\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.1.1 remote-as 65001\n neighbor 10.6.2.2 remote-as 65003\n neighbor 10.6.3.2 remote-as 65004\n neighbor 10.6.4.2 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.7.2 remote-as 65005\n network 10.6.1.0/30\n network 10.6.2.0/30\n network 10.6.7.0/30\n exit\n",
+        "R1": "hostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.1.1/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.6.2/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.1.1/24\n no shutdown\nexit\nrouter bgp 65001\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.1.2 remote-as 65002\n neighbor 10.6.6.1 remote-as 65006\n network 192.168.1.0/24\n network 10.6.1.0/30\n network 10.6.6.0/30\n exit\n",
+        "R5": "hostname R5\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.4.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.5.1/30\n no shutdown\nexit\ninterface eth3\n ip address 10.6.7.2/30\n no shutdown\nexit\nrouter bgp 65005\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.4.1 remote-as 65004\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n neighbor 10.6.7.1 remote-as 65002\n network 10.6.4.0/30\n network 10.6.5.0/30\n network 10.6.7.0/30\n exit\n",
+        "R4": "hostname R4\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.3.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.4.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.2.1/24\n no shutdown\nexit\nrouter bgp 65004\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.3.1 remote-as 65003\n neighbor 10.6.4.2 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n network 10.6.3.0/30\n network 10.6.4.0/30\n network 192.168.2.0/24\n exit\n",
+        "R6": "hostname R6\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.5.2/30\n no shutdown\nexit\ninterface eth2\n ip address 10.6.6.1/30\n no shutdown\nexit\ninterface eth3\n ip address 192.168.3.1/24\n no shutdown\nexit\nrouter bgp 65006\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.5.1 remote-as 65005\n neighbor 10.6.6.2 remote-as 65001\n neighbor 10.6.7.1 remote-as 65002\n neighbor 10.6.7.2 remote-as 65005\n network 10.6.5.0/30\n network 10.6.6.0/30\n network 192.168.3.0/24\n exit\n"
+      },
+      "snapshot_configs": {
+        "R3.conf": "r3\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R3\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.2.2/30\n!\n!\ninterface eth2\n ip address 10.6.3.1/30\n!\n!\nrouter bgp 65003\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.2.1 remote-as 65002\n neighbor 10.6.3.2 remote-as 65004\n neighbor 10.6.4.1 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n network 10.6.2.0/30\n network 10.6.3.0/30\n!\n",
+        "R2.conf": "r2\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R2\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.1.2/30\n!\n!\ninterface eth2\n ip address 10.6.2.1/30\n!\n!\ninterface eth3\n ip address 10.6.7.1/30\n!\n!\nrouter bgp 65002\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.1.1 remote-as 65001\n neighbor 10.6.2.2 remote-as 65003\n neighbor 10.6.3.2 remote-as 65004\n neighbor 10.6.4.2 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.7.2 remote-as 65005\n network 10.6.1.0/30\n network 10.6.2.0/30\n network 10.6.7.0/30\n!\n",
+        "R1.conf": "r1\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R1\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.1.1/30\n!\n!\ninterface eth2\n ip address 10.6.6.2/30\n!\n!\ninterface eth3\n ip address 192.168.1.1/24\n!\n!\nrouter bgp 65001\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.1.2 remote-as 65002\n neighbor 10.6.6.1 remote-as 65006\n network 192.168.1.0/24\n network 10.6.1.0/30\n network 10.6.6.0/30\n!\n",
+        "R5.conf": "r5\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R5\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.4.2/30\n!\n!\ninterface eth2\n ip address 10.6.5.1/30\n!\n!\ninterface eth3\n ip address 10.6.7.2/30\n!\n!\nrouter bgp 65005\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.4.1 remote-as 65004\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n neighbor 10.6.7.1 remote-as 65002\n network 10.6.4.0/30\n network 10.6.5.0/30\n network 10.6.7.0/30\n!\n",
+        "R4.conf": "r4\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R4\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.3.2/30\n!\n!\ninterface eth2\n ip address 10.6.4.1/30\n!\n!\ninterface eth3\n ip address 192.168.2.1/24\n!\n!\nrouter bgp 65004\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.3.1 remote-as 65003\n neighbor 10.6.4.2 remote-as 65005\n neighbor 10.6.5.2 remote-as 65006\n neighbor 10.6.6.1 remote-as 65006\n network 10.6.3.0/30\n network 10.6.4.0/30\n network 192.168.2.0/24\n!\n",
+        "R6.conf": "r6\n# This file describes the network interfaces\n# ports.conf --\nfrr version 10.7.1\nhostname R6\nservice integrated-vtysh-config\ninterface eth1\n ip address 10.6.5.2/30\n!\n!\ninterface eth2\n ip address 10.6.6.1/30\n!\n!\ninterface eth3\n ip address 192.168.3.1/24\n!\n!\nrouter bgp 65006\n bgp log-neighbor-changes\n no bgp deterministic-med\n neighbor 10.6.5.1 remote-as 65005\n neighbor 10.6.6.2 remote-as 65001\n neighbor 10.6.7.1 remote-as 65002\n neighbor 10.6.7.2 remote-as 65005\n network 10.6.5.0/30\n network 10.6.6.0/30\n network 192.168.3.0/24\n!\n"
+      },
+      "warnings": [
+        {
+          "Filename": "configs/R1.conf",
+          "Line": 21,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/R2.conf",
+          "Line": 21,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/R3.conf",
+          "Line": 17,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/R4.conf",
+          "Line": 21,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/R5.conf",
+          "Line": 21,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/R6.conf",
+          "Line": 21,
+          "Text": "no bgp deterministic-med",
+          "Parser_Context": "[rbnob_default rbno_bgp rb_no bgp_inner s_router_bgp statement frr_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "source_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_01-A2-0/round-1/record.json",
+      "source_sha256": "834a12fa6ea5ebcbdd26ea50e723931b382c554cd003dadd4992df92a02508d6"
+    }
+  ],
+  "bgp_summary_R1": {
+    "routerId": "10.6.1.1",
+    "as": 65001,
+    "vrfId": 0,
+    "vrfName": "default",
+    "tableVersion": 3,
+    "ribCount": 3,
+    "ribMemory": 480,
+    "peerCount": 3,
+    "peerMemory": 70584,
+    "peers": {
+      "10.6.1.2": {
+        "hostname": "R2",
+        "softwareVersion": "n/a",
+        "remoteAs": 65002,
+        "localAs": 65001,
+        "version": 4,
+        "msgRcvd": 4,
+        "msgSent": 4,
+        "tableVersion": 3,
+        "outq": 0,
+        "inq": 0,
+        "peerUptime": "00:01:07",
+        "peerUptimeMsec": 67000,
+        "peerUptimeEstablishedEpoch": 1794451780,
+        "pfxRcd": 0,
+        "pfxSnt": 0,
+        "state": "Established",
+        "peerState": "Policy",
+        "connectionsEstablished": 1,
+        "connectionsDropped": 0,
+        "desc": "R2",
+        "idType": "ipv4"
+      },
+      "10.6.6.1": {
+        "hostname": "R6",
+        "softwareVersion": "n/a",
+        "remoteAs": 65006,
+        "localAs": 65001,
+        "version": 4,
+        "msgRcvd": 4,
+        "msgSent": 4,
+        "tableVersion": 3,
+        "outq": 0,
+        "inq": 0,
+        "peerUptime": "00:01:07",
+        "peerUptimeMsec": 67000,
+        "peerUptimeEstablishedEpoch": 1794451780,
+        "pfxRcd": 0,
+        "pfxSnt": 0,
+        "state": "Established",
+        "peerState": "Policy",
+        "connectionsEstablished": 1,
+        "connectionsDropped": 0,
+        "desc": "R6",
+        "idType": "ipv4"
+      },
+      "10.6.7.1": {
+        "softwareVersion": "n/a",
+        "remoteAs": 65005,
+        "localAs": 65001,
+        "version": 4,
+        "msgRcvd": 0,
+        "msgSent": 0,
+        "tableVersion": 0,
+        "outq": 0,
+        "inq": 0,
+        "peerUptime": "never",
+        "peerUptimeMsec": 0,
+        "pfxRcd": 0,
+        "pfxSnt": 0,
+        "state": "Active",
+        "peerState": "Policy",
+        "connectionsEstablished": 0,
+        "connectionsDropped": 0,
+        "desc": "R5",
+        "idType": "ipv4"
+      }
+    },
+    "failedPeers": 1,
+    "displayedPeers": 3,
+    "totalPeers": 3,
+    "dynamicPeers": 0,
+    "bestPath": {
+      "multiPathRelax": "false"
+    }
+  },
+  "frr_rib_stdout": "{\"10.6.1.0/30\":[{\"protocol\":\"connected\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":4,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"10.6.1.0/30\",\"prefixLen\":30,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":4,\"receivedNexthopGroupId\":4,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3687,\"interfaceName\":\"eth1\",\"active\":true,\"weight\":1}]}]\n,\"10.6.1.1/32\":[{\"protocol\":\"local\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":4,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"10.6.1.1/32\",\"prefixLen\":32,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":4,\"receivedNexthopGroupId\":4,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3687,\"interfaceName\":\"eth1\",\"active\":true,\"weight\":1}]}]\n,\"10.6.6.0/30\":[{\"protocol\":\"connected\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":5,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"10.6.6.0/30\",\"prefixLen\":30,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":5,\"receivedNexthopGroupId\":5,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3705,\"interfaceName\":\"eth2\",\"active\":true,\"weight\":1}]}]\n,\"10.6.6.2/32\":[{\"protocol\":\"local\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":5,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"10.6.6.2/32\",\"prefixLen\":32,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":5,\"receivedNexthopGroupId\":5,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3705,\"interfaceName\":\"eth2\",\"active\":true,\"weight\":1}]}]\n,\"192.168.1.0/24\":[{\"protocol\":\"connected\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":6,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"192.168.1.0/24\",\"prefixLen\":24,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":6,\"receivedNexthopGroupId\":6,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3691,\"interfaceName\":\"eth3\",\"active\":true,\"weight\":1}]}]\n,\"192.168.1.1/32\":[{\"protocol\":\"local\",\"selected\":true,\"destSelected\":true,\"distance\":0,\"metric\":0,\"installed\":true,\"nexthopGroupId\":6,\"vrfId\":0,\"vrfName\":\"default\",\"uptime\":\"00:01:08\",\"prefix\":\"192.168.1.1/32\",\"prefixLen\":32,\"table\":254,\"internalStatus\":16,\"internalFlags\":8,\"internalNextHopNum\":1,\"internalNextHopActiveNum\":1,\"internalNextHopFibInstalledNum\":1,\"installedNexthopGroupId\":6,\"receivedNexthopGroupId\":6,\"nexthops\":[{\"flags\":3,\"fib\":true,\"directlyConnected\":true,\"interfaceIndex\":3691,\"interfaceName\":\"eth3\",\"active\":true,\"weight\":1}]}]\n}\n",
+  "prefix_pair": {
+    "property_id": "R1:prefix:192.168.2.0/24",
+    "observations": [
+      {
+        "device": "R1",
+        "property": "prefix:192.168.2.0/24",
+        "expected": {
+          "node": "R1",
+          "prefix": "192.168.2.0/24",
+          "present": true,
+          "protocol": "bgp"
+        },
+        "observed": [],
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/lab/0697-command.json"
+        ],
+        "status": "fail",
+        "property_id": "R1:prefix:192.168.2.0/24",
+        "tool": "lab_ping_tester"
+      },
+      {
+        "device": "R1",
+        "property": "prefix:192.168.2.0/24",
+        "expected": {
+          "node": "R1",
+          "prefix": "192.168.2.0/24",
+          "present": true,
+          "protocol": "bgp"
+        },
+        "observed": [
+          {
+            "Node": "r1",
+            "VRF": "default",
+            "Network": "192.168.2.0/24",
+            "Next_Hop": "ip 10.6.1.2",
+            "Protocol": "bgp",
+            "Metric": 0,
+            "Admin_Distance": 20,
+            "Tag": null
+          }
+        ],
+        "status": "pass",
+        "evidence": [
+          "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/batfish/routes-4.json"
+        ],
+        "property_id": "R1:prefix:192.168.2.0/24",
+        "tool": "batfish_verifier"
+      }
+    ]
+  },
+  "source_result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-03/evaluation_ebgp_prefix_03-A2-0/round-1/evaluation/result.json",
+  "source_result_sha256": "5eea1a4a9c11b00cf8126ce0e4f31018bf6da353e5b92231b3d57411af513420"
+}

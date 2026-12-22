@@ -1,0 +1,379 @@
+{
+  "version": "compact-feedback-parser-review-v1",
+  "scope": "new dev diagnostics only, no campaign/primary verdict updates",
+  "model_calls": 2,
+  "full_pass_added": 0,
+  "compact_feedback_tests": 3,
+  "diagnostics": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "preflight": {
+        "prompt_tokens": 5314,
+        "rendered_sha256": "3588f795938b6925c14b358d3b04919f052700efeaad2521f2cd89d7cf53eb1b",
+        "version": "qwen25-ollama-system-collation-v1",
+        "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "context_limit": 12288,
+        "reserved_output": 3072,
+        "margin": 64,
+        "within_budget": true
+      },
+      "summary": {
+        "case_id": "dev_ebgp_prefix_01",
+        "version": "compact-observed-feedback-v2",
+        "status": "fail",
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "metrics": {
+          "input_tokens": 5314,
+          "output_tokens": 495,
+          "api_total_seconds": 91.589561306,
+          "api_load_seconds": 4.632446507,
+          "api_prompt_eval_seconds": 9.141111,
+          "api_eval_seconds": 77.792521
+        },
+        "missing_metrics": {},
+        "http_seconds": 91.59042389702518,
+        "raw_ir_schema_valid": true,
+        "error": "Duplicate originated prefix",
+        "gate": "output_or_materialization"
+      },
+      "duplicate_actions": [
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R1",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R1",
+          "prefix": "192.168.3.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R2",
+          "prefix": "192.168.1.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R2",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R2",
+          "prefix": "192.168.3.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R3",
+          "prefix": "192.168.1.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R3",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R3",
+          "prefix": "192.168.3.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R4",
+          "prefix": "192.168.1.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R4",
+          "prefix": "192.168.3.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R5",
+          "prefix": "192.168.1.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R5",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R5",
+          "prefix": "192.168.3.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R6",
+          "prefix": "192.168.1.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R6",
+          "prefix": "192.168.2.0/24"
+        }
+      ],
+      "source": "runs/compact-feedback-dev-20261124-01/dev_ebgp_prefix_01",
+      "artifact_sha256": {
+        "loaded-model.json": "e7dc8bc5f7a97d58d925661bf76921cbe769f5ab26279750aef2a80541b0efd2",
+        "summary.json": "b9352bb298b0850dd823c2b8736fda36081275c43b52bb1f1c9183017618a9b3",
+        "wire.json": "85a399ed959510c5ae3a39a602f3a43f4704af5fa2992411a1090fd62f135411",
+        "call-started.json": "058eb219bc543b1d507d415179802a19531cfa181d8149d636e63cc2f82c8dad",
+        "raw-response.json": "3f4faa76dac511c91cf3cd06a9e57dc653376e217ecf337d9f46daed8e120bbe",
+        "payload.json": "dc90b8e9346cd53b35138ce7f50ed1c61acf44efb1b503f0993b3e9a7eca89b8"
+      }
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "preflight": {
+        "prompt_tokens": 4890,
+        "rendered_sha256": "af622c5010ecca0dc584eeba189ca9afa832a7fcfbae78cacc66c78a045d7fa7",
+        "version": "qwen25-ollama-system-collation-v1",
+        "tokenizer_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "context_limit": 12288,
+        "reserved_output": 3072,
+        "margin": 64,
+        "within_budget": true
+      },
+      "summary": {
+        "case_id": "dev_ebgp_prefix_02",
+        "version": "compact-observed-feedback-v2",
+        "status": "fail",
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "metrics": {
+          "input_tokens": 4890,
+          "output_tokens": 123,
+          "api_total_seconds": 26.8745781,
+          "api_load_seconds": 0.001129203,
+          "api_prompt_eval_seconds": 8.115574,
+          "api_eval_seconds": 18.584927
+        },
+        "missing_metrics": {},
+        "http_seconds": 26.87536575301783,
+        "raw_ir_schema_valid": true,
+        "error": "Duplicate originated prefix",
+        "gate": "output_or_materialization"
+      },
+      "duplicate_actions": [
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R1",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R2",
+          "prefix": "192.168.2.0/24"
+        },
+        {
+          "op": "add_origin_prefix",
+          "device_id": "R3",
+          "prefix": "192.168.2.0/24"
+        }
+      ],
+      "source": "runs/compact-feedback-dev-20261124-01/dev_ebgp_prefix_02",
+      "artifact_sha256": {
+        "loaded-model.json": "e68458d602b0aba995a96a13f335762c169a7715c85d6f27f7010fadb61e70b3",
+        "summary.json": "78706dabc6075b37a2ee6e98447ebf76b81323bb00f96a705b24da13e29d8a39",
+        "wire.json": "32a23e38957084b8c296cda6a46d0dcd4fc3b94fdc3b9d8e5fc8f0bb4f613512",
+        "call-started.json": "8f470276d549c8f101a721edd17de013626d8ccc65317f357a5ce0c5e0f0f913",
+        "raw-response.json": "db5ba59ca4f12a9202de3a4aeedfca78f0042db14e32622a8ec50f4a9a4f7044",
+        "payload.json": "ca31873c0632efed723f5fc73c56f2f57a144232602d4784b042bbedbe9d4320"
+      }
+    }
+  ],
+  "parser_controls": {
+    "scope": "offline Batfish controls,0model calls,0lab,not a grader change",
+    "controls": [
+      {
+        "control": "model_original",
+        "status": "environment_error",
+        "parser_findings": [
+          {
+            "device": null,
+            "property": "initIssues",
+            "expected": [],
+            "observed": [
+              {
+                "Nodes": null,
+                "Source_Lines": [
+                  "configs/R1.conf:[12]",
+                  "configs/R2.conf:[12]",
+                  "configs/R3.conf:[12]"
+                ],
+                "Type": "Parse warning",
+                "Details": "interface eth3 is not defined",
+                "Line_Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]"
+              }
+            ],
+            "status": "environment_error",
+            "evidence": [
+              "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/ospf-parser-order-controls-20261124-01/model_original/batfish/initIssues-1.json"
+            ]
+          },
+          {
+            "device": null,
+            "property": "parse_warnings",
+            "expected": [],
+            "observed": [
+              {
+                "Filename": "configs/R1.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              },
+              {
+                "Filename": "configs/R2.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              },
+              {
+                "Filename": "configs/R3.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              }
+            ],
+            "status": "environment_error",
+            "evidence": [
+              "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/ospf-parser-order-controls-20261124-01/model_original/batfish/parseWarning-2.json"
+            ]
+          }
+        ],
+        "config_hashes": {
+          "R1": "78c49fe979ac25b184899bb3f6ba0ce42bd4203bd2066068790a6ddf23698381",
+          "R2": "f42da18c55b77ceabf9b06828ca0514a049408ae3ad57569c5d900150bf4ca44",
+          "R3": "557c12cfefd76797e9b725516ef420f062dc5bdf107e4b05800776d1f52261fd"
+        }
+      },
+      {
+        "control": "model_interfaces_first",
+        "status": "fail",
+        "parser_findings": [],
+        "config_hashes": {
+          "R1": "e0991470305f81d4028517b5fbbd62ac7336406c474f23fdb2c50db18e127f0e",
+          "R2": "f7d5bdf5ab42e89644956a7f7ba627cabd1db7fe273e33998515252a53cdac2f",
+          "R3": "17881e51ac7b74ddb9ce41f7583686aa79ed10cc6f106dd6f0ab76223e3a5e30"
+        }
+      },
+      {
+        "control": "reference_original",
+        "status": "pass",
+        "parser_findings": [],
+        "config_hashes": {
+          "R1": "9c81bf9c82d81806b32b77588445fcc6140fd01987ae2d8f06ed239f37489251",
+          "R2": "dc85ff426e6cf05cb1db8690a30152c3786b20f2cc4bb10b772bba7f97597273",
+          "R3": "2c9ac79594c09fcb748fe152e34bfa8d17e237719d90c11bce5d1241d5e876fd"
+        }
+      },
+      {
+        "control": "reference_router_first",
+        "status": "environment_error",
+        "parser_findings": [
+          {
+            "device": null,
+            "property": "initIssues",
+            "expected": [],
+            "observed": [
+              {
+                "Nodes": null,
+                "Source_Lines": [
+                  "configs/R1.conf:[12]",
+                  "configs/R2.conf:[12]",
+                  "configs/R3.conf:[12]"
+                ],
+                "Type": "Parse warning",
+                "Details": "interface eth3 is not defined",
+                "Line_Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]"
+              }
+            ],
+            "status": "environment_error",
+            "evidence": [
+              "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/ospf-parser-order-controls-20261124-01/reference_router_first/batfish/initIssues-1.json"
+            ]
+          },
+          {
+            "device": null,
+            "property": "parse_warnings",
+            "expected": [],
+            "observed": [
+              {
+                "Filename": "configs/R1.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              },
+              {
+                "Filename": "configs/R2.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              },
+              {
+                "Filename": "configs/R3.conf",
+                "Line": 12,
+                "Text": "eth3",
+                "Parser_Context": "[ropi_interface_name ro_passive_interface s_router_ospf statement frr_configuration]",
+                "Comment": "interface eth3 is not defined"
+              }
+            ],
+            "status": "environment_error",
+            "evidence": [
+              "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/ospf-parser-order-controls-20261124-01/reference_router_first/batfish/parseWarning-2.json"
+            ]
+          }
+        ],
+        "config_hashes": {
+          "R1": "599d98941e3aee7158c9a9399864fc61c09e4a2f850c394adcbd87414e3f5bd5",
+          "R2": "ceba31fa66065de64e878ba482c22f3d737885f3c48d68677c534d171fd2c5da",
+          "R3": "274dbdcc689edfca8c550e3064d7b00fd31eb1fe34097ed010daf6e46d4f11e9"
+        }
+      }
+    ]
+  },
+  "frr_control_syntax": {
+    "scope": "FRR parser/daemon loading only; not native routing equivalence",
+    "controls": [
+      {
+        "control": "model_original",
+        "status": "pass"
+      },
+      {
+        "control": "model_interfaces_first",
+        "status": "pass"
+      },
+      {
+        "control": "reference_original",
+        "status": "pass"
+      },
+      {
+        "control": "reference_router_first",
+        "status": "pass"
+      }
+    ]
+  },
+  "calibrated_observation": "In4controls OSPF/interface order changes Batfish warnings although all configs pass FRR parser/daemon-load. Missing addresses still fail routing after warnings vanish. No universal native-equivalence or new grader acceptance claim.",
+  "grader_changed": false,
+  "frozen_campaign_verified": true,
+  "next_required": [
+    "Feedback wording must distinguish already-configured unsupported origin from a missing prefix; no automatic reinterpretation of add/remove",
+    "New adapter/classification version requires independent positive/negative calibration before use",
+    "No lab replay for duplicate-invalid transactions; preserve negative results"
+  ],
+  "code_sha256": {
+    "src/a1_intent_routing/compact_feedback.py": "3277b36aaef64d2b3555ae2ab63e73269e881d432aafc8827aa8d5b422395d7c",
+    "ops/probe_compact_feedback.py": "49f1eac16a312bb9fd8d0b2193174d84d13ffe0f51a1cad8e9ea79abab21a459",
+    "ops/check_ospf_parser_order.py": "0b7da4f1e3d6035bf4a182d67682f857ed520c0112b15bdd614a0a97930b2ce8",
+    "tests/test_compact_feedback.py": "8c0a170a33239f13994abde7e285c0b87d61e3ebdc10973276ed613f6d54134a"
+  }
+}

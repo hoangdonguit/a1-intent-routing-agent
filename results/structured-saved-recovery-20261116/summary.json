@@ -1,0 +1,1428 @@
+{
+  "version": "structured-saved-endpoints-v3",
+  "adapter_version": "frr-cumulus-default-policy-v3",
+  "scope": "76 predeclared terminal candidates; fresh Batfish + archived exact-config syntax/lab; not full resumed trajectories",
+  "planned": 76,
+  "completed": 76,
+  "first_error": null,
+  "complete": true,
+  "counts": {
+    "environment_error": 1,
+    "fail": 48,
+    "pass": 27
+  },
+  "by_method": {
+    "B0": {
+      "pass": 18
+    },
+    "B1": {
+      "pass": 3,
+      "fail": 15
+    },
+    "A1": {
+      "pass": 3,
+      "fail": 15
+    },
+    "A2": {
+      "environment_error": 1,
+      "fail": 18,
+      "pass": 3
+    }
+  },
+  "remaining_repairs_not_generated": 195,
+  "model_solver_calls": 0,
+  "new_lab_runs": 0,
+  "original_inputs_unchanged": true,
+  "records": [
+    {
+      "case_id": "evaluation_ebgp_prefix_04",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_04-A2-2/round-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_04-A2-2/round-2/record.json",
+      "candidate_sha256": {
+        "R1.conf": "515c227ce0c6827d77b259603b22dfb65a8663a4a73bdd9c501c5627092f2d13",
+        "R2.conf": "f3f430b4741558c3d3e01cb18cba5070016297d05c8069a2234d0f34ce1b43e6",
+        "R3.conf": "1ce9170bd1b918c42f0502e0cc481796c1881a7fe7411e063111c977f2cf4c73",
+        "R4.conf": "13ad17dc32913502b380e1e268549fd31691c12e2c5b4e44edb0c510940e1b07",
+        "R5.conf": "5d21606156ede6f1f574ad7f522f9d128fa2de0a950b860e646a6e36219bd310",
+        "R6.conf": "904410618e0a272e4343aed0b9b567f7b08ef5e7ee413d3868e3ecca9cbcff43"
+      },
+      "parent_repair_index": "2",
+      "remaining_repairs_not_generated": 3,
+      "status": "environment_error",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_04-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_05",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-0/round-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-0/round-1/record.json",
+      "candidate_sha256": {
+        "R1.conf": "6be536502fbfb803f28e3ece58703bf042e37ce3bfffbb55cc041e4c8d63b737",
+        "R2.conf": "4e05f7be988011adb94ce124a1479dff93b61ca1d267eae2617dadccb54310f6",
+        "R3.conf": "e68d38827569d1c334933db6996d4479479dead898cdf7cd26a00240939cc9c1",
+        "R4.conf": "c2a790bc03b6463a5f4659f7148d49416993eb2dcbec64b6944d6d28d9ee3e4c",
+        "R5.conf": "06543def98a1e26df3985c8bbe45c29b93c43a91a0a7552754c3b34862dcb26c",
+        "R6.conf": "54de8335d6583c42e3022eed0455709e96969e99fc72529ef663edb7812afaad"
+      },
+      "parent_repair_index": "1",
+      "remaining_repairs_not_generated": 4,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_05",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-1/round-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-1/round-1/record.json",
+      "candidate_sha256": {
+        "R1.conf": "6be536502fbfb803f28e3ece58703bf042e37ce3bfffbb55cc041e4c8d63b737",
+        "R2.conf": "4e05f7be988011adb94ce124a1479dff93b61ca1d267eae2617dadccb54310f6",
+        "R3.conf": "e68d38827569d1c334933db6996d4479479dead898cdf7cd26a00240939cc9c1",
+        "R4.conf": "c2a790bc03b6463a5f4659f7148d49416993eb2dcbec64b6944d6d28d9ee3e4c",
+        "R5.conf": "06543def98a1e26df3985c8bbe45c29b93c43a91a0a7552754c3b34862dcb26c",
+        "R6.conf": "54de8335d6583c42e3022eed0455709e96969e99fc72529ef663edb7812afaad"
+      },
+      "parent_repair_index": "1",
+      "remaining_repairs_not_generated": 4,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_05",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-2/round-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_ebgp_prefix_05-A2-2/round-1/record.json",
+      "candidate_sha256": {
+        "R1.conf": "6be536502fbfb803f28e3ece58703bf042e37ce3bfffbb55cc041e4c8d63b737",
+        "R2.conf": "4e05f7be988011adb94ce124a1479dff93b61ca1d267eae2617dadccb54310f6",
+        "R3.conf": "e68d38827569d1c334933db6996d4479479dead898cdf7cd26a00240939cc9c1",
+        "R4.conf": "c2a790bc03b6463a5f4659f7148d49416993eb2dcbec64b6944d6d28d9ee3e4c",
+        "R5.conf": "06543def98a1e26df3985c8bbe45c29b93c43a91a0a7552754c3b34862dcb26c",
+        "R6.conf": "54de8335d6583c42e3022eed0455709e96969e99fc72529ef663edb7812afaad"
+      },
+      "parent_repair_index": "1",
+      "remaining_repairs_not_generated": 4,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "4c4eab18fb83a50754806b7bc309b9f93d96cfe3df83dac35ade9090785269cf",
+        "R3.conf": "49245869042fa386364bf9ea47d3d4743e2844f61febf83aa6d411ff20859611"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "4c4eab18fb83a50754806b7bc309b9f93d96cfe3df83dac35ade9090785269cf",
+        "R3.conf": "49245869042fa386364bf9ea47d3d4743e2844f61febf83aa6d411ff20859611"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "4c4eab18fb83a50754806b7bc309b9f93d96cfe3df83dac35ade9090785269cf",
+        "R3.conf": "49245869042fa386364bf9ea47d3d4743e2844f61febf83aa6d411ff20859611"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_01-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "a3981c9009a8b84433b52b25e423d9d853a02557c1f02e68843833900b3bbba5",
+        "R2.conf": "1470c87a24f4f1085108f18bbf3d4a069f13b660f1f7bda1f7e4726d1ec1d180",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "4366a5ed2ddfb877fa3294c8d6874e7d6b4089655e4cc2c0b66c8f7118525f87",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "fcd08480e2f6849b321280eca5310f7b00b1e03c4dd5e3c75af730f159b833d8",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "4366a5ed2ddfb877fa3294c8d6874e7d6b4089655e4cc2c0b66c8f7118525f87",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "4366a5ed2ddfb877fa3294c8d6874e7d6b4089655e4cc2c0b66c8f7118525f87",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_02-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "2c01764997698380a14d3d3d81178912f39dfb33b10583d6479d6d9e1aaf3ea9",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "7e7a74f855579cef15b0e85e0eb047b2f33e41d0059cc098ec416a2fb46d39a5"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "7e7a74f855579cef15b0e85e0eb047b2f33e41d0059cc098ec416a2fb46d39a5"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "7e7a74f855579cef15b0e85e0eb047b2f33e41d0059cc098ec416a2fb46d39a5"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_03-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "ff93a12e27ec1fdea9c2c65f916157e02796aa8306058802a344d611fb5375e0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "69dd945a366afc688dbd8dc44a14fa892bede41d3844d14ed4887cb61ae0d621",
+        "R3.conf": "8edddc43e88d8771cdc16c1263cf82414c09b06959a347d1c29276e0fe30afd1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-01/evaluation_path_regression_04-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "69dd945a366afc688dbd8dc44a14fa892bede41d3844d14ed4887cb61ae0d621",
+        "R3.conf": "8edddc43e88d8771cdc16c1263cf82414c09b06959a347d1c29276e0fe30afd1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "8939fd1c6894b60afef3818de1366209ab81561dd44c052e30f4c4bd94c957b2",
+        "R2.conf": "69dd945a366afc688dbd8dc44a14fa892bede41d3844d14ed4887cb61ae0d621",
+        "R3.conf": "8edddc43e88d8771cdc16c1263cf82414c09b06959a347d1c29276e0fe30afd1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_04-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "b9ec4b51574f9674cb7ae0bd4dbd0313af627bce139f1190ec3ffcb10535fbf3",
+        "R2.conf": "b454acd2840c74e4ee96c2cad3faa00065292873b7407423295f4170ca22ebbb",
+        "R3.conf": "956881eee4cbbb3e6128249c640bf553de3a47938d0a19533787a6b00e8c3c3f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "6775ec066d5446dac6f0cda932c444ca8e72ed8d27d2e095566a5b202542df91",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "6775ec066d5446dac6f0cda932c444ca8e72ed8d27d2e095566a5b202542df91",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "dc31de04057d96c95057c6437b85b8f776d719bbbb8d3bd3b08512e9c90864ae",
+        "R2.conf": "6775ec066d5446dac6f0cda932c444ca8e72ed8d27d2e095566a5b202542df91",
+        "R3.conf": "02f1bf42d50ae4357038334342b8e3172e820d7e541dca0cb76f3355d718309f"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_05-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "5ee43912a1c1b2be177a36ec55f30893438db030336737831671b90200dd60b0",
+        "R2.conf": "321d5c158e3963c935ed09e7e4173ea9e1899985c2aa8c24c1e66f4d4144b042",
+        "R3.conf": "53fac78ef3762a902494245e80eb1b1c94af70cb17b9328d28a65e1204a5f97f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B0",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-0/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "691aa5d251d5a05cd474b19f7155897c86282376c97998c5911c48bdc2af30d1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A1",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A2",
+      "repeat": 0,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-0/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-0/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-0/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B0",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-1/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-1/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "691aa5d251d5a05cd474b19f7155897c86282376c97998c5911c48bdc2af30d1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A1",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A2",
+      "repeat": 1,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-1/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-1/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-1/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B0",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-2/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B0-2/summary.json",
+      "candidate_sha256": {
+        "R1.conf": "e5628cf2ff661570947dc7b30311d90fc40e34becaa8fa98a8f502c973b035e0",
+        "R2.conf": "5613ef256f742eadae93eeba984eb5eedc381395ad3f9419ac489c084534c306",
+        "R3.conf": "691aa5d251d5a05cd474b19f7155897c86282376c97998c5911c48bdc2af30d1"
+      },
+      "parent_repair_index": "",
+      "remaining_repairs_not_generated": 0,
+      "status": "pass",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "B1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-B1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 0,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A1",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A1-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-2/result.json",
+      "disagreements": 0
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "method": "A2",
+      "repeat": 2,
+      "candidate": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-2/round-0/candidate",
+      "parent_record": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/evaluation-official-structured-continuation-02/evaluation_path_regression_06-A2-2/round-0/record.json",
+      "candidate_sha256": {
+        "R1.conf": "63eac7d8acbcb01525ae077d57f335f3ffe6d7982a056099e8084daea856d262",
+        "R2.conf": "d1da4f5ce165a531fc0ae7d8e5fc0f5829db70a08f961a087f815650eb911f3b",
+        "R3.conf": "9c35fa9287ab89220810b84307402871ad65ba7eb2e7d0b112d0029e6034c83f"
+      },
+      "parent_repair_index": "0",
+      "remaining_repairs_not_generated": 5,
+      "status": "fail",
+      "result": "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-2/result.json",
+      "disagreements": 0
+    }
+  ],
+  "source_sha256": {
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/summary.json": "08dffc5bd98a8d6f49accfda97f9fa33d63b86421d8673c1bbf25ae290ac20f6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/plan.json": "3ec76f66c56a086783b7b4c9308e9e9c4207985e281ceb1ee1120477e8ac998b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_04-A2-2/result.json": "fc081021144bad1952b42247babcbc120a6932d5767fd112599123d819678471",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-0/result.json": "97a4ef799c37a5fdde500716271e5198f9e995a6487d19d784867d97e9f81b16",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-1/result.json": "94da3de7ffd1b0342793fdf58f9a67521ef74f6211f52d531d04bebd3c3923ae",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_ebgp_prefix_05-A2-2/result.json": "a9dbd96ec063b441f666f5f08fb9e635a2023d7a88ac6b713c98b886936009f8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-0/result.json": "a242cc0f899f9bbd94e2e27d1e1c043c50e0477afb1c6f1b2a5b067de6c62402",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-0/result.json": "8be3a71d9d068171ae3c2fa10d2eaf8ffeff55148d74a95d920ae93ed26133ce",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-0/result.json": "9a141ff8697aa6018db5185bb95e16988bcad291b03491c25a68407ea1e34c39",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-0/result.json": "69d66c1a74b7dc3be5ffd0a4af84fc3d858af5b117e73b61a4d44bddd14ac32b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-1/result.json": "89d45548e414f818294a8502b4c8fbee661b00753902d560d02d9cb55cf9cb53",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-1/result.json": "f5cbd4e5c896b08b7fdb7fda21d2e6184e628684ada6e3982e1175e8eff1fd17",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-1/result.json": "9fedfa29fdfe30f5c30d9aa2d468cedafa618014a134fbae0e110806784a4309",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-1/result.json": "664c73ea9c1bc64800c2bad6eb47237bee9bcf6e9a84fc220dd36f5d42ba104c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B0-2/result.json": "29cb336859cc52653ce024f8bef435ac21c2584c974fb4a9def00cfa255fa70e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-B1-2/result.json": "b0ae7d26465cda1ae671114adfad052c04a1e765b1b4b0fc7786c1fee0799957",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A1-2/result.json": "53d048c0150c29f97cd442220d95d8323b1756185040a652e0d1993388b5869b",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_01-A2-2/result.json": "7a92f59a419b411dcedb89d12e898ef39395eb96b3b8c978a473bfe6341c8826",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-0/result.json": "0a516e48b73231e5256ae9e2429b0ba837d9b0990ebdb7773f9c27278545d2ef",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-0/result.json": "51aa1b6b1ff79751b0d760481b53d49a53aa18c055722dbd0bd8d15dc62d2a58",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-0/result.json": "fada3d8bdcdd1847edd87e7f5f089f09d2991815e8f0949c51620c9afd754dd7",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-0/result.json": "efdb8b573e3622bf7aa0c4b81d471202af6077848cc0d890b17dc015224c3bd2",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-1/result.json": "966e58bbabf1fd2a657421c5fdd16188385029332203d907e0756970e00f2d61",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-1/result.json": "2353620d474d928e004ae7baade0f909b0dca15327128adba4fb0505ad857a8d",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-1/result.json": "6a4160c46dc99dcf06892f15ede68a12e20a6c85b654533f7bfabe4b59f3bca6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-1/result.json": "309d94f270a4dcf927574506b44ef84ef7ac251364d0903bbc54155eb7b08c51",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B0-2/result.json": "b0feab49b00e3bc1929b10e689bb68213b16e74ebaa3ad2c645569bc7bb48bec",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-B1-2/result.json": "ab7c6dcf9b3e1702e05dabef24775460d75b94e099170613bcc37e07da3a5125",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A1-2/result.json": "b80f1c935a17814a751770277e728e6e24ff00ff9f0a95322523e943a318c2be",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_02-A2-2/result.json": "0ea156d0d5e10009c0a8493a4f88576c839a6f6caaa32d8c9ccc6fefa672bb9e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-0/result.json": "8cde00ed708dfeea40d1a74f94704f35033cd1f1b3a67b2541aca0d2f48bcaae",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-0/result.json": "3d54769e9f7b4c1ccfbb7ffeb06bd191fbdade0480a4e4090c3c98df40246b1c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-0/result.json": "95363067a53a7f1fd44a46b9812585702c5ecf99050527e9430462a7d581f2d3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-0/result.json": "1795a5addccd668dd2ccd2e7c9ebca5422ebe230e102ee084ef690abb7ba6ded",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-1/result.json": "1b48835e927d7c267a5059688a523b51d259dab0d3689281007e83505644ccf0",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-1/result.json": "45867d957cb5da603cfad0650e01cf2b2c820434442be1f9f3389c52fed5e799",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-1/result.json": "9d910e9a0c34ee9f0d9188ef7649a89ac31a59fcb186e2f405f8b1c0f5b4e8e8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-1/result.json": "6247f9b7cf2fc81d0381d06da1ba1379d470a14b17994a249752e2503f5df018",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B0-2/result.json": "5d07034c7d1336235a5ad8a5d68cc14af55a19acf6065ad0ef2498ada0e515c8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-B1-2/result.json": "309bbe926d27ae52a7f5f6f24ae5acbb1b3ae927ca43f3c50858d78bcd1b12af",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A1-2/result.json": "e547833247684905f7dcb9760a9c733f2cf5adc47237009730f34446015c2525",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_03-A2-2/result.json": "04e59f5fc31d720f369f893c26b4f543fe3f8674930314b0efcd6768c8504924",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-0/result.json": "2130250c33e7192ddd9d9f35d37de15e3cff89d65514b2f5a5b6a42e8a115785",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-0/result.json": "fd209f4fa2fcd82f43a310d0a3d7674f652e93a367e6aec8b6826d13080cd297",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-0/result.json": "58e69f6507a2cd65bb038d11019948a2b3f53730715762f0dc555925af340ee4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-0/result.json": "a447c07e5142e7e8eb7ad7ad85bc72980f84d27b65dd059e96ed8d30ef7d8301",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-1/result.json": "38eb987c47b4e3648a44de18cb1cc9e4fb5398a5f73b25414ebb3afa29003c44",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-1/result.json": "e9be8ffe1c704d652f0ca4affa81af6574f582ce051cefca0176c69099b43afb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-1/result.json": "ebb3753f46682a8a5d09b75e6e203201b4eeca16d71dd40a01b25080e701d893",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-1/result.json": "a1449619eace1ee86a8f391f956817478a609f6af4751948a1907a9e8cad5c72",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B0-2/result.json": "3c8d166e2e4f5b8c610ab8f9ae21b2a922f497ae7af24b0674620b18235e3db6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-B1-2/result.json": "d8c127ab87f9cfc47146d32cb4401ea0841f7eba3d8cea84fdd95acaeb1a7abb",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A1-2/result.json": "5aa75e7beeb017902cf999870808f679d1536c603b33708145b66da8afdcfaf1",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_04-A2-2/result.json": "46ff2ccdd8f733f0a1512592227297b5146b1a09b70826ef3f92ca32784d0b42",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-0/result.json": "d10446267d04d31b156c26a394726e7bcc22566c68ff617ca8fcd8936b89b73e",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-0/result.json": "8ad1bf0349949982e30fc71e7fe7666e4201a25d282177799e556adde339dca5",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-0/result.json": "68612dee650dc82df57f8957a2127e6bfc6e959c69a13ba3d10e02aa6617f7db",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-0/result.json": "374958ebf0a30148fc6edfad9889d94eac7c8e44e15793f7e007580f46bfaba3",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-1/result.json": "91a45774837cd26b130f8d9e258cfc919d7afc429009a4c58e3d42fbb3097d79",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-1/result.json": "22d7d9e747a5d734ccff27b0843be30af9dab0fee25d7715c227dfa20db252e2",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-1/result.json": "3be66173d61163b60e2e20eea0d842730cdac16167f37c76716da80fe78eb24a",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-1/result.json": "b7cc0eb3e934373915e4e126493e3d913353d18492d803c58601b9348bc97c78",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B0-2/result.json": "59adb9324099bea3cc2c7c7a3eb6a7e3cbe7f41092581a5e3fe8bf3d7c753c8c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-B1-2/result.json": "d129085fe1d3d097e0d5cb82bf6427e00e3064f5b1f230eef7877b697aedfc80",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A1-2/result.json": "75f9d74b7f64ab07444c4489cd0f4c64f72857196cf8d8d6011475d04fb2b939",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_05-A2-2/result.json": "01b1c8cb905bd1434101719ed4c1d0cf4c812b6b94c725a38e3611ab18ed5ad0",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-0/result.json": "90fd85c977145bfba8e773e89c5f9638efac6223c15a2112652096445882c17c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-0/result.json": "ff8e470dcf797831b3929a9210ac156d8c0f9ac9b4aaf64046dd3001cf544fd8",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-0/result.json": "ef2daa50c887a05dc61fe2f450996bf351f0908bd6f7c8fe6ddef4778313acdc",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-0/result.json": "aeffedd0d74bbaf0d9912217cc0ada39a0d5358c8b8c516bcd0f8b011cb47da6",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-1/result.json": "7feea10bf50256be14649821f357f083e486c31670f118efe8ed86e3b13b92c4",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-1/result.json": "f241b2fec0c4ea6702ef468f89ba073ee25375da7c9125ce6f2805fb3a73a350",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-1/result.json": "632540e41e4c8f011174255c801fee52dc6a71dda88a86b7fc34483816d56978",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-1/result.json": "87210a8bc67a2f3ee80790f495ebca415bf18f3463bca54ee9e3391c4bb11d42",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B0-2/result.json": "7741266a2508242e499940c10dac1ffc3e580e796da25facb7d6345ce6f36660",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-B1-2/result.json": "e3290501b6f89d98edbf53c1d8196c8f063c548975b0c30ec4e575a68c495f44",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A1-2/result.json": "1d7555675a4f9a26431c854fb37a892856c41549cc44fd82925d5c09b7d2c76c",
+    "/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/structured-saved-recovery-20261116-02/evaluation_path_regression_06-A2-2/result.json": "07826f7f7565262e3fb3e2688e0889d563b777e243bd5b40128cad089f342ff1"
+  },
+  "interpretation": "Separate candidate endpoint re-evaluation, not76newtrials or completed repaired agent trajectories; do not replace primary.",
+  "agent_remaining_budget_by_endpoint": {
+    "pass": 30,
+    "fail": 162,
+    "environment_error": 3
+  }
+}

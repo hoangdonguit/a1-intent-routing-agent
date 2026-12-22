@@ -1,0 +1,40 @@
+{
+  "source_run": "runs/evaluation-official-structured-continuation-02",
+  "results_sha256": "cad45b0b6cfce07e2b4cf697abca16165c6e6c63e6f16199f49b20887a514980",
+  "manifest_equal_frozen": true,
+  "git_index_equal_frozen": true,
+  "manifest_file_differences": [],
+  "frozen_file_differences": [],
+  "planned": 288,
+  "results_count": 288,
+  "duplicate_keys": [],
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "summary_mismatches": [],
+  "broken_trial_links": [],
+  "missing_records": [],
+  "missing_evidence": [],
+  "metric_mismatches": [],
+  "record_status_mismatches": [],
+  "origins": {
+    "runs/evaluation-official-structured-03": 191,
+    "runs/evaluation-official-structured-continuation-01": 64,
+    "runs/evaluation-official-structured-continuation-02": 33
+  },
+  "continuation_errors": [],
+  "symlink_count": 255,
+  "unique_resolved_trial_directories": 288,
+  "run_summary_exists": false,
+  "environment_error_causes": {
+    "batfish_parse_slash32_next_hop": 3,
+    "batfish_parse_no_bgp_deterministic_med": 3,
+    "batfish_lab_disagreement": 3,
+    "batfish_connection_refused": 76
+  },
+  "vietnamese": {
+    "manifest_equal_frozen": true,
+    "completed_summaries": 0,
+    "results_exists": false,
+    "linked_completed": []
+  }
+}

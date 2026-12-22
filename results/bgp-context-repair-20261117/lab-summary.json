@@ -1,0 +1,91 @@
+{
+  "scope": "All 2 saved real model context repairs, full common evaluator, no new generation",
+  "counts": {
+    "pass": 1,
+    "fail": 1,
+    "environment_error": 0
+  },
+  "restore": "pass",
+  "source_freeze_matches_at_audit": true,
+  "records": [
+    {
+      "case_id": "dev_ebgp_prefix_01",
+      "status": "pass",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "pass",
+        "batfish_verifier": "pass"
+      },
+      "disagreements": 0,
+      "errors": [],
+      "result": "runs/bgp-context-repair-lab-20261117/replay/dev_ebgp_prefix_01/result.json",
+      "result_sha256": "6338a30447a8eb45ad1a4871882f46863a5936b437e2b8043039c66bd1382d35"
+    },
+    {
+      "case_id": "dev_ebgp_prefix_02",
+      "status": "fail",
+      "tools": {
+        "syntax_checker": "pass",
+        "protocol_scope": "pass",
+        "lab_ping_tester": "fail",
+        "batfish_verifier": "fail"
+      },
+      "disagreements": 0,
+      "errors": [
+        {
+          "device": "R1",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "lab_ping_tester"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "lab_ping_tester"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "lab_ping_tester"
+        },
+        {
+          "device": "R5",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "lab_ping_tester"
+        },
+        {
+          "device": "R6",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "lab_ping_tester"
+        },
+        {
+          "device": "R1",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R2",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R3",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R5",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        },
+        {
+          "device": "R6",
+          "property": "prefix:192.168.2.0/24",
+          "tool": "batfish_verifier"
+        }
+      ],
+      "result": "runs/bgp-context-repair-lab-20261117/replay/dev_ebgp_prefix_02/result.json",
+      "result_sha256": "c63eef0309b3b139c03e1d8697dce9f3985946e5935c5149cbfaa68a0fe5a790"
+    }
+  ]
+}

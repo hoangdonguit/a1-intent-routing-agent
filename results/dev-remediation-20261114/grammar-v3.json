@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-14T11:26:58.600219+07:00",
+  "scope": "isolated grammar only; no protocol convergence or intent claim",
+  "entries": [
+    {
+      "label": "static_connected_peer",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/static_connected_peer/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_network_cidr",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_network_cidr/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_interface_area",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_interface_area/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_area_option",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_area_option/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_area_bare",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_area_bare/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_wildcard_network",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_wildcard_network/syntax/syntax-result.json"
+    },
+    {
+      "label": "ospf_numbered_instance",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/ospf_numbered_instance/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_minimal",
+      "expected": "pass",
+      "observed": "pass",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/bgp_minimal/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_self_neighbor",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/bgp_self_neighbor/syntax/syntax-result.json"
+    },
+    {
+      "label": "bgp_invented_neighbor_keyword",
+      "expected": "fail",
+      "observed": "fail",
+      "assertion_pass": true,
+      "result": "runs/dev-remediation-20261114-01/grammar/bgp_invented_neighbor_keyword/syntax/syntax-result.json"
+    }
+  ],
+  "all_assertions_pass": true,
+  "existing_containers_unchanged": true
+}

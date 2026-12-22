@@ -1,0 +1,247 @@
+{
+  "version": "bgp-inline-policy-diagnostic-current-v3",
+  "scope": "one supervised dev chain with changed contracts/compiler versions; not a frozen benchmark or model comparison",
+  "primary_updated": false,
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "new_unique_model_calls": 4,
+  "new_call_metrics": {
+    "input_tokens": 18052,
+    "output_tokens": 2849,
+    "api_total_seconds": 450.216293496
+  },
+  "stages": [
+    {
+      "stage": "inline_model",
+      "run": "runs/bgp-inline-policy-20261122-01",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "fail",
+        "metrics": {
+          "input_tokens": 6292,
+          "output_tokens": 1669,
+          "api_total_seconds": 281.104501073,
+          "api_load_seconds": 4.5927226,
+          "api_prompt_eval_seconds": 11.286671,
+          "api_eval_seconds": 265.19524
+        },
+        "missing_metrics": {},
+        "http_seconds": 281.105203264,
+        "done_reason": "stop",
+        "raw_schema_valid": false,
+        "gate": "raw_action_schema",
+        "error": "[{'default': 'permit', 'id': 'p1', 'rules': [{'action': 'permit', 'id': 'r1-1', 'prefix': '10.6.1.0/30'}, {'action': 'deny', 'id': 'r1-2', 'prefix': '192.168.1.0/24'}]}, {'default': 'permit', 'id': 'p2', 'rules': [{'action': 'permit', 'id': 'r2-1', 'prefix': '10.6.6.0/30'}, {'action': 'deny', 'id': 'r2-2', 'prefix': '192.168.3.0/24'}]}, {'default': 'permit', 'id': 'p3', 'rules': [{'action': 'permit', 'id': 'r3-1', 'prefix': '10.6.2.0/30'}, {'action': 'deny', 'id': 'r3-2', 'prefix': '10.6.7.0/30'}]}, {'default': 'permit', 'id': 'p4', 'rules': [{'action': 'permit', 'id': 'r4-1', 'prefix': '10.6.7.0/30'}, {'action': 'deny', 'id': 'r4-2', 'prefix': '192.168.2.0/24'}]}, {'default': 'permit', 'id': 'p5', 'rules': [{'action': 'permit', 'id': 'r5-1', 'prefix': '10.6.3.0/30'}, {'action': 'deny', 'id': 'r5-2', 'prefix': '10.6.4.0/30'}]}, {'default': 'permit', 'id': 'p6', 'rules': [{'action': 'permit', 'id': 'r6-1', 'prefix': '10.6.4.0/30'}, {'action': 'deny', 'id': 'r6-2', 'prefix': '10.6.5.0/30'}]}, {'default': 'permit', 'id': 'p7', 'rules': [{'action': 'permit', 'id': 'r7-1', 'prefix': '10.6.5.0/30'}, {'action': 'deny', 'id': 'r7-2', 'prefix': '192.168.3.0/24'}]}, {'id': 'DPdfb2b2c709d329455b46a830', 'default': 'permit', 'rules': [{'prefix': '10.6.1.0/30', 'action': 'permit', 'id': 'r1'}, {'prefix': '192.168.1.0/24', 'action': 'permit', 'id': 'r2'}, {'prefix': '192.168.2.0/24', 'action': 'permit', 'id': 'r3'}, {'prefix': '192.168.3.0/24', 'action': 'permit', 'id': 'r4'}]}, {'id': 'DPbbe02b9d4189b9a802b33cd4', 'default': 'permit', 'rules': [{'prefix': '10.6.6.0/30', 'action': 'permit', 'id': 'r1'}, {'prefix': '192.168.3.0/24', 'action': 'permit', 'id': 'r2'}]}] is too long",
+        "output_contract": "bgp-inline-policy-actions-v1",
+        "raw_wire_schema_valid": true,
+        "ir_materialization_status": "fail"
+      }
+    },
+    {
+      "stage": "peer_model",
+      "run": "runs/bgp-inline-peer-repair-20261122-01",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "fail",
+        "metrics": {
+          "input_tokens": 3793,
+          "output_tokens": 710,
+          "api_total_seconds": 95.235324259,
+          "api_load_seconds": 0.000768711,
+          "api_prompt_eval_seconds": 2.61113,
+          "api_eval_seconds": 92.401699
+        },
+        "missing_metrics": {},
+        "http_seconds": 95.23605534400122,
+        "done_reason": "stop",
+        "raw_schema_valid": true,
+        "public_guard_status": "fail",
+        "gate": "transaction_rejected",
+        "errors": [
+          {
+            "device": "R5",
+            "property": "required_peer:10.6.7.1",
+            "expected": {
+              "address": "10.6.7.1",
+              "remote_as": 65002,
+              "ipv4": true,
+              "source": "public all-inter-AS/both-ends constraint"
+            },
+            "observed": null,
+            "status": "fail",
+            "object_ids": [
+              "R5"
+            ],
+            "tool": "bgp_public_precheck"
+          }
+        ],
+        "wire_contract": "bgp-inline-policy-actions-v1",
+        "compiler_version": "bgp-inline-uniform-policy-fold-v2",
+        "raw_wire_schema_valid": true
+      }
+    },
+    {
+      "stage": "peer_address_model",
+      "run": "runs/bgp-inline-peer-address-repair-20261122-01",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "fail",
+        "metrics": {
+          "input_tokens": 3971,
+          "output_tokens": 401,
+          "api_total_seconds": 53.097828779,
+          "api_load_seconds": 0.000890448,
+          "api_prompt_eval_seconds": 1.623015,
+          "api_eval_seconds": 51.462921
+        },
+        "missing_metrics": {},
+        "http_seconds": 53.09854822499983,
+        "done_reason": "stop",
+        "raw_schema_valid": false,
+        "gate": "raw_action_schema",
+        "error": "[{'default': 'permit', 'id': 'p1', 'rules': [{'action': 'permit', 'id': 'r1-1', 'prefix': '10.6.1.0/30'}, {'action': 'deny', 'id': 'r1-2', 'prefix': '192.168.1.0/24'}]}, {'default': 'permit', 'id': 'p2', 'rules': [{'action': 'permit', 'id': 'r2-1', 'prefix': '10.6.6.0/30'}, {'action': 'deny', 'id': 'r2-2', 'prefix': '192.168.3.0/24'}]}, {'default': 'permit', 'id': 'p3', 'rules': [{'action': 'permit', 'id': 'r3-1', 'prefix': '10.6.2.0/30'}, {'action': 'deny', 'id': 'r3-2', 'prefix': '10.6.7.0/30'}]}, {'default': 'permit', 'id': 'p4', 'rules': [{'action': 'permit', 'id': 'r4-1', 'prefix': '10.6.7.0/30'}, {'action': 'deny', 'id': 'r4-2', 'prefix': '192.168.2.0/24'}]}, {'default': 'permit', 'id': 'p5', 'rules': [{'action': 'permit', 'id': 'r5-1', 'prefix': '10.6.3.0/30'}, {'action': 'deny', 'id': 'r5-2', 'prefix': '10.6.4.0/30'}]}, {'default': 'permit', 'id': 'p6', 'rules': [{'action': 'permit', 'id': 'r6-1', 'prefix': '10.6.4.0/30'}, {'action': 'deny', 'id': 'r6-2', 'prefix': '10.6.5.0/30'}]}, {'default': 'permit', 'id': 'p7', 'rules': [{'action': 'permit', 'id': 'r7-1', 'prefix': '10.6.5.0/30'}, {'action': 'deny', 'id': 'r7-2', 'prefix': '192.168.3.0/24'}]}, {'id': 'DP6b5a7e35ae2a29cc0ecf579a', 'default': 'permit', 'rules': []}, {'id': 'DP6be0c2caa4da2fe1b47d2e2d', 'default': 'permit', 'rules': [{'prefix': '10.6.2.0/30', 'action': 'permit', 'id': 'r1'}, {'prefix': '10.6.7.0/30', 'action': 'deny', 'id': 'r2'}, {'prefix': '192.168.2.0/24', 'action': 'deny', 'id': 'r3'}]}] is too long",
+        "wire_contract": "bgp-inline-policy-actions-v1",
+        "compiler_version": "bgp-inline-uniform-policy-fold-v2",
+        "raw_wire_schema_valid": true
+      }
+    },
+    {
+      "stage": "field_model",
+      "run": "runs/bgp-inline-address-field-repair-20261122-01",
+      "summary": {
+        "version": "bgp-action-public-guard-v1",
+        "new_calls": 1,
+        "primary_updated": false,
+        "full_verified_pass": false,
+        "lab_status": "not_run",
+        "status": "environment_error",
+        "metrics": {
+          "input_tokens": 3996,
+          "output_tokens": 69,
+          "api_total_seconds": 20.778639385,
+          "api_load_seconds": 4.666639218,
+          "api_prompt_eval_seconds": 6.869274,
+          "api_eval_seconds": 9.22951
+        },
+        "missing_metrics": {},
+        "http_seconds": 20.779432952000207,
+        "done_reason": "stop",
+        "raw_schema_valid": true,
+        "public_guard_status": "pass",
+        "action_count": 1,
+        "candidate_hash": "33e43fc0f7a8e05327967ce0e04dba49e6871c45b6dc12f6d38316d2d68a5785",
+        "network_decisions_changed": true,
+        "syntax_status": "pass",
+        "scope_status": "pass",
+        "batfish_status": "environment_error",
+        "gate": "offline_complete_lab_not_run",
+        "wire_contract": "bgp-inline-policy-actions-v2",
+        "compiler_version": "bgp-inline-capacity64-local-render-v3",
+        "raw_wire_schema_valid": true
+      }
+    }
+  ],
+  "current_tools": {
+    "wire_schema": "pass",
+    "public_guard": "pass",
+    "syntax_checker": "pass",
+    "protocol_scope": "pass",
+    "batfish_verifier": "environment_error",
+    "lab_ping_tester": "not_run",
+    "bgp_export_tester": "not_run"
+  },
+  "batfish_unsupported": [
+    "Transit/nonconnected network origination: paired FRR/Batfish disagreement observed; raw model predictions not acceptance evidence"
+  ],
+  "batfish_failed_properties": [
+    {
+      "device": "R1",
+      "property": "prefix:192.168.3.0/24"
+    },
+    {
+      "device": "R2",
+      "property": "prefix:192.168.2.0/24"
+    },
+    {
+      "device": "R2",
+      "property": "prefix:192.168.3.0/24"
+    },
+    {
+      "device": "R3",
+      "property": "prefix:192.168.3.0/24"
+    },
+    {
+      "device": "R4",
+      "property": "prefix:192.168.3.0/24"
+    },
+    {
+      "device": "R5",
+      "property": "prefix:192.168.3.0/24"
+    },
+    {
+      "device": "H1",
+      "property": "traffic:0:reachability"
+    },
+    {
+      "device": "H1",
+      "property": "traffic:0:path"
+    }
+  ],
+  "full_verified_pass": false,
+  "unit_contract_tests_passed": 148,
+  "main_grader_sources_unchanged": {
+    "src/a1_intent_routing/verifiers.py": true,
+    "src/a1_intent_routing/batfish.py": true,
+    "src/a1_intent_routing/evaluation.py": true,
+    "src/a1_intent_routing/bgp_export.py": true,
+    "src/a1_intent_routing/bgp_hybrid_eval.py": true
+  },
+  "compiler_versions": [
+    "inline-v1 capacity8 failed",
+    "uniform-fold-v2 equivalent re-materialization",
+    "capacity64/local-render-v3 equivalent re-evaluation"
+  ],
+  "re_evaluations_without_model_calls": [
+    "runs/bgp-inline-rematerialized-20261122-01",
+    "runs/bgp-inline-capacity-rematerialized-20261122-01"
+  ],
+  "next_command": "bash ops/run_bgp_inline_lab.sh",
+  "root_replay_plan": "runs/bgp-inline-full-lab-20261122-01/plan.json",
+  "artifact_hashes": {
+    "runs/bgp-inline-policy-20261122-01/plan.json": "5b72aab75958c0a3e04770531f0324982e42b0b713a7c78fb2c8a6676280f131",
+    "runs/bgp-inline-policy-20261122-01/request.json": "236eb4c6bf7fba0816033949c15bda07865ea8affa8c9252f13236c283c85b22",
+    "runs/bgp-inline-policy-20261122-01/raw-response.json": "00e9d9b4cfc60c7c86f22157ed35e729f4c5c4020e18b00d3400ea781a48540b",
+    "runs/bgp-inline-policy-20261122-01/actions.json": "faf17808f14de8747a6ce671b56ec0a90cd694c8b0b44dce816783d17b8301b6",
+    "runs/bgp-inline-policy-20261122-01/summary.json": "52eade77e2400dad0bbceb71259e477d9d65964b37cae10c448967311d666ef1",
+    "runs/bgp-inline-peer-repair-20261122-01/plan.json": "10eb6f0415c92829ee73e6233a1fae65c08294f74f5a51c5b39bf49e670a0434",
+    "runs/bgp-inline-peer-repair-20261122-01/request.json": "5dab5a9132a07d2bcd61d91020d33bc84d4699359aef3489a2866284195ea38a",
+    "runs/bgp-inline-peer-repair-20261122-01/raw-response.json": "c499e7bbc3b24cd626a3b28b3754a66136873c69d3d86d78b5c5c54c6056087d",
+    "runs/bgp-inline-peer-repair-20261122-01/actions.json": "b56cefa39e31cae06aaea737dd58de32392ecaa877400732d2180536489c2aee",
+    "runs/bgp-inline-peer-repair-20261122-01/summary.json": "930a0355736c98f14ff5d9dafbc95def37ea782b5ab575001881d4a380fcc87d",
+    "runs/bgp-inline-peer-address-repair-20261122-01/plan.json": "1d133eb8f39ca66f10f41725156f9449dc5d666ee659dbcb104321c4c6185847",
+    "runs/bgp-inline-peer-address-repair-20261122-01/request.json": "ae88d6e111b5fa425f5afd6235d1c80cfa0de6bf39033591a0f9617930877762",
+    "runs/bgp-inline-peer-address-repair-20261122-01/raw-response.json": "283a6b359b11df8fb5fcce00934583b9c68ae9a46be102329d7fab89a0bc952b",
+    "runs/bgp-inline-peer-address-repair-20261122-01/actions.json": "56431617ac56326d2667e623bc17fecaa4d8eeeb66dfd98702cec6edba14d4bc",
+    "runs/bgp-inline-peer-address-repair-20261122-01/summary.json": "5a197ea3c0897d457a68804b3fb9babf1c3caa97f31ce3fd1a49a1ae28d176aa",
+    "runs/bgp-inline-address-field-repair-20261122-01/plan.json": "9e7d1d133a269381a3f54006f5f0f3df0cae56f42ab43bf63a67f17706700d0b",
+    "runs/bgp-inline-address-field-repair-20261122-01/request.json": "1640f05ac94db1b451d1a016a1a45848087ea885048fe2a1972f6fb565c6d22b",
+    "runs/bgp-inline-address-field-repair-20261122-01/raw-response.json": "b06d538a204ed06f950813e5f6341679fa9ab171c15a4e679604e3d189c5880d",
+    "runs/bgp-inline-address-field-repair-20261122-01/actions.json": "ce7cce8abbb4b2fbac4c582eb9e717df760bc0c58bef479b5f9de1403f98c0bf",
+    "runs/bgp-inline-address-field-repair-20261122-01/summary.json": "d4c557125ed979e866fe5ef9b5e90f010d597284693b54f0e3e5a9f4693fec8f",
+    "runs/bgp-inline-address-field-repair-20261122-01/ir.json": "0cd28b8b666d0860e2450e73140f5d7995c08e48242f176062ce5a9f3cf9bbeb",
+    "runs/bgp-inline-address-field-repair-20261122-01/guard.json": "3634d2996768a0273d357bc6bbd83125639cedf5ac94f574a7476b7cc4886b99",
+    "runs/bgp-inline-address-field-repair-20261122-01/syntax.json": "de1302da5902b333adac9275cb8522736c122a613d0dddf380fb44ab56ede33c",
+    "runs/bgp-inline-address-field-repair-20261122-01/scope.json": "8ce53bdec17b5f4e5d4ad459a0e4f3371e4838ace7ab5ddcaad7ef3d43d952a3",
+    "runs/bgp-inline-address-field-repair-20261122-01/batfish.json": "d18827680f5e2534cf78775103dc01fe29894ecbfc80e7f139848f0721ad16f1"
+  }
+}
