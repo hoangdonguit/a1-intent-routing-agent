@@ -1,10 +1,16 @@
 # A1 – Sinh cấu hình định tuyến từ intent, có kiểm chứng tự động và tự sửa
 
-Đồ án cuối kỳ môn NT539 (AI ứng dụng trong mạng và truyền thông), Nhóm 12,
-GVHD PGS.TS. Lê Kim Hùng. Thành viên: Hoàng Xuân Đồng (23520297), Nguyễn Trường Huy (23520639).
+| | |
+|---|---|
+| Môn học | NT539 – AI ứng dụng trong mạng và truyền thông |
+| Nhóm | 12 |
+| Giảng viên hướng dẫn | PGS.TS. Lê Kim Hùng |
+| Thành viên | Hoàng Xuân Đồng (23520297)<br>Nguyễn Trường Huy (23520639) |
 
-Hệ thống nhận intent định tuyến IPv4 bằng tiếng Việt, dùng LLM Qwen chạy cục bộ để sinh cấu hình
-FRRouting (FRR) cho từng router, kiểm chứng bằng ba công cụ thật và cho agent tự sửa tối đa 5 lần.
+Hệ thống nhận intent định tuyến IPv4 bằng tiếng Việt và dùng LLM Qwen chạy cục bộ để sinh cấu hình
+FRRouting (FRR) cho từng router. Cấu hình được kiểm chứng bằng ba công cụ thật, và agent được tự sửa
+tối đa 5 lần.
+
 Bốn phương pháp được so sánh trên cùng đầu vào và cùng bộ chấm:
 
 | Mã | Cách sinh | Phản hồi sau mỗi vòng |
@@ -16,24 +22,35 @@ Bốn phương pháp được so sánh trên cùng đầu vào và cùng bộ ch
 
 ## Trạng thái
 
-Đã hoàn tất các lượt chạy chính và phân tích (cập nhật 22/12/2026). Kết quả âm được giữ nguyên.
-Báo cáo: `docs/bao-cao/BaoCao_A1_Nhom12.docx`. Nhật ký tiến độ: [docs/TIEN_DO.md](docs/TIEN_DO.md).
+- Đã hoàn tất các lượt chạy chính và phân tích (cập nhật 22/12/2026); kết quả âm được giữ nguyên.
+- Báo cáo: `docs/bao-cao/BaoCao_A1_Nhom12.docx`.
+- Nhật ký tiến độ: [docs/TIEN_DO.md](docs/TIEN_DO.md).
 
 ## Kết quả chính
 
-**Pipeline ban đầu P1, Qwen2.5-14B, 24 ca đánh giá** (khai báo và khóa hash trước khi chạy):
-B1, A1, A2 lần lượt đạt 9/54, 8/54, 12/54 lượt pass; mọi CI 95% theo ca đều chứa 0, sign test p = 1.
-Model chính Qwen3-4B gần như không giải được (static 3/18, OSPF và eBGP 0/18).
-[Phân tích](results/fresh-choice-eval-l1-analysis-20261220.json) ·
-[chỉ số](results/fresh-choice-eval-l1-metrics-20261221.json) ·
-[chẩn đoán](docs/CHAN_DOAN_EVAL_L1.md).
+### 1. Pipeline ban đầu (P1) trên 24 ca đánh giá
 
-**Chẩn đoán:** tập dev không có ca phải đi đường vòng, trong khi 15/18 ca đánh giá có; phản hồi
-chỉ nêu triệu chứng nên agent lặp lại cấu hình cũ. Từ đó nhóm xây pipeline P2: thêm kiến thức đường
-vòng vào prompt, phản hồi A2 chỉ ra router lệch đường đầu tiên và next hop cần dùng, chính sách ECMP v2.
+Phiên bản được khai báo và khóa hash trước khi chạy.
 
-**Kiểm định P2 trên 12 ca holdout chưa từng chạy**, ghép cặp với P1 trên cùng ca
-([giao thức](docs/GIAO_THUC_PHU_LUC_1.md), [phụ lục chốt P2](docs/GIAO_THUC_PHU_LUC_1c.md)):
+- Qwen2.5-14B: B1, A1, A2 lần lượt đạt 9/54, 8/54, 12/54 lượt pass. Mọi CI 95% theo ca đều chứa 0, sign test p = 1.
+- Qwen3-4B (model chính) gần như không giải được: static 3/18, OSPF và eBGP 0/18.
+- Tài liệu: [phân tích](results/fresh-choice-eval-l1-analysis-20261220.json) ·
+  [chỉ số](results/fresh-choice-eval-l1-metrics-20261221.json) ·
+  [chẩn đoán](docs/CHAN_DOAN_EVAL_L1.md).
+
+### 2. Chẩn đoán và pipeline P2
+
+- Tập dev không có ca phải đi đường vòng, trong khi 15/18 ca đánh giá có.
+- Phản hồi cũ chỉ nêu triệu chứng, nên agent lặp lại cấu hình cũ.
+- Pipeline P2 bổ sung:
+  - kiến thức về đường vòng trong prompt;
+  - phản hồi A2 chỉ ra router lệch đường đầu tiên và next hop cần dùng;
+  - chính sách ECMP v2.
+
+### 3. Kiểm định P2 trên 12 ca holdout
+
+Các ca này chưa từng được chạy trước đó; P2 được ghép cặp với P1 trên cùng ca
+([giao thức](docs/GIAO_THUC_PHU_LUC_1.md), [phụ lục chốt P2](docs/GIAO_THUC_PHU_LUC_1c.md)).
 
 | Lượt pass B1/A1/A2 (mỗi nhóm 12 lượt) | P1-holdout | P2-holdout |
 |---|---|---|
@@ -41,15 +58,21 @@ vòng vào prompt, phản hồi A2 chỉ ra router lệch đường đầu tiên
 | OSPF | 3/3/3 | 3/3/3 |
 | path | 0/0/0 | 0/0/12 |
 
-- A2, P2 so với P1 theo ca: static +0,75, CI 95% [0,25; 1]; path +1,00 [1; 1]; OSPF 0.
-  Gộp 12 ca (phân tích bổ sung): +0,58 [0,33; 0,83], tốt/bằng/kém 7/5/0, sign test p = 0,016.
+- A2, chênh lệch P2 so với P1 theo ca:
+  - static: +0,75, CI 95% [0,25; 1];
+  - path: +1,00, CI 95% [1; 1];
+  - OSPF: 0;
+  - gộp 12 ca (phân tích bổ sung): +0,58, CI 95% [0,33; 0,83], tốt/bằng/kém 7/5/0, sign test p = 0,016.
 - B1 và A1 không đổi: cải thiện đến từ phản hồi chỉ ra chỗ sửa, không đến từ prompt.
 - Ba ca OSPF phải đi vòng vẫn fail ở mọi phương pháp.
-- Chi phí mỗi trajectory P2: A2 9122/1448 token vào/ra, 604 s; B1 2372/512 token, 188 s.
+- Chi phí mỗi trajectory P2:
+  - A2: 9122 token vào, 1448 token ra, 604 s;
+  - B1: 2372 token vào, 512 token ra, 188 s.
 - Ở temperature 0, ba lượt của cùng ca cho kết quả giống nhau nên cỡ mẫu thực là 12 ca.
 
-[So sánh ghép cặp](results/ext-holdout-p2-vs-p1-20261222.json), tạo bằng
-`scripts/compare_holdout_p2_p1.py`. Không có lượt environment error nào trong 216 trajectory holdout.
+- Không có lượt environment error nào trong 216 trajectory holdout.
+
+Chi tiết: [so sánh ghép cặp](results/ext-holdout-p2-vs-p1-20261222.json), tạo bằng `scripts/compare_holdout_p2_p1.py`.
 
 ## Hạn chế
 
@@ -85,9 +108,8 @@ python3 scripts/validate_benchmark.py
 python3 scripts/validate_extension_benchmark.py
 ```
 
-Ba test trong `tests/test_bgp_offline_policy_probes.py` cần `pybatfish`; chạy bằng Python của
-venv Batfish (`runs/batfish-venv/bin/python`). Unit test và contract test không thay cho kiểm chứng
-trên lab thật.
+- Ba test trong `tests/test_bgp_offline_policy_probes.py` cần `pybatfish`; chạy bằng Python của venv Batfish (`runs/batfish-venv/bin/python`).
+- Unit test và contract test không thay cho kiểm chứng trên lab thật.
 
 ## Phân tích lại từ bằng chứng đã lưu
 
