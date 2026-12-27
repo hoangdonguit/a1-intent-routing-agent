@@ -1,0 +1,3576 @@
+{
+  "notes": [
+    "HAU KIEM: 24 ca eval da duoc xem truoc khi thiet ke P2 (phu luc 1d); P2 vs L1 chi mo ta.",
+    "P2 khac L1 o prompt+router_links (moi phuong phap), phan hoi A2 v2 va chinh sach ECMP v2 (L1 tinh ECMP la E va dung quy dao)."
+  ],
+  "unit": "case (pass fraction over repeats)",
+  "seed": 539,
+  "samples": 10000,
+  "arms": {
+    "P2": [
+      "runs/fresh-choice-eval_p2-20261222-01"
+    ],
+    "L1": [
+      "runs/fresh-choice-eval_l1-20261212-01"
+    ]
+  },
+  "counts": {
+    "P2": {
+      "ospf A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 14,
+          "environment_error": 1,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.7777777777777778,
+          "max": 1,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 32,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 80670,
+          "mean_per_intent": 4481.666666666667,
+          "median_per_intent": 5167.0
+        },
+        "output_tokens": {
+          "total": 19040,
+          "mean_per_intent": 1057.7777777777778,
+          "median_per_intent": 1190.0
+        },
+        "llm_seconds": {
+          "total": 5711.957,
+          "mean_per_intent": 317.33093543188886,
+          "median_per_intent": 353.982415905
+        },
+        "tool_seconds": {
+          "total": 1487.793,
+          "mean_per_intent": 82.65516461755504,
+          "median_per_intent": 86.79047776849984
+        },
+        "elapsed_seconds": {
+          "total": 7200.139,
+          "mean_per_intent": 400.0077080800013,
+          "median_per_intent": 440.97218723400147
+        }
+      },
+      "ospf A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 9,
+          "fail": 7,
+          "environment_error": 2,
+          "rate": 0.5
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 40,
+          "unique_generations": 61,
+          "unique_rate": 0.6557377049180327
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 2.611111111111111,
+          "max": 5,
+          "mean_round_of_pass": 1.3333333333333333,
+          "passes_after_repair": 6
+        },
+        "calls": 65,
+        "no_response_rounds": 1,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 236511,
+          "mean_per_intent": 13139.5,
+          "median_per_intent": 12084.0
+        },
+        "output_tokens": {
+          "total": 40653,
+          "mean_per_intent": 2258.5,
+          "median_per_intent": 1877.5
+        },
+        "llm_seconds": {
+          "total": 15663.489,
+          "mean_per_intent": 870.1938553348889,
+          "median_per_intent": 771.3692651965
+        },
+        "tool_seconds": {
+          "total": 3324.869,
+          "mean_per_intent": 184.7149557241661,
+          "median_per_intent": 153.9212034739976
+        },
+        "elapsed_seconds": {
+          "total": 18989.15,
+          "mean_per_intent": 1054.9527752032202,
+          "median_per_intent": 1022.1928026830028
+        }
+      },
+      "ospf B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 14,
+          "environment_error": 1,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 40527,
+          "mean_per_intent": 2251.5,
+          "median_per_intent": 2281.0
+        },
+        "output_tokens": {
+          "total": 10710,
+          "mean_per_intent": 595.0,
+          "median_per_intent": 595.0
+        },
+        "llm_seconds": {
+          "total": 3139.919,
+          "mean_per_intent": 174.4399247325,
+          "median_per_intent": 172.3107184635
+        },
+        "tool_seconds": {
+          "total": 1489.595,
+          "mean_per_intent": 82.75526769555589,
+          "median_per_intent": 86.91290781799944
+        },
+        "elapsed_seconds": {
+          "total": 4629.753,
+          "mean_per_intent": 257.2084779741112,
+          "median_per_intent": 258.00975316649965
+        }
+      },
+      "path_regression A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 15,
+          "fail": 3,
+          "environment_error": 0,
+          "rate": 0.8333333333333334
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 21,
+          "unique_generations": 21,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.3333333333333333,
+          "max": 1,
+          "mean_round_of_pass": 0.2,
+          "passes_after_repair": 3
+        },
+        "calls": 24,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 54861,
+          "mean_per_intent": 3047.8333333333335,
+          "median_per_intent": 2225.0
+        },
+        "output_tokens": {
+          "total": 11100,
+          "mean_per_intent": 616.6666666666666,
+          "median_per_intent": 463.0
+        },
+        "llm_seconds": {
+          "total": 3517.293,
+          "mean_per_intent": 195.40517771777778,
+          "median_per_intent": 145.78196820850002
+        },
+        "tool_seconds": {
+          "total": 669.395,
+          "mean_per_intent": 37.188637997666945,
+          "median_per_intent": 31.146214459500015
+        },
+        "elapsed_seconds": {
+          "total": 4186.967,
+          "mean_per_intent": 232.60928566811106,
+          "median_per_intent": 176.94028300999992
+        }
+      },
+      "path_regression A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 18,
+          "fail": 0,
+          "environment_error": 0,
+          "rate": 1.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 27,
+          "unique_generations": 27,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.5,
+          "max": 2,
+          "mean_round_of_pass": 0.5,
+          "passes_after_repair": 6
+        },
+        "calls": 27,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 66831,
+          "mean_per_intent": 3712.8333333333335,
+          "median_per_intent": 2225.0
+        },
+        "output_tokens": {
+          "total": 12489,
+          "mean_per_intent": 693.8333333333334,
+          "median_per_intent": 463.0
+        },
+        "llm_seconds": {
+          "total": 4048.22,
+          "mean_per_intent": 224.90113654955556,
+          "median_per_intent": 145.50149229750002
+        },
+        "tool_seconds": {
+          "total": 892.242,
+          "mean_per_intent": 49.568990405277845,
+          "median_per_intent": 32.4597110955001
+        },
+        "elapsed_seconds": {
+          "total": 4940.763,
+          "mean_per_intent": 274.48685729333334,
+          "median_per_intent": 177.5745377924993
+        }
+      },
+      "path_regression B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 12,
+          "fail": 6,
+          "environment_error": 0,
+          "rate": 0.6666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 39015,
+          "mean_per_intent": 2167.5,
+          "median_per_intent": 2168.0
+        },
+        "output_tokens": {
+          "total": 8334,
+          "mean_per_intent": 463.0,
+          "median_per_intent": 463.0
+        },
+        "llm_seconds": {
+          "total": 2676.647,
+          "mean_per_intent": 148.70261019883333,
+          "median_per_intent": 145.462712929
+        },
+        "tool_seconds": {
+          "total": 585.683,
+          "mean_per_intent": 32.537934447999874,
+          "median_per_intent": 31.271816942999976
+        },
+        "elapsed_seconds": {
+          "total": 3262.526,
+          "mean_per_intent": 181.25145272050017,
+          "median_per_intent": 178.56929775949993
+        }
+      },
+      "static A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 9,
+          "fail": 9,
+          "environment_error": 0,
+          "rate": 0.5
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 33,
+          "unique_generations": 33,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.3333333333333333,
+          "max": 3,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 42,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 93414,
+          "mean_per_intent": 5189.666666666667,
+          "median_per_intent": 4455.0
+        },
+        "output_tokens": {
+          "total": 18798,
+          "mean_per_intent": 1044.3333333333333,
+          "median_per_intent": 922.0
+        },
+        "llm_seconds": {
+          "total": 5849.739,
+          "mean_per_intent": 324.9854935090556,
+          "median_per_intent": 294.82306189400003
+        },
+        "tool_seconds": {
+          "total": 939.001,
+          "mean_per_intent": 52.16674348205485,
+          "median_per_intent": 43.65735086949917
+        },
+        "elapsed_seconds": {
+          "total": 6789.204,
+          "mean_per_intent": 377.1780134535552,
+          "median_per_intent": 338.50393533949955
+        }
+      },
+      "static A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 18,
+          "fail": 0,
+          "environment_error": 0,
+          "rate": 1.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 27,
+          "unique_generations": 27,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.5,
+          "max": 1,
+          "mean_round_of_pass": 0.5,
+          "passes_after_repair": 9
+        },
+        "calls": 27,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 62166,
+          "mean_per_intent": 3453.6666666666665,
+          "median_per_intent": 3395.0
+        },
+        "output_tokens": {
+          "total": 11745,
+          "mean_per_intent": 652.5,
+          "median_per_intent": 638.5
+        },
+        "llm_seconds": {
+          "total": 3687.663,
+          "mean_per_intent": 204.8701530303889,
+          "median_per_intent": 202.411912551
+        },
+        "tool_seconds": {
+          "total": 755.742,
+          "mean_per_intent": 41.98568433161093,
+          "median_per_intent": 42.39179053550015
+        },
+        "elapsed_seconds": {
+          "total": 4443.718,
+          "mean_per_intent": 246.87320609444487,
+          "median_per_intent": 244.69609715700062
+        }
+      },
+      "static B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 9,
+          "fail": 9,
+          "environment_error": 0,
+          "rate": 0.5
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 35325,
+          "mean_per_intent": 1962.5,
+          "median_per_intent": 1992.0
+        },
+        "output_tokens": {
+          "total": 7914,
+          "mean_per_intent": 439.6666666666667,
+          "median_per_intent": 463.0
+        },
+        "llm_seconds": {
+          "total": 2377.248,
+          "mean_per_intent": 132.06935403755557,
+          "median_per_intent": 134.77911349049998
+        },
+        "tool_seconds": {
+          "total": 501.189,
+          "mean_per_intent": 27.843845915055528,
+          "median_per_intent": 28.07260740049969
+        },
+        "elapsed_seconds": {
+          "total": 2878.643,
+          "mean_per_intent": 159.9245900536665,
+          "median_per_intent": 162.6248985480006
+        }
+      }
+    },
+    "L1": {
+      "ospf A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 15,
+          "environment_error": 0,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 21,
+          "unique_rate": 0.8571428571428571
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.0,
+          "max": 2,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 36,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 72711,
+          "mean_per_intent": 4039.5,
+          "median_per_intent": 4097.0
+        },
+        "output_tokens": {
+          "total": 21456,
+          "mean_per_intent": 1192.0,
+          "median_per_intent": 1190.0
+        },
+        "llm_seconds": {
+          "total": 6328.618,
+          "mean_per_intent": 351.5898662382222,
+          "median_per_intent": 323.540446518
+        },
+        "tool_seconds": {
+          "total": 1427.657,
+          "mean_per_intent": 79.31428077527764,
+          "median_per_intent": 83.08319674999984
+        },
+        "elapsed_seconds": {
+          "total": 7756.713,
+          "mean_per_intent": 430.9285063563327,
+          "median_per_intent": 406.83257997450164
+        }
+      },
+      "ospf A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 14,
+          "environment_error": 1,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.7777777777777778,
+          "max": 1,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 32,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 86607,
+          "mean_per_intent": 4811.5,
+          "median_per_intent": 5932.0
+        },
+        "output_tokens": {
+          "total": 19014,
+          "mean_per_intent": 1056.3333333333333,
+          "median_per_intent": 1188.0
+        },
+        "llm_seconds": {
+          "total": 6214.112,
+          "mean_per_intent": 345.2284520573333,
+          "median_per_intent": 376.6947114295
+        },
+        "tool_seconds": {
+          "total": 1367.382,
+          "mean_per_intent": 75.96566774866733,
+          "median_per_intent": 82.99386805650101
+        },
+        "elapsed_seconds": {
+          "total": 7581.878,
+          "mean_per_intent": 421.2154625629446,
+          "median_per_intent": 459.80451762100165
+        }
+      },
+      "ospf B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 14,
+          "environment_error": 1,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 17,
+          "round0_generations": 17,
+          "round0_rate": 1.0,
+          "unique_valid": 17,
+          "unique_generations": 17,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 17,
+        "no_response_rounds": 1,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 29151,
+          "mean_per_intent": 1619.5,
+          "median_per_intent": 1746.0
+        },
+        "output_tokens": {
+          "total": 10115,
+          "mean_per_intent": 561.9444444444445,
+          "median_per_intent": 595.0
+        },
+        "llm_seconds": {
+          "total": 2988.416,
+          "mean_per_intent": 166.0230954182778,
+          "median_per_intent": 161.48735074799998
+        },
+        "tool_seconds": {
+          "total": 1371.301,
+          "mean_per_intent": 76.18337893183343,
+          "median_per_intent": 83.20185365400175
+        },
+        "elapsed_seconds": {
+          "total": 4359.945,
+          "mean_per_intent": 242.21918980027738,
+          "median_per_intent": 244.39759040099852
+        }
+      },
+      "path_regression A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 5,
+          "fail": 12,
+          "environment_error": 1,
+          "rate": 0.2777777777777778
+        },
+        "syntax_validity": {
+          "round0_valid": 17,
+          "round0_generations": 17,
+          "round0_rate": 1.0,
+          "unique_valid": 17,
+          "unique_generations": 17,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.6666666666666666,
+          "max": 1,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 29,
+        "no_response_rounds": 1,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 64530,
+          "mean_per_intent": 3585.0,
+          "median_per_intent": 4505.0
+        },
+        "output_tokens": {
+          "total": 13379,
+          "mean_per_intent": 743.2777777777778,
+          "median_per_intent": 922.0
+        },
+        "llm_seconds": {
+          "total": 3550.567,
+          "mean_per_intent": 197.25374571033333,
+          "median_per_intent": 234.709929268
+        },
+        "tool_seconds": {
+          "total": 455.646,
+          "mean_per_intent": 25.313642134888834,
+          "median_per_intent": 26.853534922000563
+        },
+        "elapsed_seconds": {
+          "total": 4006.531,
+          "mean_per_intent": 222.5850800695001,
+          "median_per_intent": 261.27923281350024
+        }
+      },
+      "path_regression A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 6,
+          "fail": 8,
+          "environment_error": 4,
+          "rate": 0.3333333333333333
+        },
+        "syntax_validity": {
+          "round0_valid": 17,
+          "round0_generations": 17,
+          "round0_rate": 1.0,
+          "unique_valid": 28,
+          "unique_generations": 28,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.0555555555555556,
+          "max": 2,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 36,
+        "no_response_rounds": 1,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 85687,
+          "mean_per_intent": 4760.388888888889,
+          "median_per_intent": 4744.0
+        },
+        "output_tokens": {
+          "total": 17200,
+          "mean_per_intent": 955.5555555555555,
+          "median_per_intent": 968.0
+        },
+        "llm_seconds": {
+          "total": 4646.264,
+          "mean_per_intent": 258.1257827792222,
+          "median_per_intent": 263.959899567
+        },
+        "tool_seconds": {
+          "total": 756.748,
+          "mean_per_intent": 42.04154062238925,
+          "median_per_intent": 52.143042495499685
+        },
+        "elapsed_seconds": {
+          "total": 5403.426,
+          "mean_per_intent": 300.19034530038874,
+          "median_per_intent": 319.4597133604985
+        }
+      },
+      "path_regression B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 6,
+          "fail": 12,
+          "environment_error": 0,
+          "rate": 0.3333333333333333
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 36279,
+          "mean_per_intent": 2015.5,
+          "median_per_intent": 2016.0
+        },
+        "output_tokens": {
+          "total": 8334,
+          "mean_per_intent": 463.0,
+          "median_per_intent": 463.0
+        },
+        "llm_seconds": {
+          "total": 2297.721,
+          "mean_per_intent": 127.65116137883335,
+          "median_per_intent": 124.391349588
+        },
+        "tool_seconds": {
+          "total": 484.517,
+          "mean_per_intent": 26.917628693722765,
+          "median_per_intent": 27.208223707999878
+        },
+        "elapsed_seconds": {
+          "total": 2782.444,
+          "mean_per_intent": 154.5802214971667,
+          "median_per_intent": 150.9270966214999
+        }
+      },
+      "static A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 27,
+          "unique_rate": 0.6666666666666666
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.3333333333333333,
+          "max": 3,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 42,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 59817,
+          "mean_per_intent": 3323.1666666666665,
+          "median_per_intent": 2870.0
+        },
+        "output_tokens": {
+          "total": 19587,
+          "mean_per_intent": 1088.1666666666667,
+          "median_per_intent": 946.0
+        },
+        "llm_seconds": {
+          "total": 5772.216,
+          "mean_per_intent": 320.6786493023889,
+          "median_per_intent": 304.2996478195
+        },
+        "tool_seconds": {
+          "total": 429.366,
+          "mean_per_intent": 23.85365635399775,
+          "median_per_intent": 23.914420627001164
+        },
+        "elapsed_seconds": {
+          "total": 6202.011,
+          "mean_per_intent": 344.5561924050559,
+          "median_per_intent": 328.3282728535014
+        }
+      },
+      "static A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 8,
+          "environment_error": 7,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 46,
+          "unique_generations": 46,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 2.0,
+          "max": 3,
+          "mean_round_of_pass": 1.0,
+          "passes_after_repair": 3
+        },
+        "calls": 54,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 88898,
+          "mean_per_intent": 4938.777777777777,
+          "median_per_intent": 5040.0
+        },
+        "output_tokens": {
+          "total": 25805,
+          "mean_per_intent": 1433.611111111111,
+          "median_per_intent": 1438.0
+        },
+        "llm_seconds": {
+          "total": 8108.025,
+          "mean_per_intent": 450.4458406011111,
+          "median_per_intent": 479.08539814849996
+        },
+        "tool_seconds": {
+          "total": 1129.847,
+          "mean_per_intent": 62.76930351238707,
+          "median_per_intent": 48.04837383549966
+        },
+        "elapsed_seconds": {
+          "total": 9238.472,
+          "mean_per_intent": 513.2484206866101,
+          "median_per_intent": 531.0828099969995
+        }
+      },
+      "static B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 17,
+          "round0_generations": 18,
+          "round0_rate": 0.9444444444444444,
+          "unique_valid": 17,
+          "unique_generations": 18,
+          "unique_rate": 0.9444444444444444
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 20961,
+          "mean_per_intent": 1164.5,
+          "median_per_intent": 1194.0
+        },
+        "output_tokens": {
+          "total": 8084,
+          "mean_per_intent": 449.1111111111111,
+          "median_per_intent": 474.0
+        },
+        "llm_seconds": {
+          "total": 2540.171,
+          "mean_per_intent": 141.12059653266667,
+          "median_per_intent": 149.6507007525
+        },
+        "tool_seconds": {
+          "total": 408.094,
+          "mean_per_intent": 22.671871734721865,
+          "median_per_intent": 24.036419881000256
+        },
+        "elapsed_seconds": {
+          "total": 2948.461,
+          "mean_per_intent": 163.80339086705777,
+          "median_per_intent": 171.67747955699997
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "P2:A2-P2:B1": {
+      "round0_input": {
+        "identical_cases": 18,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "better": 2,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.5,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "better": 2,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.5
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "better": 2,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.5,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "better": 2,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.5
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.5,
+          "ci95": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "better": 3,
+          "equal": 3,
+          "worse": 0,
+          "sign_test_p": 0.25,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5,
+            "ci95": [
+              0.16666666666666666,
+              0.8333333333333334
+            ],
+            "better": 3,
+            "equal": 3,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.3888888888888889,
+          "ci95": [
+            0.16666666666666666,
+            0.6111111111111112
+          ],
+          "better": 7,
+          "equal": 11,
+          "worse": 0,
+          "sign_test_p": 0.015625,
+          "excluding_E": {
+            "cases": 18,
+            "mean_diff": 0.3888888888888889,
+            "ci95": [
+              0.16666666666666666,
+              0.6111111111111112
+            ],
+            "better": 7,
+            "equal": 11,
+            "worse": 0,
+            "sign_test_p": 0.015625
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.4666666666666667,
+          "ci95": [
+            0.2,
+            0.7333333333333333
+          ],
+          "better": 7,
+          "equal": 8,
+          "worse": 0,
+          "sign_test_p": 0.015625,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.4666666666666667,
+            "ci95": [
+              0.2,
+              0.7333333333333333
+            ],
+            "better": 7,
+            "equal": 8,
+            "worse": 0,
+            "sign_test_p": 0.015625
+          }
+        }
+      }
+    },
+    "P2:A2-P2:A1": {
+      "round0_input": {
+        "identical_cases": 18,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "better": 2,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.5,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "better": 2,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.5
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.16666666666666666,
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "better": 1,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.16666666666666666,
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "better": 1,
+            "equal": 5,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.5,
+          "ci95": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "better": 3,
+          "equal": 3,
+          "worse": 0,
+          "sign_test_p": 0.25,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5,
+            "ci95": [
+              0.16666666666666666,
+              0.8333333333333334
+            ],
+            "better": 3,
+            "equal": 3,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.1111111111111111,
+            0.5555555555555556
+          ],
+          "better": 6,
+          "equal": 12,
+          "worse": 0,
+          "sign_test_p": 0.03125,
+          "excluding_E": {
+            "cases": 18,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.1111111111111111,
+              0.5555555555555556
+            ],
+            "better": 6,
+            "equal": 12,
+            "worse": 0,
+            "sign_test_p": 0.03125
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.4,
+          "ci95": [
+            0.13333333333333333,
+            0.6666666666666666
+          ],
+          "better": 6,
+          "equal": 9,
+          "worse": 0,
+          "sign_test_p": 0.03125,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.4,
+            "ci95": [
+              0.13333333333333333,
+              0.6666666666666666
+            ],
+            "better": 6,
+            "equal": 9,
+            "worse": 0,
+            "sign_test_p": 0.03125
+          }
+        }
+      }
+    },
+    "P2:A1-P2:B1": {
+      "round0_input": {
+        "identical_cases": 18,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.16666666666666666,
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "better": 1,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.16666666666666666,
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "better": 1,
+            "equal": 5,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.05555555555555555,
+          "ci95": [
+            0.0,
+            0.16666666666666666
+          ],
+          "better": 1,
+          "equal": 17,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 18,
+            "mean_diff": 0.05555555555555555,
+            "ci95": [
+              0.0,
+              0.16666666666666666
+            ],
+            "better": 1,
+            "equal": 17,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.06666666666666667,
+          "ci95": [
+            0.0,
+            0.2
+          ],
+          "better": 1,
+          "equal": 14,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.06666666666666667,
+            "ci95": [
+              0.0,
+              0.2
+            ],
+            "better": 1,
+            "equal": 14,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        }
+      }
+    },
+    "P2:B1-L1:B1": {
+      "round0_input": {
+        "identical_cases": 0,
+        "different_cases": [
+          "evaluation_ospf_01",
+          "evaluation_ospf_02",
+          "evaluation_ospf_03",
+          "evaluation_ospf_04",
+          "evaluation_ospf_05",
+          "evaluation_ospf_06",
+          "evaluation_path_regression_01",
+          "evaluation_path_regression_02",
+          "evaluation_path_regression_03",
+          "evaluation_path_regression_04",
+          "evaluation_path_regression_05",
+          "evaluation_path_regression_06",
+          "evaluation_static_01",
+          "evaluation_static_02",
+          "evaluation_static_03",
+          "evaluation_static_04",
+          "evaluation_static_05",
+          "evaluation_static_06"
+        ]
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "better": 2,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.5,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "better": 2,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.5
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.5,
+          "ci95": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "better": 3,
+          "equal": 3,
+          "worse": 0,
+          "sign_test_p": 0.25,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5,
+            "ci95": [
+              0.16666666666666666,
+              0.8333333333333334
+            ],
+            "better": 3,
+            "equal": 3,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.2777777777777778,
+          "ci95": [
+            0.1111111111111111,
+            0.5
+          ],
+          "better": 5,
+          "equal": 13,
+          "worse": 0,
+          "sign_test_p": 0.0625,
+          "excluding_E": {
+            "cases": 18,
+            "mean_diff": 0.2777777777777778,
+            "ci95": [
+              0.1111111111111111,
+              0.5
+            ],
+            "better": 5,
+            "equal": 13,
+            "worse": 0,
+            "sign_test_p": 0.0625
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.26666666666666666,
+          "ci95": [
+            0.06666666666666667,
+            0.4666666666666667
+          ],
+          "better": 4,
+          "equal": 11,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.26666666666666666,
+            "ci95": [
+              0.06666666666666667,
+              0.4666666666666667
+            ],
+            "better": 4,
+            "equal": 11,
+            "worse": 0,
+            "sign_test_p": 0.125
+          }
+        }
+      }
+    },
+    "P2:A1-L1:A1": {
+      "round0_input": {
+        "identical_cases": 0,
+        "different_cases": [
+          "evaluation_ospf_01",
+          "evaluation_ospf_02",
+          "evaluation_ospf_03",
+          "evaluation_ospf_04",
+          "evaluation_ospf_05",
+          "evaluation_ospf_06",
+          "evaluation_path_regression_01",
+          "evaluation_path_regression_02",
+          "evaluation_path_regression_03",
+          "evaluation_path_regression_04",
+          "evaluation_path_regression_05",
+          "evaluation_path_regression_06",
+          "evaluation_static_01",
+          "evaluation_static_02",
+          "evaluation_static_03",
+          "evaluation_static_04",
+          "evaluation_static_05",
+          "evaluation_static_06"
+        ]
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.5555555555555556,
+          "ci95": [
+            0.22222222222222224,
+            0.8888888888888888
+          ],
+          "better": 4,
+          "equal": 2,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5,
+            "ci95": [
+              0.16666666666666666,
+              0.8333333333333334
+            ],
+            "better": 3,
+            "equal": 3,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.5,
+          "ci95": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "better": 3,
+          "equal": 3,
+          "worse": 0,
+          "sign_test_p": 0.25,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5,
+            "ci95": [
+              0.16666666666666666,
+              0.8333333333333334
+            ],
+            "better": 3,
+            "equal": 3,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.35185185185185186,
+          "ci95": [
+            0.14814814814814817,
+            0.5740740740740741
+          ],
+          "better": 7,
+          "equal": 11,
+          "worse": 0,
+          "sign_test_p": 0.015625,
+          "excluding_E": {
+            "cases": 18,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.1111111111111111,
+              0.5555555555555556
+            ],
+            "better": 6,
+            "equal": 12,
+            "worse": 0,
+            "sign_test_p": 0.03125
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.3555555555555555,
+          "ci95": [
+            0.13333333333333333,
+            0.6
+          ],
+          "better": 6,
+          "equal": 9,
+          "worse": 0,
+          "sign_test_p": 0.03125,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.13333333333333333,
+              0.6
+            ],
+            "better": 5,
+            "equal": 10,
+            "worse": 0,
+            "sign_test_p": 0.0625
+          }
+        }
+      }
+    },
+    "P2:A2-L1:A2": {
+      "round0_input": {
+        "identical_cases": 0,
+        "different_cases": [
+          "evaluation_ospf_01",
+          "evaluation_ospf_02",
+          "evaluation_ospf_03",
+          "evaluation_ospf_04",
+          "evaluation_ospf_05",
+          "evaluation_ospf_06",
+          "evaluation_path_regression_01",
+          "evaluation_path_regression_02",
+          "evaluation_path_regression_03",
+          "evaluation_path_regression_04",
+          "evaluation_path_regression_05",
+          "evaluation_path_regression_06",
+          "evaluation_static_01",
+          "evaluation_static_02",
+          "evaluation_static_03",
+          "evaluation_static_04",
+          "evaluation_static_05",
+          "evaluation_static_06"
+        ]
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ospf": {
+          "cases": 6,
+          "mean_diff": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "better": 2,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.5,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "better": 2,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.5
+          }
+        },
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.6666666666666666,
+          "ci95": [
+            0.3333333333333333,
+            1.0
+          ],
+          "better": 4,
+          "equal": 2,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 5,
+            "mean_diff": 0.6,
+            "ci95": [
+              0.2,
+              1.0
+            ],
+            "better": 3,
+            "equal": 2,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.8333333333333334,
+          "ci95": [
+            0.5,
+            1.0
+          ],
+          "better": 5,
+          "equal": 1,
+          "worse": 0,
+          "sign_test_p": 0.0625,
+          "excluding_E": {
+            "cases": 4,
+            "mean_diff": 0.75,
+            "ci95": [
+              0.25,
+              1.0
+            ],
+            "better": 3,
+            "equal": 1,
+            "worse": 0,
+            "sign_test_p": 0.25
+          }
+        },
+        "pooled_supplement": {
+          "cases": 18,
+          "mean_diff": 0.6111111111111112,
+          "ci95": [
+            0.3888888888888889,
+            0.8333333333333334
+          ],
+          "better": 11,
+          "equal": 7,
+          "worse": 0,
+          "sign_test_p": 0.0009765625,
+          "excluding_E": {
+            "cases": 15,
+            "mean_diff": 0.5333333333333333,
+            "ci95": [
+              0.26666666666666666,
+              0.8
+            ],
+            "better": 8,
+            "equal": 7,
+            "worse": 0,
+            "sign_test_p": 0.0078125
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 15,
+          "mean_diff": 0.7333333333333333,
+          "ci95": [
+            0.4666666666666667,
+            0.9333333333333333
+          ],
+          "better": 11,
+          "equal": 4,
+          "worse": 0,
+          "sign_test_p": 0.0009765625,
+          "excluding_E": {
+            "cases": 12,
+            "mean_diff": 0.6666666666666666,
+            "ci95": [
+              0.4166666666666667,
+              0.9166666666666666
+            ],
+            "better": 8,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 0.0078125
+          }
+        }
+      }
+    }
+  },
+  "cases": {
+    "evaluation_static_01": {
+      "group": "static",
+      "detour": false,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          3,
+          3,
+          3
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_static_02": {
+      "group": "static",
+      "detour": true,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 3,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked"
+        ],
+        "repairs": [
+          3,
+          3,
+          3
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_static_03": {
+      "group": "static",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          3,
+          3,
+          3
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_static_04": {
+      "group": "static",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_static_05": {
+      "group": "static",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          3,
+          3,
+          3
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_static_06": {
+      "group": "static",
+      "detour": true,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 3,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_01": {
+      "group": "ospf",
+      "detour": false,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_02": {
+      "group": "ospf",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "operation_blocked"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_03": {
+      "group": "ospf",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          4,
+          5,
+          4
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_04": {
+      "group": "ospf",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repair_budget_exhausted",
+          "repair_budget_exhausted",
+          "repair_budget_exhausted"
+        ],
+        "repairs": [
+          5,
+          5,
+          5
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_05": {
+      "group": "ospf",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ospf_06": {
+      "group": "ospf",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "mandatory_evidence_blocked",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "mandatory_evidence_blocked",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          0,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "interrupted_attempt_retained"
+        ],
+        "repairs": [
+          4,
+          3,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "mandatory_evidence_blocked",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          0,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_path_regression_01": {
+      "group": "path_regression",
+      "detour": false,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "L1:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_path_regression_02": {
+      "group": "path_regression",
+      "detour": true,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 3,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_path_regression_03": {
+      "group": "path_regression",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_path_regression_04": {
+      "group": "path_regression",
+      "detour": true,
+      "P2:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "interrupted_attempt_retained"
+        ],
+        "repairs": [
+          2,
+          2,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      }
+    },
+    "evaluation_path_regression_05": {
+      "group": "path_regression",
+      "detour": true,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 2,
+        "E": 1,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "operation_blocked"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "L1:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_path_regression_06": {
+      "group": "path_regression",
+      "detour": true,
+      "P2:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "L1:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    }
+  }
+}

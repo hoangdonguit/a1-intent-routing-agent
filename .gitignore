@@ -14,18 +14,13 @@ __pycache__/
 /runs/
 **/clab-*/
 
-# Local Codex work orders; experiment prompts remain versioned.
-/docs/prompts/
-
-# Cấu hình và lịch sử làm việc cục bộ của trợ lý AI
+# Cấu hình cục bộ của trợ lý AI
 /.claude/
 /CLAUDE.md
-/docs/codex_history/
 
 # Tài liệu nội bộ của nhóm, không công khai
-/docs/MO_TA_CHI_TIET_DO_AN.*
 /docs/bao-cao/KichBan_ThuyetTrinh_*
-/docs/bao-cao/_ban-cu/
+/docs/bao-cao/*_ChiTiet.docx
 
 # Tệp tạm của trình soạn thảo văn phòng
 .~lock.*#

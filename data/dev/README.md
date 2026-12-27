@@ -14,4 +14,4 @@ cho pilot tương thích trên topology `topologies/triangle3.json`. Bộ benchm
 - Ca đường đi và hồi quy: nền đã có route H3↔H2; đáp án thêm route H1↔H2.
 - Thiếu bằng chứng hoặc tính năng không hỗ trợ được ghi `environment_error`, không tính pass.
 
-Quy trình kiểm chứng: [docs/phases/03-verification.md](../../docs/phases/03-verification.md).
+Quy trình kiểm chứng: [docs/KIEN_TRUC.md](../../docs/KIEN_TRUC.md).

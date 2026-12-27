@@ -1,6 +1,0 @@
-scripts/vietnamese_campaign.py
-tests/test_vietnamese_campaign.py
-README.md
-docs/progress.md
-docs/phases/evaluator-resolution-20261113.md
-docs/phases/vietnamese-independent-20261113.md

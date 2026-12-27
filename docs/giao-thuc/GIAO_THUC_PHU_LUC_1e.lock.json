@@ -1,0 +1,34 @@
+{
+  "declared": "2026-12-23",
+  "before_any_model_run_of_rows": [
+    "ABL-noNH",
+    "eBGP-eval"
+  ],
+  "sha256": {
+    "docs/GIAO_THUC_PHU_LUC_1e.md": "ee16bfb747bbec92da287459108018d7a9d7bf90d88dfc2b178618afb9e668d8",
+    "src/a1_intent_routing/path_deviation_feedback_v2_nonh.py": "ccb69c47fa77b7ed8c7eec414d38aa33e8fd787929116eacddb6f49b94bd4921",
+    "tests/test_path_deviation_feedback_v2_nonh.py": "a0f2a7faf7937cb85b44b961fdc943fa4ca84613afd364e806bbcf09745f4479",
+    "ops/run_fresh_choice_ablation_nonh.py": "98e85360481b7509295a6ea9d8c4488483d4e3d9309213ca578f0be904967b98",
+    "ops/run_fresh_choice_ablation_nonh.sh": "faf7b851eb571268aedbb5c062f3699e8c87610a3275c956aba9765cbebae092",
+    "ops/run_fresh_choice_ebgp_eval.py": "cd80a9fbde25a28d0b927bfb13e55491e7033d135327dfcbeceb97bd797c01ae",
+    "ops/run_fresh_choice_ebgp_eval.sh": "7c7b45952b28f34e8742d23cbb6c0ff0d8551a02e3fdde74ead9b3ed8940a8d5",
+    "ops/queue_v6.sh": "1a9d2efc61a5edf172630ed95aab364685eb0c0831c665397a8b566e672b536e",
+    "ops/stop_safe.sh": "24f8fbb6123f7bb3943628c7e55ef87e0dfe1487c60bc26f505a05ebdc297fea",
+    "ops/ext_v14.py": "8b1f2c8c7f9d49fa49fc18652eeb9733aebccf13f3d0603a130c2529cf0f9669",
+    "ops/ext_common.py": "e820c665d2b63ecde7f84ac6dd951d49b50ea8fe78db71fc93eb0bc891ddd004",
+    "src/a1_intent_routing/path_deviation_feedback_v2.py": "7734daa8e6c9336ce064f2a4ece55c50a73dae5708efe59d48d978eff60619cc",
+    "ops/run_fresh_choice_p2_eval.py": "86e51f3c713392e185187906c45b8eceee7d0a0abf3d0b1ad25f9329ab023920",
+    "ops/run_fresh_choice_p2_eval.sh": "962afcaee6427cd0d998ff379d8ba2e4b72079804b770c63b16ff32272fd3af4",
+    "prompts/bgp-fresh-host-source-v5.txt": "c6cbea45807df6672ef2a138e4677b149ac5f13c5d3c167dba04a43a974673b1",
+    "prompts/bgp-atomic-repair-v2.txt": "0bdbbb4aef8e9a035ae768087af64fe1dab6ca006b6cbfc8318cc84d163ae8c4",
+    "results/eval-controls-v2-20261222.json": "15653f17749c03e39448502c757a4e7864df6108c8702155fc9f2b4c3f490a28",
+    "results/extension-controls-v2-20261221.json": "d991d5cfefbd1e2d4ae69ca107b67754733975ac8f2d0dbe627a8e6460302973",
+    "ops/run_fresh_choice_ebgp_eval_v2.py": "ef1ab60308764e75199a4510e032eeda780d161698042f471cd0f29c1d25986b",
+    "ops/run_fresh_choice_ebgp_eval_v2.sh": "ed4d2a83b58941a9c177b8973f9744b2b9729da97e4c2c5afd64a29c53bbf854",
+    "scripts/eval_ebgp_hybrid_controls.py": "0d6d069af47d0f273c8a5e665102ef17a3558b5228d2863f593e2eb26af0f50c",
+    "ops/queue_v7.sh": "320c15fdcb61575d1acd922bcd75a11c701884d552b19e60201b4402da091c43",
+    "ops/fresh_bgp_dev.py": "d65ab54f8cbd5a9009528fe0d109846201950f9191c1ba03b07cac34be46e045",
+    "src/a1_intent_routing/bgp_hybrid_eval.py": "06e26b2dd3016681e9080ba8f84f86eccd241e88e6806bccb7cafd7e53bd3e12"
+  },
+  "revised": "2026-12-23 07h: queue_v6 resume limit 3 -> 10 (before any run of queue_v6); 2026-12-23 evening: eBGP-eval v2 + hybrid controls + queue_v7 (before any run of v2)"
+}

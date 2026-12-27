@@ -1,0 +1,304 @@
+{
+  "status": "completed",
+  "criterion": "v2",
+  "source": "runs/eval-controls-20261222-01/summary.json",
+  "usable": [
+    "evaluation_static_01",
+    "evaluation_static_02",
+    "evaluation_static_03",
+    "evaluation_static_04",
+    "evaluation_static_05",
+    "evaluation_static_06",
+    "evaluation_ospf_01",
+    "evaluation_ospf_02",
+    "evaluation_ospf_03",
+    "evaluation_ospf_04",
+    "evaluation_ospf_05",
+    "evaluation_ospf_06",
+    "evaluation_ebgp_prefix_01",
+    "evaluation_ebgp_prefix_02",
+    "evaluation_ebgp_prefix_03",
+    "evaluation_ebgp_prefix_04",
+    "evaluation_ebgp_prefix_05",
+    "evaluation_ebgp_prefix_06",
+    "evaluation_path_regression_01",
+    "evaluation_path_regression_02",
+    "evaluation_path_regression_03",
+    "evaluation_path_regression_04",
+    "evaluation_path_regression_05",
+    "evaluation_path_regression_06"
+  ],
+  "not_usable": [],
+  "rows": [
+    {
+      "case_id": "evaluation_static_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_static_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_static_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_static_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_static_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_static_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ospf_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_01/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_01/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_01/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ospf_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_02/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_02/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_02/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ospf_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_03/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_03/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_03/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ospf_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_04/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_04/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_04/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ospf_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_05/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_05/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_05/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ospf_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "environment_error",
+      "base_ok": false,
+      "base_first_errors": [
+        "{'device': None, 'property': 'lab_environment', 'expected': 'complete evidence', 'observed': 'Unsupported FRR OSPF neighbor JSON shape', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_06/lab/0010-command.json'], 'status': 'e",
+        "{'device': 'R1', 'property': 'ospf_interface:eth1', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_06/batfish/ospfInterfaceConfi",
+        "{'device': 'R1', 'property': 'ospf_interface:eth2', 'expected': {'area': 0, 'passive': False, 'enabled': True}, 'observed': None, 'status': 'fail', 'evidence': ['/home/xuandong/4_Ai_UngDung/Doan/a1-intent-routing-agent/runs/eval-controls-20261222-01/base/evaluation_ospf_06/batfish/ospfInterfaceConfi"
+      ],
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": false
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_ebgp_prefix_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_01",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_02",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_03",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_04",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_05",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    },
+    {
+      "case_id": "evaluation_path_regression_06",
+      "reference": "pass",
+      "reference_ok": true,
+      "base": "fail",
+      "base_ok": true,
+      "usable": true,
+      "base_definitive_fail": true,
+      "usable_v1": true
+    }
+  ]
+}

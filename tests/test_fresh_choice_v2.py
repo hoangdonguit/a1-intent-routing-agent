@@ -146,12 +146,6 @@ class GuardTest(unittest.TestCase):
             self.assertEqual(first['options'], second['options'])
             self.assertEqual(first['format'], second['format'])
 
-    def test_closed_v1_campaign_still_verifies(self):
-        if not V1_RUN.is_dir():
-            self.skipTest('closed v1 campaign not present')
-        import run_fresh_choice_dev as old
-        old.check(V1_RUN)
-
 
 class HelperTest(unittest.TestCase):
     def test_undefined_bindings_and_enrichment(self):

@@ -1,0 +1,181 @@
+{
+  "schema_version": 2,
+  "seed": 539,
+  "kind": "extension-2 (hạng mục 5), not part of the 32-case benchmark",
+  "topologies": [
+    "sixrouter",
+    "triangle3"
+  ],
+  "entries": [
+    {
+      "case_id": "extension_six_static_01",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_01",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_static_02",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_02",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_static_03",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_03",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_static_04",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_04",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_static_05",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_05",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_static_06",
+      "split": "extension",
+      "task_group": "static",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_static_06",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_six_path_01",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_01",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 4
+    },
+    {
+      "case_id": "extension_six_path_02",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_02",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 4
+    },
+    {
+      "case_id": "extension_six_path_03",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_03",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 4
+    },
+    {
+      "case_id": "extension_six_path_04",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_04",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 4
+    },
+    {
+      "case_id": "extension_six_path_05",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_05",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 2
+    },
+    {
+      "case_id": "extension_six_path_06",
+      "split": "extension",
+      "task_group": "path_regression",
+      "topology": "sixrouter",
+      "path": "data/extension2/extension_six_path_06",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 4
+    },
+    {
+      "case_id": "extension_tri_ospf_01",
+      "split": "extension",
+      "task_group": "ospf",
+      "topology": "triangle3",
+      "path": "data/extension2/extension_tri_ospf_01",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_tri_ospf_02",
+      "split": "extension",
+      "task_group": "ospf",
+      "topology": "triangle3",
+      "path": "data/extension2/extension_tri_ospf_02",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_tri_ospf_03",
+      "split": "extension",
+      "task_group": "ospf",
+      "topology": "triangle3",
+      "path": "data/extension2/extension_tri_ospf_03",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_tri_ospf_04",
+      "split": "extension",
+      "task_group": "ospf",
+      "topology": "triangle3",
+      "path": "data/extension2/extension_tri_ospf_04",
+      "reference_status": "UNVERIFIED",
+      "flows": 4,
+      "regression_flows": 0
+    },
+    {
+      "case_id": "extension_tri_ospf_05",
+      "split": "extension",
+      "task_group": "ospf",
+      "topology": "triangle3",
+      "path": "data/extension2/extension_tri_ospf_05",
+      "reference_status": "UNVERIFIED",
+      "flows": 6,
+      "regression_flows": 0
+    }
+  ]
+}

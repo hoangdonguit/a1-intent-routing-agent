@@ -1,0 +1,586 @@
+{
+  "notes": [
+    "HAU KIEM, muc L2 (prompt gan dap an, viet sau khi xem loi dev). Luot 1 = run -02, luot 2-3 = run -03 (phu luc 1g)."
+  ],
+  "unit": "case (pass fraction over repeats)",
+  "seed": 539,
+  "samples": 10000,
+  "arms": {
+    "E": [
+      "runs/fresh-choice-eval_ebgp-20261223-02",
+      "runs/fresh-choice-eval_ebgp-20261224-03"
+    ]
+  },
+  "counts": {
+    "E": {
+      "ebgp_prefix A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 15,
+          "fail": 3,
+          "environment_error": 0,
+          "rate": 0.8333333333333334
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 25,
+          "unique_rate": 0.72
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.3888888888888889,
+          "max": 3,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 25,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 108146,
+          "mean_per_intent": 6008.111111111111,
+          "median_per_intent": 3782.0
+        },
+        "output_tokens": {
+          "total": 38162,
+          "mean_per_intent": 2120.1111111111113,
+          "median_per_intent": 2259.0
+        },
+        "llm_seconds": {
+          "total": 16202.994,
+          "mean_per_intent": 900.1663438646111,
+          "median_per_intent": 967.4876010145
+        },
+        "tool_seconds": {
+          "total": 1082.34,
+          "mean_per_intent": 60.13000127627798,
+          "median_per_intent": 51.03180896249978
+        },
+        "elapsed_seconds": {
+          "total": 17286.021,
+          "mean_per_intent": 960.3344976659446,
+          "median_per_intent": 1032.930510316999
+        }
+      },
+      "ebgp_prefix A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 15,
+          "fail": 3,
+          "environment_error": 0,
+          "rate": 0.8333333333333334
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 30,
+          "unique_generations": 31,
+          "unique_rate": 0.967741935483871
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.8333333333333334,
+          "max": 5,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 33,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 163380,
+          "mean_per_intent": 9076.666666666666,
+          "median_per_intent": 3782.0
+        },
+        "output_tokens": {
+          "total": 41456,
+          "mean_per_intent": 2303.1111111111113,
+          "median_per_intent": 2479.0
+        },
+        "llm_seconds": {
+          "total": 18259.178,
+          "mean_per_intent": 1014.3987789239444,
+          "median_per_intent": 1079.162547685
+        },
+        "tool_seconds": {
+          "total": 2349.257,
+          "mean_per_intent": 130.51425219427747,
+          "median_per_intent": 51.1020501744988
+        },
+        "elapsed_seconds": {
+          "total": 20609.607,
+          "mean_per_intent": 1144.9781711193893,
+          "median_per_intent": 1130.1515302470007
+        }
+      },
+      "ebgp_prefix B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 15,
+          "fail": 3,
+          "environment_error": 0,
+          "rate": 0.8333333333333334
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": 0.0,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 67638,
+          "mean_per_intent": 3757.6666666666665,
+          "median_per_intent": 3710.0
+        },
+        "output_tokens": {
+          "total": 40355,
+          "mean_per_intent": 2241.9444444444443,
+          "median_per_intent": 2358.0
+        },
+        "llm_seconds": {
+          "total": 17475.92,
+          "mean_per_intent": 970.8844428247778,
+          "median_per_intent": 1054.1060525185
+        },
+        "tool_seconds": {
+          "total": 970.534,
+          "mean_per_intent": 53.91855248466665,
+          "median_per_intent": 50.886587028500344
+        },
+        "elapsed_seconds": {
+          "total": 18447.064,
+          "mean_per_intent": 1024.8368863686667,
+          "median_per_intent": 1104.2382801040003
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "E:A1-E:B1": {
+      "round0_input": {
+        "identical_cases": 6,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ebgp_prefix": {
+          "cases": 6,
+          "mean_diff": 1.850371707708594e-17,
+          "ci95": [
+            -0.3333333333333333,
+            0.3333333333333333
+          ],
+          "better": 1,
+          "equal": 4,
+          "worse": 1,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 1.850371707708594e-17,
+            "ci95": [
+              -0.3333333333333333,
+              0.3333333333333333
+            ],
+            "better": 1,
+            "equal": 4,
+            "worse": 1,
+            "sign_test_p": 1.0
+          }
+        }
+      }
+    },
+    "E:A2-E:B1": {
+      "round0_input": {
+        "identical_cases": 6,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ebgp_prefix": {
+          "cases": 6,
+          "mean_diff": 1.850371707708594e-17,
+          "ci95": [
+            -0.3333333333333333,
+            0.3333333333333333
+          ],
+          "better": 1,
+          "equal": 4,
+          "worse": 1,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 1.850371707708594e-17,
+            "ci95": [
+              -0.3333333333333333,
+              0.3333333333333333
+            ],
+            "better": 1,
+            "equal": 4,
+            "worse": 1,
+            "sign_test_p": 1.0
+          }
+        }
+      }
+    },
+    "E:A2-E:A1": {
+      "round0_input": {
+        "identical_cases": 6,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "ebgp_prefix": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "cases": {
+    "evaluation_ebgp_prefix_01": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 2,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "E:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          3,
+          3,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "repair_budget_exhausted"
+        ],
+        "repairs": [
+          5,
+          5,
+          5
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ebgp_prefix_02": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "E:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ebgp_prefix_03": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ebgp_prefix_04": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ebgp_prefix_05": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "evaluation_ebgp_prefix_06": {
+      "group": "ebgp_prefix",
+      "detour": false,
+      "E:B1": {
+        "pass": 1,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "E:A1": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "E:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "initial_pass",
+          "initial_pass",
+          "initial_pass"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      }
+    }
+  }
+}

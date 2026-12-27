@@ -1,0 +1,132 @@
+{
+  "runs/fresh-choice-eval_p2-20261222-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "evaluation_ospf_01",
+        "evaluation_ospf_02",
+        "evaluation_ospf_03",
+        "evaluation_ospf_04",
+        "evaluation_ospf_05",
+        "evaluation_ospf_06"
+      ]
+    },
+    "repair": {
+      "A1": {
+        "repair_rounds": 14
+      },
+      "A2": {
+        "repair_rounds": 48,
+        "syntax_rejected": 19,
+        "with_rejected_ip_ospf": 16,
+        "with_wrong_context": 16
+      }
+    }
+  },
+  "runs/fresh-choice-ext_holdout_v14-20261221-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "extension_ospf_01",
+        "extension_ospf_02",
+        "extension_ospf_03",
+        "extension_ospf_06"
+      ]
+    },
+    "repair": {
+      "A1": {
+        "repair_rounds": 9
+      },
+      "A2": {
+        "repair_rounds": 36,
+        "syntax_rejected": 10,
+        "with_rejected_ip_ospf": 6,
+        "with_wrong_context": 6
+      }
+    }
+  },
+  "runs/fresh-choice-ext_dev_v14_ospf-20261221-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "extension_ospf_04",
+        "extension_ospf_05",
+        "extension_ospf_07",
+        "extension_ospf_08"
+      ],
+      "4ae3f7ad8451d8dfe915ea72996ab5229bcd6e4ddefd6d0fefcc85b0e1789ed3": [
+        "extension_ospf_08"
+      ]
+    },
+    "repair": {
+      "A1": {
+        "repair_rounds": 3,
+        "syntax_rejected": 1,
+        "with_rejected_ip_ospf": 1,
+        "with_wrong_context": 1
+      },
+      "A2": {
+        "repair_rounds": 7
+      }
+    }
+  },
+  "runs/fresh-choice-ospf_cost_dev-20261224-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "extension_ospf_04",
+        "extension_ospf_05",
+        "extension_ospf_07",
+        "extension_ospf_08"
+      ],
+      "4ae3f7ad8451d8dfe915ea72996ab5229bcd6e4ddefd6d0fefcc85b0e1789ed3": [
+        "extension_ospf_08"
+      ],
+      "None": [
+        "extension_ospf_08"
+      ]
+    },
+    "repair": {
+      "A2": {
+        "repair_rounds": 15
+      }
+    }
+  },
+  "runs/fresh-choice-ext2_tri_ospf_p2-20261225-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "extension_tri_ospf_01",
+        "extension_tri_ospf_02",
+        "extension_tri_ospf_03",
+        "extension_tri_ospf_04",
+        "extension_tri_ospf_05"
+      ]
+    },
+    "repair": {
+      "A1": {
+        "repair_rounds": 12
+      },
+      "A2": {
+        "repair_rounds": 36,
+        "syntax_rejected": 16,
+        "with_rejected_ip_ospf": 14,
+        "with_wrong_context": 14
+      }
+    }
+  },
+  "runs/fresh-choice-ext2_tri_ospf_cost-20261225-01": {
+    "round0_candidates": {
+      "22aa7d988794163867331be7b4a2c223d727204af6de31df8a149350edb4afad": [
+        "extension_tri_ospf_01",
+        "extension_tri_ospf_02",
+        "extension_tri_ospf_03",
+        "extension_tri_ospf_04",
+        "extension_tri_ospf_05"
+      ]
+    },
+    "repair": {
+      "A2": {
+        "repair_rounds": 30,
+        "syntax_rejected": 19,
+        "with_rejected_ip_ospf": 19,
+        "with_wrong_context": 19
+      }
+    }
+  }
+}

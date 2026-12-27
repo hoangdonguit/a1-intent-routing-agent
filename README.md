@@ -20,115 +20,65 @@ Bốn phương pháp được so sánh trên cùng đầu vào và cùng bộ ch
 | A1 | Agent sinh, kiểm chứng, tự sửa | Chỉ chuỗi `FAIL` |
 | A2 | Agent sinh, kiểm chứng, tự sửa | Lỗi có cấu trúc: công cụ, thiết bị, thuộc tính, kỳ vọng, quan sát |
 
-## Trạng thái
-
-- Đã hoàn tất các lượt chạy chính và phân tích (cập nhật 22/12/2026); kết quả âm được giữ nguyên.
-- Báo cáo: `docs/bao-cao/BaoCao_A1_Nhom12.docx`.
-- Nhật ký tiến độ: [docs/TIEN_DO.md](docs/TIEN_DO.md).
-
 ## Kết quả chính
 
-### 1. Pipeline ban đầu (P1) trên 24 ca đánh giá
+Model Qwen2.5-14B chạy cục bộ, số lượt pass:
 
-Phiên bản được khai báo và khóa hash trước khi chạy.
+| Tập ca | B1 | A1 | A2 | A2 − B1 theo ca, CI 95% |
+|---|---|---|---|---|
+| Eval, bản đầu P1 (18 ca) | 9/54 | 8/54 | 12/54 | mọi nhóm chứa 0 |
+| **Holdout, bản cải tiến P2 (12 ca)** | 6/36 | 6/36 | **27/36** | **+0,58 [0,33; 0,83]** |
+| Mạng 6 router, P2 (12 ca) | 0/36 | 0/36 | 13/36 | +0,36 [0,11; 0,61] |
+| OSPF mới, P2 (5 ca) | 3/15 | 3/15 | 10/15 | +0,47 [0,20; 0,80] |
+| eBGP eval (6 ca) | 15/18 | 15/18 | 15/18 | 0 [−0,33; 0,33] |
 
-- Qwen2.5-14B: B1, A1, A2 lần lượt đạt 9/54, 8/54, 12/54 lượt pass. Mọi CI 95% theo ca đều chứa 0, sign test p = 1.
-- Qwen3-4B (model chính) gần như không giải được: static 3/18, OSPF và eBGP 0/18.
-- Tài liệu: [phân tích](results/fresh-choice-eval-l1-analysis-20261220.json) ·
-  [chỉ số](results/fresh-choice-eval-l1-metrics-20261221.json) ·
-  [chẩn đoán](docs/CHAN_DOAN_EVAL_L1.md).
+- Vòng tự sửa có ích khi phản hồi chỉ ra **router đi lệch đầu tiên và nút cần tới**. Phản hồi chỉ có `FAIL` hầu như không giúp.
+- Bỏ địa chỉ next hop khỏi phản hồi, A2 vẫn đạt 21/24 so với 24/24: lợi ích chính đến từ việc chỉ đúng chỗ sai.
+- Đổi lại, trên holdout A2 tốn khoảng 3,2 lần thời gian và 3,8 lần token vào so với B1.
+- B0 (SyNET) giải trọn static, nhưng không hỗ trợ OSPF và eBGP trong đồ án này.
 
-### 2. Chẩn đoán và pipeline P2
+Bảng đầy đủ, gồm Qwen3-4B và các lượt lỗi môi trường: [results/README.md](results/README.md).
 
-- Tập dev không có ca phải đi đường vòng, trong khi 15/18 ca đánh giá có.
-- Phản hồi cũ chỉ nêu triệu chứng, nên agent lặp lại cấu hình cũ.
-- Pipeline P2 bổ sung:
-  - kiến thức về đường vòng trong prompt;
-  - phản hồi A2 chỉ ra router lệch đường đầu tiên và next hop cần dùng;
-  - chính sách ECMP v2.
+## Giới hạn
 
-### 3. Kiểm định P2 trên 12 ca holdout
-
-Các ca này chưa từng được chạy trước đó; P2 được ghép cặp với P1 trên cùng ca
-([giao thức](docs/GIAO_THUC_PHU_LUC_1.md), [phụ lục chốt P2](docs/GIAO_THUC_PHU_LUC_1c.md)).
-
-| Lượt pass B1/A1/A2 (mỗi nhóm 12 lượt) | P1-holdout | P2-holdout |
-|---|---|---|
-| static | 3/3/3 | 3/3/12 |
-| OSPF | 3/3/3 | 3/3/3 |
-| path | 0/0/0 | 0/0/12 |
-
-- A2, chênh lệch P2 so với P1 theo ca:
-  - static: +0,75, CI 95% [0,25; 1];
-  - path: +1,00, CI 95% [1; 1];
-  - OSPF: 0;
-  - gộp 12 ca (phân tích bổ sung): +0,58, CI 95% [0,33; 0,83], tốt/bằng/kém 7/5/0, sign test p = 0,016.
-- B1 và A1 không đổi: cải thiện đến từ phản hồi chỉ ra chỗ sửa, không đến từ prompt.
-- Ba ca OSPF phải đi vòng vẫn fail ở mọi phương pháp.
-- Chi phí mỗi trajectory P2:
-  - A2: 9122 token vào, 1448 token ra, 604 s;
-  - B1: 2372 token vào, 512 token ra, 188 s.
-- Ở temperature 0, ba lượt của cùng ca cho kết quả giống nhau nên cỡ mẫu thực là 12 ca.
-
-- Không có lượt environment error nào trong 216 trajectory holdout.
-
-Chi tiết: [so sánh ghép cặp](results/ext-holdout-p2-vs-p1-20261222.json), tạo bằng `scripts/compare_holdout_p2_p1.py`.
-
-## Hạn chế
-
-- Mẫu nhỏ: 4 ca mỗi nhóm trên holdout, một topology (triangle3).
-- Phản hồi P2 tự suy next hop từ đường bắt buộc trong intent, nên công cụ làm phần lớn suy luận đường đi.
-- P2 được thiết kế sau khi xem lỗi trên tập đánh giá; chưa chạy hậu kiểm P2 trên 24 ca đánh giá.
-- eBGP chưa chạy trên tập đánh giá với 14B; B0 chỉ phủ 12/24 ca.
+- Mẫu nhỏ: 4–6 ca mỗi nhóm, hai sơ đồ mạng.
+- Phản hồi P2 tính sẵn next hop từ yêu cầu và sơ đồ mạng (không dùng đáp án), nên công cụ làm thay một phần suy luận.
+- OSPF phải đi vòng còn yếu: ba ca loại này trên holdout đều fail, vì model đặt sai chỗ hoặc bỏ qua lệnh `ip ospf cost`.
+- Các kết quả 14B dùng đặc tả JSON; câu tiếng Việt chỉ chạy với Qwen3-4B. eBGP dùng gợi ý gần đáp án.
 
 ## Cấu trúc thư mục
 
 | Thư mục | Nội dung |
 |---|---|
-| `src/a1_intent_routing/` | Lõi: codec, verifier, controller, bộ tạo phản hồi |
-| `ops/` | Runner và lệnh vận hành các lượt chạy ([hướng dẫn](ops/README.md)) |
-| `scripts/` | Dựng và kiểm tra benchmark, phân tích thống kê, chỉ số, demo |
-| `prompts/` | Các phiên bản prompt thực nghiệm, có manifest hash |
-| `data/benchmark/` | 32 ca chính: 8 dev, 24 đánh giá ([mô tả](data/benchmark/README.md)) |
-| `data/extension/` | 24 ca mở rộng, chia 12 ext-dev và 12 holdout (`split-v1.json`) |
-| `topologies/`, `labs/` | Topology dữ liệu và lab Containerlab ([triangle3](labs/triangle3/README.md), [sixrouter](labs/sixrouter/README.md)) |
-| `reference_configs/` | Cấu hình tham chiếu viết tay cho các ca dev ban đầu |
-| `results/` | Kết quả tổng hợp đã chọn (JSON nhỏ) |
-| `docs/` | Giao thức (`GIAO_THUC_*`), chẩn đoán (`CHAN_DOAN_*`), yêu cầu, môi trường, báo cáo |
-| `tests/` | Unit test và contract test |
+| `src/a1_intent_routing/` | Lõi: ba công cụ kiểm chứng, bộ điều khiển, bộ tạo phản hồi |
+| `ops/` | Trình chạy thí nghiệm ([bảng hàng chạy](ops/README.md)) |
+| `scripts/` | Dựng và kiểm bộ ca, chấm, thống kê, demo |
+| `prompts/` | Prompt có phiên bản |
+| `data/` | [32 ca chính](data/benchmark/README.md), 24 ca `extension`, 17 ca `extension2`, 3 ca pilot `dev` |
+| `reference_configs/` | Cấu hình tham chiếu của 3 ca pilot, lab dùng để khởi động |
+| `topologies/`, `labs/` | Sơ đồ mạng và lab Containerlab ([triangle3](labs/triangle3/README.md), [sixrouter](labs/sixrouter/README.md)) |
+| `configs/`, `schemas/`, `tools/` | Phiên bản ghim, lược đồ JSON, SyNET |
+| `results/` | [Kết quả chốt](results/README.md) |
+| `docs/` | [Báo cáo, kiến trúc, giao thức, phân tích](docs/README.md) |
+| `tests/` | Kiểm thử |
 
-Không đưa vào Git: `runs/` (bằng chứng thô từng lượt), `models/`, `references/`, cache và log.
+Không đưa lên Git: `runs/` (bằng chứng thô), `models/`, `references/` (đề, proposal, slide môn học).
 
-## Kiểm tra mã nguồn (không cần sudo, không gọi model)
+## Bắt đầu nhanh
+
+Không cần lab, model hay sudo:
 
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests
-python3 -m unittest discover -s ops -p 'test_*.py'
 python3 scripts/validate_benchmark.py
 python3 scripts/validate_extension_benchmark.py
 ```
 
-- Ba test trong `tests/test_bgp_offline_policy_probes.py` cần `pybatfish`; chạy bằng Python của venv Batfish (`runs/batfish-venv/bin/python`).
-- Unit test và contract test không thay cho kiểm chứng trên lab thật.
-
-## Phân tích lại từ bằng chứng đã lưu
-
-Các lệnh sau chỉ đọc `runs/` (không gọi model, không cần lab):
+Phát lại một ca A2 tự sửa (cần thư mục `runs/` trên máy đã chạy):
 
 ```bash
-python3 scripts/analyze_fresh_choice.py runs/<thư-mục-run> --out <tệp-mới>.json
-python3 scripts/metrics_fresh_choice.py runs/<thư-mục-run> --out <tệp-mới>.json
-cd scripts && python3 compare_holdout_p2_p1.py ../runs/<p1-holdout> ../runs/<p2-holdout>
-python3 scripts/demo_fresh_choice.py runs/<thư-mục-run> <mã-trajectory>
+python3 scripts/demo_fresh_choice.py runs/fresh-choice-ext_holdout_v14-20261221-01 extension_path_regression_01--A2--0
 ```
 
-Chạy lab và model cần sudo, Docker, Containerlab, Batfish và Ollama; xem
-[môi trường](docs/environment.md), [tái lập thí nghiệm](docs/reproducibility/experiments.md)
-và [kiến trúc](docs/architecture.md).
-
-## Tài liệu liên quan
-
-- Yêu cầu và cam kết: [docs/YEUCAU_DOAN.md](docs/YEUCAU_DOAN.md), [docs/requirements.md](docs/requirements.md), [docs/source-review.md](docs/source-review.md).
-- Giao thức đánh giá: [docs/GIAO_THUC_DANH_GIA.md](docs/GIAO_THUC_DANH_GIA.md) và các phụ lục `docs/GIAO_THUC_PHU_LUC_1*.md`.
-- Chẩn đoán: [V3](docs/CHAN_DOAN_V3.md), [eval L1](docs/CHAN_DOAN_EVAL_L1.md), [fresh-choice](docs/CHAN_DOAN_FRESH_CHOICE.md), [phạm vi B0](docs/B0_COVERAGE.md).
-- Hồ sơ giai đoạn trước (tháng 11/2026): [nghiệm thu](docs/acceptance/README.md), [xử lý sự cố](docs/troubleshooting/README.md), [bộ nộp nháp](docs/submission/README.md), `docs/phases/`.
+Chạy lab và model: [môi trường](docs/MOI_TRUONG.md), [tái lập thí nghiệm](docs/huong-dan/tai-lap-thi-nghiem.md),
+[xử lý sự cố](docs/huong-dan/xu-ly-su-co.md). Báo cáo: `docs/bao-cao/BaoCao_A1_Nhom12.docx`.

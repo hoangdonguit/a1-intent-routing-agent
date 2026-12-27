@@ -1,0 +1,17 @@
+{
+  "declared": "2026-12-22",
+  "before_any_model_run_of_row": "P2-eval24",
+  "sha256": {
+    "docs/GIAO_THUC_PHU_LUC_1d.md": "7961443388a86ee8fb1de446656edbbea417e6435342bce59f02d85f138d1728",
+    "ops/run_fresh_choice_p2_eval.py": "86e51f3c713392e185187906c45b8eceee7d0a0abf3d0b1ad25f9329ab023920",
+    "ops/run_fresh_choice_p2_eval.sh": "962afcaee6427cd0d998ff379d8ba2e4b72079804b770c63b16ff32272fd3af4",
+    "ops/queue_v5.sh": "201e00130b0abda0d7511215cfa7e0358dd982b21b8f0797f7e1328be3ddb6ac",
+    "scripts/eval_controls.py": "61a8248d9d5f0be7b0c7f53d7badb45449d99e0302bc04b409a07e54f74c01c8",
+    "scripts/derive_extension_controls_v2.py": "8217ff26091fa4b67c6897ccd8522fee28d8f686502355c1431fca594131d276",
+    "ops/ext_v14.py": "8b1f2c8c7f9d49fa49fc18652eeb9733aebccf13f3d0603a130c2529cf0f9669",
+    "ops/ext_common.py": "e820c665d2b63ecde7f84ac6dd951d49b50ea8fe78db71fc93eb0bc891ddd004",
+    "src/a1_intent_routing/path_deviation_feedback_v2.py": "7734daa8e6c9336ce064f2a4ece55c50a73dae5708efe59d48d978eff60619cc",
+    "prompts/frr-system-v8-path-knowledge.txt": "32afa428f14dff1805ad30108995536f970a35ae98b7cce12885b98807595cb1",
+    "prompts/frr-system-v9-ospf-cost.txt": "f6ba5416086ed7c6342e3c1663f607e8129eea2dcb2ef9e1589044b2fd384347"
+  }
+}

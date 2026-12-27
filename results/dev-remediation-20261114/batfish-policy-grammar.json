@@ -1,8 +1,0 @@
-{
-  "scope": "neutral explicit BGP route-map syntax only; no convergence or intent claim",
-  "counts": {
-    "initIssues": 0,
-    "parseWarning": 0
-  },
-  "all_assertions_pass": true
-}

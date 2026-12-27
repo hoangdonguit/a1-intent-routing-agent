@@ -1,0 +1,23 @@
+{
+  "declared": "2026-12-26",
+  "before_any_model_run_of_rows": [
+    "P1-six-A2"
+  ],
+  "replaces": "P1-six (docs/GIAO_THUC_PHU_LUC_1h.md), never started",
+  "sha256": {
+    "docs/GIAO_THUC_PHU_LUC_1i.md": "f43dfd5f8ca671100aa3118cdfedf895d45bb4057fe9dc8aaa03ade66e8dc000",
+    "docs/GIAO_THUC_PHU_LUC_1h.md": "a378fd212fd90862a600d313c752f714366e237b20934ecfef545a0dc54e04da",
+    "docs/GIAO_THUC_PHU_LUC_1h.lock.json": "a37bf8f2a9d1e7e6970fa6339739a4bbbbb708917eb0ddddee586bf332f10261",
+    "ops/run_fresh_choice_ext2_six_p1a2.py": "01fbcf80e8b477260f4e6effaa99e1ccb7d9fba77dc233d036ed853582961da0",
+    "ops/run_fresh_choice_ext2_six_p1a2.sh": "6ad26c579ee8502a13e98ae56e1d21148412f4c95eddd4b4c61c15a01e7b7daa",
+    "ops/queue_v11.sh": "de0a6747b9bcaac8d1571d3fb7d42393ab91931da7b7735fb45b00f94e469a19",
+    "ops/stop_soon_v2.sh": "2b20720db4dc068b6be074096431222304a0c4637cdb387d8139c68dd0015334",
+    "ops/run_fresh_choice_ext_p1h.py": "4fb17b415d0d9fdf91cf230777e97396b1dbde0df22f0d19633c957d23f7364c",
+    "ops/ext2_common.py": "2e73573091fb5dc86000e5a864426a0dbaec2536aa4291ad042868a6c4c22e1a",
+    "ops/ext_v14.py": "8b1f2c8c7f9d49fa49fc18652eeb9733aebccf13f3d0603a130c2529cf0f9669",
+    "ops/ext_common.py": "e820c665d2b63ecde7f84ac6dd951d49b50ea8fe78db71fc93eb0bc891ddd004",
+    "ops/run_fresh_choice_dev_v2.py": "be91099b73e5ec193b51fac2dc5db2a1b2c241cdcc933203decad2877c33cf42",
+    "runs/extension2-controls-20261225-01/summary.json": "c675cbcf5aaece3719fbe85bfbdbe4c3f7cc65d32062165c7c9e598b2c650e04",
+    "data/extension2/manifest.json": "40b1d724118c59466e8518c56f2a79607cb3a01a28fc03b29bee1a0713871612"
+  }
+}

@@ -1,9 +1,0 @@
-{
-  "version": "repair-policy-v2",
-  "initial_prompt": "frr-system-v1.txt",
-  "history": "initial system/public request + latest raw assistant + method feedback",
-  "A1": "FAIL only; PASS terminates without another generation",
-  "A2": "stable prefix of observed violations, 1200 chars observation/one evidence path each, exact context preflight",
-  "generation_budget": "initial + up to five repairs; policy independent of total budget",
-  "context": "reserve all num_predict plus 64 tokens; no inference used for token counting"
-}

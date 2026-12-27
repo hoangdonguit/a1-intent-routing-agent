@@ -1,35 +1,28 @@
-# Vận hành các lượt chạy
+# Trình chạy thí nghiệm
 
-Thư mục chứa runner, hàng đợi và tiện ích vận hành. Mọi runner dùng manifest có hash: nếu tệp nguồn
-đã khóa bị đổi, hoặc thư mục output đã tồn tại, runner từ chối chạy. Không chạy lại runner của một
-lượt đã đóng chỉ vì tệp còn trong thư mục.
+Các hàng dưới đây đều đã đóng. Mỗi trình chạy có tệp `.sh` (lệnh cho người dùng) và `.py` (chương trình), nhận lệnh `setup`,
+`check`, `run`, `status`, `stop`, `recover`, `resume`. Chạy lab cần sudo.
 
-## Runner fresh-choice (pipeline cuối)
+| Hàng | Trình chạy `run_fresh_choice_…` | Thư mục `runs/fresh-choice-…` |
+|---|---|---|
+| P1 trên eval, mức L1 | `eval_l1` | `eval_l1-20261212-01` |
+| P1 trên eval, mức L0 (path) | `eval_l0` | `eval_l0-20261212-01` |
+| P1 trên holdout | `ext_p1h2` | `ext_holdout_p1-20261221-02` |
+| P2 trên ext-dev | `ext_v14d`, `ext_v14o` | (phát triển) |
+| P2 trên holdout | `ext_v14h` | `ext_holdout_v14-20261221-01` |
+| P2 bỏ next hop | `ablation_nonh` | `ablation_nonh-20261223-01` |
+| P2 trên eval | `p2_eval` | `eval_p2-20261222-01` |
+| eBGP eval, lượt 1 và lượt 2–3 | `ebgp_eval_v2`, `ebgp_eval_r23` | `eval_ebgp-20261223-02`, `eval_ebgp-20261224-03` |
+| OSPF mới; phản hồi cost | `ext2_tri_ospf_p2`, `ext2_tri_ospf_cost` | `ext2_tri_ospf_p2-20261225-01`, … |
+| Mạng 6 router: P2; đối chứng P1 | `ext2_six_p2`, `ext2_six_p1a2` | `ext2_six_p2-20261225-01`, `ext2_six_p1a2-20261226-01` |
 
-| Runner | Lượt chạy |
-|---|---|
-| `run_fresh_choice_dev*.sh` | Các phiên bản dev (v1 đến v13), dùng để hiệu chỉnh trước khi khóa |
-| `run_fresh_choice_eval_l0.sh`, `run_fresh_choice_eval_l1.sh` | 24 ca đánh giá với Qwen3-4B (L0) và Qwen2.5-14B (L1) |
-| `run_fresh_choice_ext_p1h*.sh` | P1 trên 12 ca holdout mở rộng |
-| `run_fresh_choice_ext_v14*.sh` | P2 trên ext-dev và holdout |
-| `run_extension_controls.sh` | Kiểm soát tham chiếu và lỗi gieo cho bộ mở rộng (không gọi model) |
-| `queue_*.sh` | Hàng đợi chạy tuần tự nhiều runner |
+## Các tệp còn lại
 
-Mỗi runner nhận các lệnh con: `check` (không cần sudo), `setup`, `run`, `status`, `stop`, `recover`,
-`resume`. Chạy lab cần sudo; mật khẩu nhập trong Terminal, runner không đọc hay lưu mật khẩu.
+- `ext_v14.py`: ghép pipeline P2. `eval_common.py`, `ext_common.py`, `ext2_common.py`: nạp ca, ECMP v2.
+- `run_fresh_choice_dev_v2.py`: vòng lặp sinh, chấm, sửa.
+- `*_dev*`, `unified_*`, `*_7b_*`, `fresh_bgp_dev.py`, `patch_contract_study.py`…: lớp nền mà pipeline cuối còn gọi tới. Không xóa
+  dù tên giống bản thử nghiệm.
+- `stop_soon_v2.sh`: dừng an toàn ngay sau khi chấm xong vòng hiện tại.
 
-- `stop_after_round.sh <thư-mục-run>`: dừng sau khi chấm xong vòng hiện tại và khôi phục lab.
-- Sau mất điện: `recover` rồi `resume`; lượt đang dở giữ trạng thái E và không được gọi lại ngầm.
-- Không xóa lockfile hay state để vượt qua runner đang hoạt động.
-
-## Runner lịch sử
-
-Các runner `run_bgp_*`, `run_dev_hybrid.sh`, `finish_*`, `continue_*` và các tệp Python `run_*`
-thuộc các đợt chẩn đoán BGP và hiệu chỉnh tháng 11–12/2026. Chúng được giữ vì manifest và hash của
-kết quả đã lưu còn tham chiếu tới; không dùng cho lượt chạy mới. Hồ sơ chi tiết ở `docs/phases/` và
-[nhật ký sự cố](../docs/troubleshooting/nhat-ky-su-co-2026-11-12.md).
-
-Chỉ gắn nhãn pass khi đủ kiểm tra cú pháp, phạm vi giao thức, Batfish, lab và bằng chứng đường đi,
-không có bất đồng. Bằng chứng thô và trọng số model nằm ngoài Git (`runs/`, `models/`).
-
-Kiểm tra offline: `python3 -m unittest discover -s ops -p 'test_*.py'`.
+Sau khi dọn repo, `check` và `resume` của các hàng đã đóng sẽ từ chối vì mã nguồn khác lúc khóa. Muốn chạy mới, xem
+[hướng dẫn](../docs/huong-dan/tai-lap-thi-nghiem.md).

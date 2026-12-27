@@ -4,7 +4,7 @@
 
 Dự án A1, NT539.R11, Nhóm 12: sinh cấu hình định tuyến FRR từ intent tiếng Việt,
 kiểm chứng và tự sửa, so sánh định lượng với LLM one-pass.
-Đọc `docs/source-review.md`, `references/assignment.txt`, `references/proposal.txt`
+Đọc `docs/YEUCAU_DOAN.md`, `references/assignment.txt`, `references/proposal.txt`
 trước khi thiết kế. PDF/DOCX cùng tên là bản gốc để đối chiếu.
 Đề cuối kỳ quyết định yêu cầu môn; proposal hiện tại quyết định cam kết của nhóm.
 Slide và bài mẫu trong ZIP không tự bổ sung hoặc thay đổi phạm vi A1.
@@ -44,7 +44,7 @@ Khi có mâu thuẫn, ghi rõ bằng chứng thay vì âm thầm đổi yêu c�
 - Tôn trọng phạm vi công việc người dùng giao. Python đơn giản, ít dependency; chưa cần UI,
   database, Kubernetes, multi-agent framework hay fine-tuning.
 - Kiểm tra máy thật bằng lệnh đọc có timeout. Phần cứng trong proposal chỉ là
-  khai báo; đối chiếu bằng chứng có ngày ghi nhận trong docs/environment.md.
+  khai báo; đối chiếu bằng chứng có ngày ghi nhận trong docs/MOI_TRUONG.md.
   Quan sát quá khứ không xác nhận trạng thái môi trường hiện tại.
 - Giới hạn của giai đoạn foundation đã hoàn thành: không cài công cụ/hệ thống,
   dùng sudo, thay Docker/NVIDIA driver/firewall/network namespace/route host,
@@ -56,7 +56,7 @@ Khi có mâu thuẫn, ghi rõ bằng chứng thay vì âm thầm đổi yêu c�
 - Bước cần quyền hoặc thiếu dependency: ghi blocker cụ thể, tiếp tục phần offline
   độc lập. Chỉ hỏi khi câu trả lời thực sự chặn công việc được giao.
 - Không tự tạo commit/push. Khi hoàn thành phạm vi được giao, cập nhật README, tests phù hợp
-  và docs/progress.md theo kết quả thực tế.
+  và docs/TIEN_DO.md theo kết quả thực tế.
   Giữ các chỉnh sửa sẵn có của người dùng. Không reset/clean hoặc force push.
 - Không đưa references, secrets, models, raw runs vào Git. Commit benchmark, oracle,
   reference configs và fixtures nhỏ. Results tổng hợp nhỏ có thể theo dõi trong Git.
@@ -79,8 +79,8 @@ Khi có mâu thuẫn, ghi rõ bằng chứng thay vì âm thầm đổi yêu c�
 - Proposal SyNET đúng đã tìm thấy trong thư mục docs cấp trên, được sao chép byte-exact
   vào references/Group12_Proposal_SyNET_Baseline.docx; hash/đối chiếu tại results/proposal-source.json.
 - Structured synthesis và Vietnamese end-to-end là hai input mode riêng.
-- Prompt giao việc local tại docs/prompts bị ignore đúng đường dẫn. Prompt thực
+- Prompt thực
   nghiệm tại prompts/ phải version hóa và lưu hash; không ignore mọi prompts/.
 - Benchmark đầy đủ ở data/benchmark; ba ca data/dev là compatibility pilot cũ.
   Chỉ VERIFIED phần có evidence tool thật; không chạy LLM evaluation khi chưa
-  hoàn tất readiness. Xem docs/reproducibility/experiments.md.
+  hoàn tất readiness. Xem docs/huong-dan/tai-lap-thi-nghiem.md.

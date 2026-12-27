@@ -100,7 +100,7 @@ Lỗi hoặc thiếu container là environment_error; inspect không tự deploy
 
 ## Bằng chứng và giới hạn
 
-Xem [tiến độ](../../docs/progress.md) và [môi trường](../../docs/environment.md)
+Xem [tiến độ](../../docs/LICH_SU_PHAT_TRIEN.md) và [môi trường](../../docs/MOI_TRUONG.md)
 cho mốc chạy thực tế. `runs/` và `clab-a1-triangle3/` bị Git ignore; không coi log
 runtime hoặc cấu hình trong container là reference đáp án. Ở mốc bootstrap, reference solutions/oracle chưa được xác minh. Kết quả kiểm
 syntax+lab và lỗi gieo sau đó nằm trong [trạng thái reference](../../reference_configs/README.md).

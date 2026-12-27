@@ -27,4 +27,4 @@ thiếu đường về.
 Lỗi gieo (chỉ trong `runs/`): sai cú pháp, thiếu route chiều về, sai đường đi nhưng vẫn ping được,
 phá hồi quy nhưng giữ intent mới. Tất cả đều bị phát hiện. Không đổi oracle để đạt; log các lượt thất
 bại được giữ và không dùng làm số liệu LLM. Quy trình tái lập:
-[docs/phases/03-verification.md](../docs/phases/03-verification.md).
+[docs/KIEN_TRUC.md](../docs/KIEN_TRUC.md).

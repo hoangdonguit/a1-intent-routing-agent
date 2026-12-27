@@ -1,89 +1,28 @@
-# Yêu cầu đồ án A1 và đối chiếu hiện trạng
+# Đối chiếu yêu cầu đồ án
 
-Lập 2026-12-07, sửa 2026-12-07 và 2026-12-08 (Y01, Y22, Y32 theo `docs/CHAN_DOAN_FRESH_CHOICE.md`). Nguồn:
-- Đề: `../docs/NT539.R11_DeTai_CuoiKy.pdf` (mục A1, §2–4) — viết tắt **Đề**.
-- Proposal đã nộp: `../docs/Group12_Proposal.pdf`, 3 trang — viết tắt **PD**. Thầy yêu cầu làm đúng PD.
+Cập nhật 28/12/2026. Nguồn: đề cuối kỳ `NT539.R11_DeTai_CuoiKy.pdf` (SHA256 `518fac5a…87bf`) và proposal đã nộp
+`Group12_Proposal.pdf` (SHA256 `28cb9b5b…73a4`), cả hai nằm ngoài Git. Khi các bản proposal khác nhau, PDF đã nộp quyết định.
 
-Quy ước: **M** = bắt buộc (Đề "đánh giá bắt buộc", sản phẩm nộp, hoặc PD cam kết);
-**E** = mở rộng (PD ghi rõ là mở rộng/ngoài phạm vi). Trạng thái: **Xong** (mở được file
-bằng chứng), **Một phần**, **Chưa có**. Cột "xác minh": `F` = tôi mở file/số liệu gốc;
-`D` = dựa vào `docs/acceptance/README.md` hoặc docs khác, chưa mở lại bằng chứng gốc.
-Mục thêm sau (Y34–Y38) nối tiếp số cũ để không đổi mã đã dùng.
+| Yêu cầu | Bằng chứng | Trạng thái | Ghi chú |
+|---|---|---|---|
+| Intent → sinh FRR → kiểm chứng → tự sửa | `ops/`, `src/`; 21 lượt A2 pass nhờ sửa trên holdout | Đạt | |
+| B1 sinh một lần, cùng input, model, tham số, bộ chấm | Manifest từng hàng chạy | Đạt | |
+| B0 SyNET gốc, không tự viết solver thay | [B0_SYNET.md](B0_SYNET.md) | Một phần | Không hỗ trợ OSPF, eBGP (12/24 ca), vẫn tính trong mẫu số |
+| A1 chỉ PASS/FAIL, A2 lỗi có cấu trúc, tối đa 5 lần sửa | `results/README.md` | Đạt | |
+| 32 ca: 8 dev, 24 eval, 4 nhóm đều nhau | `data/benchmark/manifest.json` | Đạt | Thêm 24 ca `data/extension`, 17 ca `data/extension2` |
+| IPv4 static, OSPF, eBGP và prefix, đường đi, hồi quy | Eval 14B đủ 4 nhóm | Đạt | eBGP dùng gợi ý L2 gần đáp án |
+| Hai sơ đồ mạng: 3 router và 6 router đa AS | `topologies/` | Đạt | OSPF chỉ chấm được trên triangle3 |
+| Ba công cụ thật, kiểm cú pháp trước khi lên lab | [KIEN_TRUC.md](KIEN_TRUC.md) | Đạt | |
+| Đối chiếu Batfish với lab, giữ bất đồng | Trạng thái E | Đạt | |
+| Oracle, tham chiếu không lọt vào payload | `tests/test_one_pass.py`, `tests/test_benchmark.py` | Đạt | |
+| Hai chế độ đầu vào: JSON và câu tiếng Việt | `results/official-*` | Đạt | Câu tiếng Việt chỉ chạy với Qwen3-4B |
+| Khảo sát cặp Việt–Anh trên dev | `results/acceptance-20261114/language-survey.json` | Đạt | 4 cặp, quá nhỏ để kết luận |
+| Model 4B, context 4096 | [MOI_TRUONG.md](MOI_TRUONG.md) | Lệch, có công bố | Context thực tế 8192; 14B là phần mở rộng |
+| Mỗi ca 3 lượt, lab sạch | `runs/`, tệp `*-metrics-*.json` | Đạt | |
+| Chỉ số: intent, cú pháp, vòng sửa, token, thời gian | `results/*-metrics-*.json` | Đạt | |
+| Ghép cặp theo ca, bootstrap 10.000 mẫu, CI 95% | `scripts/analyze_fresh_choice.py`, `compare_fresh_choice_arms.py` | Đạt | |
+| Khóa phiên bản trước đánh giá | [giao-thuc/](giao-thuc/) | Đạt | |
+| Mã nguồn và README chạy lại được | [huong-dan/tai-lap-thi-nghiem.md](huong-dan/tai-lap-thi-nghiem.md) | Một phần | Chưa dựng lại toàn bộ trên máy mới |
+| Báo cáo 6–10 trang, slide, demo | `docs/bao-cao/`, Canva, `scripts/demo_fresh_choice.py` | Đạt, chờ trình bày | Demo phát lại bằng chứng đã lưu |
 
-## Bảng yêu cầu và hiện trạng
-
-| # | Loại | Yêu cầu (nguồn) | Số liệu cam kết | Trạng thái | Bằng chứng | Việc còn lại | Xác minh |
-|---|---|---|---|---|---|---|---|
-| Y01 | M | Intent tiếng Việt → sinh FRR → kiểm chứng → tự sửa (Đề A1; PD §1) | — | Một phần | **Tự sửa thành công có thật ở dev:** campaign hybrid 7B có 12 lượt `repaired_pass` (`results/dev-hybrid-completed-20261124/summary.json`, `repaired_passes`): OSPF02 A1 sửa 2 lần, A2 sửa 1 lần (3 repeat mỗi bên); Path02 A1 và A2 sửa 1 lần (3 repeat mỗi bên) — chỉ 2 ca độc lập (`independent_repaired_cases`). Diagnostic BGP02 4B: initial fail → sửa 1 policy → 181/181 check pass, 0 bất đồng (`results/bgp02-4b-native-fullpass-20261125/proof.json`); đây là **diagnostic từ parent calibration, không phải kết quả chính thức**. **Chưa thành công:** primary VN 216 lượt có 0 lượt fail→pass (`fail_to_pass: 0`, `results/official-vietnamese-20261114/summary.json`). Fresh-choice dev (`runs/fresh-choice-dev-20261207-01/summary.json`): 54 lượt không-static đều fail, gồm 18 lượt B1 (1 call, không có vòng sửa theo thiết kế); ở eBGP mọi vòng A1/A2 (72 vòng) đều `codec_rejected` nên chưa có candidate hợp lệ để sửa (tính từ `state.json`, trường `reason`) | Tự sửa chưa chứng minh hiệu quả ở eBGP; OSPF/path trong fresh-choice có 46 vòng sửa (A1 21, A2 25) nhưng vẫn fail (syntax/cycle). **Đọc kết quả fresh-choice đúng phạm vi (chẩn đoán 2026-12-08):** (a) lỗi eBGP là liên kết ID (`Undefined policy ID`, 77/78 vòng eBGP bị `codec_rejected`; ngoại lệ `dev_ebgp_prefix_02--B1--0`), contract/prompt v1 không nói binding phải là ID đã khai báo hoặc `none` — đây là lỗi sinh/contract, **không phải bằng chứng về năng lực sửa**; (b) vì vòng 0 bị từ chối nên không có parent/candidate, 48/60 call sửa eBGP có `messages_sha256` trùng call trước trong cùng trajectory (~245k token), nên '30 lần sửa' không là 30 cơ hội độc lập; (c) OSPF/path: 24/24 vòng `cycle` có raw byte-identical với vòng trước, dù feedback A1 (`FAIL`) và A2 (JSON có `rejected_statements`) khác nhau — kết quả âm hợp lệ ở temperature 0, nhưng prompt v1 không có grammar (`router ospf 1` bị FRR từ chối) và chưa có ablation tách prompt khỏi input mode/`num_predict`. Các bản `-v2` (guard request trùng, prompt binding, ablation prompt) mới **chuẩn bị offline**, chưa chạy model | F |
-| Y02 | M | Phạm vi IPv4, static, OSPF, eBGP/prefix, path, regression; VLAN/ACL ngoài phạm vi (PD §2) | 4 nhóm | Một phần | `data/benchmark/manifest.json` đủ 4 nhóm | Sinh eBGP đúng chưa đạt ở benchmark chính | F |
-| Y03 | M | Đầu ra: cấu hình từng router, pass/fail/environment_error, báo cáo, log vòng, token, thời gian; giữ cấu hình fail (PD §2) | — | Xong | `runs/fresh-choice-dev-20261207-01/summary.json` (token đo thật 178 call); primary `results/official-vietnamese-20261114/summary.json` | — | F |
-| Y04 | M | 32 ca = 8 dev + 24 eval, chia đều 4 nhóm (PD §3) | 32/8/24; 2+6 mỗi nhóm | Xong | `data/benchmark/manifest.json`: development_count=8, evaluation_count=24, mỗi nhóm 2 dev + 6 eval | Giữ split bất biến | F |
-| Y05 | M | Oracle/reference viết trước, độc lập LLM, không rò vào payload (PD §3, §5) | — | Xong | Test khẳng định payload không chứa oracle: `tests/test_one_pass.py:34` (`assertNotIn('oracle',payload)`), `tests/test_fresh_policy_tables.py:18`, `tests/test_benchmark.py` (docstring "Public payload isolation"); `results/acceptance-20261114/method-parity.json`: 72 case-repeat, `all_initial_requests_equal: true`, `all_B1_one_call: true`; `dev-regrade-v3.json`: reference 8/8 pass, fault 8/8 | Tôi đọc test và receipt, **chưa chạy lại test** trong phiên này; "độc lập với LLM" là thuộc tính quy trình, không kiểm bằng file | F |
-| Y06 | M | Vài cặp intent Việt–Anh trên dev (PD §3) | "vài cặp" | Xong (khảo sát) | `results/acceptance-20261114/language-survey.json` (4 cặp, 8 call; VI và EN đều 1P/3F/0E) | Mẫu quá nhỏ, không kết luận nhân quả | D |
-| Y07 | M | Structured synthesis và Vietnamese end-to-end là hai mode riêng (PD §5) | 288 structured; 216 VN | Xong | `results/official-structured-20261112/aggregates.json` (B0/B1/A1/A2 × 72); `results/official-vietnamese-20261114/summary.json` | — | F |
-| Y08 | M | B0 = SyNET gốc, khóa commit/dependency, adapter chỉ chuyển biểu diễn, không viết solver thay (PD §5) | ≤72 lượt | Một phần | `docs/reproducibility/synet.md` (commit `8d5c424e…`, seed 539, timeout 120 s); `configs/synet.json`; primary B0: 18 pass / 36 unsupported / 18 env_error trên 72 | Adapter chưa phủ OSPF/eBGP; B0 chỉ so sánh được trên phần chung (12/24 ca theo acceptance) | F/D |
-| Y09 | M | B1 Qwen one-pass, repair_count=0, không retry (PD §5) | 3 lượt/ca | Xong | VN: 11P/61F/0E; `method-parity.json` `all_B1_one_call: true` | — | F |
-| Y10 | M | A1: agent chỉ nhận PASS/FAIL (PD §5) | tối đa 5 sửa | Một phần | Cơ chế có; VN 12P/59F/1E (so B1 11P); hybrid dev: A1 9P | Hiệu quả sửa chưa chứng minh | F |
-| Y11 | M | A2: agent nhận lỗi có cấu trúc (thiết bị, thuộc tính, kỳ vọng, quan sát) (PD §4–5) | tối đa 5 sửa | Một phần | VN 12P/58F/2E; structured A2 3P/38F/31E; hybrid dev: A2 9P | Hiệu quả sửa chưa chứng minh | F |
-| Y12 | M | Cùng model, input, thiết lập sinh, cùng oracle; mỗi ca 3 lượt, lab sạch; 3-router rồi 6-router tuần tự (PD §3, §5) | 216 lượt Qwen | Xong (primary) | `method-parity.json`; `topologies/triangle3.json`, `sixrouter.json` | — | F |
-| Y13 | M | Lần đầu repair=0, tối đa 5 sửa (6 lần sinh); mốc 1/3/5 trong cùng quỹ đạo; prompt không phụ thuộc ngân sách (PD §4–5) | 0 + 5 | Xong (cơ chế) | `prompts/repair-policy-v2.json`; VN summary có `milestones` 1/3/5; fresh-choice `calls_started=178 ≤ 312` | — | F |
-| Y14 | M | 3 tool: syntax_checker, batfish_verifier, lab_ping_tester; chỉ nạp cấu hình qua syntax gate; chờ hội tụ; bằng chứng đường đi (PD §4) | 3 tool | Một phần | `scripts/batfish_verify.py`, `scripts/lab.py`, `scripts/capture_icmp.py` tồn tại; `results/acceptance-20261114/ebgp-calibration-v3.json`: `calibrated: true`, `lab_control_count: 12`, có `coverage_limits` | Chưa mở lại `coverage_limits` chi tiết; chính sách kế thừa/alternate chưa phủ hết (acceptance, D); không thấy file tên `syntax_checker` — chưa xác định module tương ứng | F/D |
-| Y15 | M | Đối chiếu Batfish–lab; ghi unsupported/bất đồng; không bỏ check chưa hỗ trợ để tính pass (PD §4, §6) | — | Xong (cơ chế) | `ebgp-calibration-v3.json` (12 control lab, `calibrated: true`, restore ghi nhận); `dev-regrade-v3.json` (reference 8/8, fault 8/8, lịch sử 6P/18F/2E giữ nguyên) | Con số "12/12 khớp" và "7 parser error ở 85 endpoint" lấy từ acceptance, **chưa mở từng record** (D) | F/D |
-| Y16 | M | Đánh giá đủ 24 ca eval cho 3 nhánh Qwen + SyNET trên phạm vi khóa (PD §5, §7 GĐ4) | 216 + ≤72 | Xong (primary, kết quả thấp) | VN 216 lượt: 35P/178F/3E; structured 288 | Đây là kết quả trước các cải tiến sau; chưa có bản eval mới | F |
-| Y17 | M | Metric: hợp lệ cú pháp (cuối + lần đầu), đáp ứng intent, hồi quy, token, thời gian (Đề A1; PD §5) | — | Xong | `results/acceptance-20261114/vietnamese-metrics/summary.json`: mỗi nhóm có `syntax_initial`, `syntax_final`, `status`, `regression`, `intent_and_regression_pass`; `…/structured-metrics-v2/summary.json`; trường chưa đo để null (`notes`) | — | F |
-| Y18 | M | Thống kê ghép cặp theo ca, bootstrap CI 95%, 10.000 mẫu, cụm theo ca/nhóm (PD §6) | 10.000 | Xong (primary) | `results/acceptance-20261114/vietnamese-paired.json` (`samples: 10000`, `bootstrap_unit: case within task group, all 3 repeats and methods retained`, seed 539); `structured-paired.json` | CI cho dev/continuation chưa đầy đủ | F |
-| Y19 | M | Báo cáo coverage SyNET trên 24 ca (unsupported/timeout/unsat/lỗi adapter tách riêng), mẫu số công khai (PD §6) | 24 ca | Một phần | Primary B0: 18P/36U/18E (72 lượt); `results/structured-saved-recovery-20261116/b0-b1-common-sensitivity.json` | Bảng coverage đầy đủ trong báo cáo cuối | D |
-| Y20 | M | Giữ cấu hình fail, bằng chứng từng vòng, lỗi cấu trúc; trường chưa đo = null (PD §2; AGENTS) | — | Xong | `runs/*/trials/*/round-*`; `summary.json` có `known_calls/unavailable_calls` | — | F |
-| Y21 | M | Khóa prompt/adapter/coverage/timeout trên dev trước eval; không sửa theo eval (PD §7 GĐ3) | — | Một phần | `prompts/manifest.json`; manifest ghi "development only; no LLM requests on evaluation" | Phiên bản mới (fresh-choice) chưa freeze cho eval | F |
-| Y22 | M | Model pilot `qwen3:4b-instruct-2507-q4_K_M`, **context 4096**; khóa digest/settings; kiểm context đủ cho input+output, không cắt âm thầm (PD §3) | 4B / 4096 | Một phần | **Primary VN 216 và structured 288** (`runs/evaluation-official-vietnamese-power-continuation-01/manifest.json`, `runs/evaluation-official-structured-continuation-02/manifest.json`): `qwen3:4b-instruct-2507-q4_K_M`, digest `0edcdef34593…`, `num_ctx: 8192`, `num_predict: 2048`, seed 539, `experiment_version: proposal-aligned-v2`. Cấu hình `configs/experiment-v2.json`: `num_ctx 8192`, server `OLLAMA_CONTEXT_LENGTH=4096` bị request ghi đè; `configs/one-pass-pilot.json` (pilot) mới là 4096. **Hybrid 7B dev** (`runs/dev-hybrid-20261124-02/manifest.json`): `qwen2.5:7b-instruct-q4_K_M`, `num_ctx 12288`, `num_predict 3072`. **Fresh-choice**: 7B, `num_ctx 12288`, `num_predict 4096` | Ba mức context phải tách rõ trong báo cáo: **PD cam kết 4096** (4B); **primary thực tế 8192** (4B, cùng digest `0edcdef34593…`; `OLLAMA_CONTEXT_LENGTH=4096` ở server bị `options.num_ctx` của từng request ghi đè, kiểm tra trong manifest từng run, không phải thay đổi âm thầm); **dev 7B 12288** (hybrid, fresh-choice). Model primary đúng PD (4B) nhưng **context thực tế 8192, lệch 4096 cam kết**: nêu trong báo cáo, không sửa lịch sử. Chưa chạy contract fresh-choice trên 4B. Campaign 7B thuộc Y32 (mở rộng), không thay cam kết 4B và không so trực tiếp với primary | F |
-| Y23 | M | Hai topology: tam giác 3 router và đa AS 6 router, 2–3 host (PD §3) | 2 topology | Xong | `topologies/triangle3.json`, `topologies/sixrouter.json` | — | F |
-| Y24 | M | Mã nguồn + README chạy lại được (Đề §3; PD §7) | — | Một phần | `results/acceptance-20261114/fresh-source-v3/summary.json`: 629 file, unit 125 test OK, `validate_benchmark.py` và `run_benchmark.py --help` exit 0, `all_pass: true`; scope ghi rõ "source-only offline … not fresh-host lab acceptance". Repo hiện có 117 file test (nhiều hơn thời điểm đó) | Chưa nghiệm thu fresh-host với lab thật; receipt trên cũ hơn repo hiện tại, cần chạy lại source check | F |
-| Y25 | M | Adapter + manifest SyNET, benchmark/input/oracle tách biệt, log các nhánh (PD §7) | — | Xong | `configs/synet.json`, `data/benchmark/`, `reference_configs/`, `runs/` (không đưa vào Git) | — | F |
-| Y26 | M | Báo cáo 6–10 trang (Đề §3; PD §7) | 6–10 trang | Một phần | `docs/submission/report.pdf` (8 trang, `manifest.json`: "submission draft; not ready to submit") | Cập nhật theo kết quả mới, review | F |
-| Y27 | M | Slide trình bày (Đề §3) | — | Một phần | `docs/submission/slides.pdf` (10 trang, bản thảo) | Cập nhật, luyện phản biện | F |
-| Y28 | M | Video hoặc demo trực tiếp (Đề §3; PD §7) | — | Chưa có | Chỉ có kịch bản `docs/submission/demo.md` + `scripts/demo_bgp02_policy_repair.py` (replay) | Quay video hoặc chuẩn bị demo live | F |
-| Y29 | M | Checkpoint buổi 9: prototype chạy vài trường hợp, tập kiểm thử dựng xong, kết quả baseline đã có (Đề §3) | — | Xong (artifact) | Tập kiểm thử: manifest 32 ca (F); prototype chạy: Static01 repair demo (`results/dev-acceptance-20261116/repair-demo.json`); baseline: B0/B1 primary (F) | Repo không ghi ngày nộp/trình bày checkpoint → không xác nhận đã làm đúng hạn (xem mục Mốc thời gian) | F |
-| Y30 | M | Rubric: bài toán 15%, hệ thống 25%, evaluation 30%, giới hạn/rủi ro 15%, trình bày/phản biện 15% (Đề §4) | 100% | Một phần | `docs/submission/report.md` §1–8 | Không tự chấm điểm; cần phản biện/demo | F |
-| Y31 | M | Không kết luận "agent luôn tốt hơn"; so sánh B0 chỉ trên phần chung; không gọi tự cài là SyNET (PD §1, §6) | — | Xong | Báo cáo giữ kết quả âm | Giữ khi viết kết luận | D |
-| Y32 | E | Model 6–8B / LLM thứ hai (PD §3, §7) | — | Một phần | Campaign dev 7B: hybrid 21P/21F/30E (`results/dev-hybrid-completed-20261124/summary.json`), fresh-choice 18P/54F/0E (`runs/fresh-choice-dev-20261207-01/summary.json`) | Không bắt buộc; không thay SyNET/4B; chưa chạy 7B trên 24 ca eval. Fresh-choice là **chẩn đoán dev 7B (extension)**, chỉ 8 ca dev, không dùng để chọn phiên bản bằng 24 ca eval, không so trực tiếp với primary (khác model, context 12288 vs 8192, `num_predict` 4096 vs 2048, prompt/contract khác). Các artifact `-v2` (prompt `bgp-fresh-host-source-v2`, guard, ablation prompt OSPF/path) mới chuẩn bị offline với manifest riêng có `commitment_scope`; chưa có kết quả model | F |
-| Y33 | E | UI, fine-tuning, database, multi-agent | — | Chưa có | — | Ngoài phạm vi | — |
-| Y34 | M | Thống kê: số ca tốt hơn/ngang/kém; cặp A1–B1, A2–B1, A2–A1; B0 chỉ trên phần chung (PD §6) | 3 cặp × 4 nhóm | Xong (primary VN) | `vietnamese-paired.json`, `case_better_equal_worse` (tốt/ngang/kém) trên 24 ca: A1–B1 [1,23,0], mean diff 0,014, CI95 [0; 0,042]; A2–B1 [1,23,0], CI [0; 0,042]; A2–A1 [0,24,0], CI [0; 0]. Chi tiết theo nhóm cùng file (OSPF A1–B1 [1,5,0]) | CI chứa 0 → không chứng minh khác biệt hay tương đương (đúng yêu cầu PD §6); structured và dev chưa kiểm từng cặp | F (VN); D (structured) |
-| Y35 | M | Tỉ lệ sửa thành công và tỉ lệ phá hồi quy (PD §6) | — | Xong (primary) | `vietnamese-metrics/summary.json`: A1 `initial_failed_n 60`, `repair_success_n 0`, `regression` preserved_lab 17/18, `intent_and_regression_pass 6`; `structured-metrics-v2`: B1/A1/A2 `breakage 3`, `preserved_lab 15` | Sửa thành công primary = 0%; không suy ra từ dev | F |
-| Y36 | M | Số lần sửa trung bình trên tất cả lượt và riêng lượt thành công (PD §5) | — | Xong (primary), có lưu ý | VN A1: `mean_repairs 4,125`, `mean_repairs_pass 0` (`results/official-vietnamese-20261114/summary.json`); metrics ghi `mean_repairs_all_observed`, `mean_repairs_success`, `repairs_available_n` | Với primary không có lượt thành công sau sửa (`repair_success_n=0`) nên giá trị 0 của `mean_repairs_success` nên đọc là **không xác định**; báo cáo cần ghi n=0, không ghi 0 lần | F |
-| Y37 | M | Tách thời gian: chuyển đổi/adapter, solver/LLM, kiểm chứng, tổng; token SyNET = N/A (PD §5) | — | Xong | VN `cumulative_totals`: `llm_seconds`, `verifier_seconds`, `total_seconds` + token; structured `trials.json`: `adapter_seconds` và `solver_seconds` đủ 72 bản ghi | Ghi rõ B0 token N/A (đã có quy ước) | F |
-| Y38 | M | Giới hạn lệnh, token, thời gian trong container lab (PD §4) | — | Một phần | Có: giới hạn token `num_predict` 2048 (primary), timeout sinh 300 s (`configs/experiment-v2.json`), solver timeout 120 s (`configs/synet.json`), `cpus: 4` Batfish (`configs/batfish.json`); timeout lệnh/trạng thái ghi ở `src/a1_intent_routing/evaluator_health.py` | `grep` `src/`, `configs/`, `labs/`, `topologies/` không thấy giới hạn bộ nhớ/pids/lệnh cho container lab; **chưa kiểm `ops/` và `scripts/lab.py`** nên chưa kết luận là thiếu | F (phần có); chưa xác định (phần còn lại) |
-
-## Mốc thời gian (Đề §2)
-
-| # | Mốc theo syllabus | Sản phẩm yêu cầu | Ngày cụ thể | Bằng chứng trong repo |
-|---|---|---|---|---|
-| T1 | Đăng ký nhóm và đề tài: trước buổi 5 | Nhóm 12, đề A1 | **chưa rõ – hỏi nhóm** | Không có |
-| T2 | Nộp proposal: buổi 5 | PD (1–2 trang gợi ý; bản nộp 3 trang) | **chưa rõ – hỏi nhóm** | `../docs/Group12_Proposal.pdf` tồn tại; SHA256 trong `docs/acceptance/README.md` |
-| T3 | Checkpoint: buổi 9 | Prototype, tập kiểm thử, baseline (Y29) | **chưa rõ – hỏi nhóm** | Artifact có (Y29), không có biên bản trình bày |
-| T4 | Báo cáo cuối và trình bày: buổi 12–14 | Báo cáo, code+README, slide, video/demo (Y24–Y28) | **chưa rõ – hỏi nhóm** | Bản thảo có; video chưa có |
-
-Repo không chứa lịch học nên không suy ra hạn nào đã qua; trạng thái "đúng hạn" chưa xác định.
-
-## Mâu thuẫn và điểm cần lưu ý (có bằng chứng)
-
-1. **PD 3 trang vs Đề gợi ý 1–2 trang**: giữ nguyên, ghi trong `docs/acceptance/README.md`.
-2. **Hai DOCX khác PDF**: `Group12_Proposal_SyNET_Baseline.docx` có 4 nhánh; bản có dấu cách đầu có 3 nhánh. PDF là nguồn quyết định (theo acceptance).
-3. **Context 4096 (PD) vs 8192 (primary thực tế, server 4096 bị request ghi đè) vs 12288 (7B dev)**; model 4B (primary, cam kết) vs 7B (hybrid, fresh-choice, mở rộng): xem Y22, Y32. Báo cáo cuối phải nêu cả ba con số, không gộp kết quả 7B vào kết luận 4B.
-4. **Tự sửa:** fresh-choice dev không cho kết quả tự sửa thành công ở OSPF/eBGP/path. 54 lượt không-static đều fail; 18 lượt B1 không có vòng sửa; eBGP A1/A2 bị `codec_rejected` ở mọi vòng nên chưa có candidate hợp lệ để sửa. Ngược lại hybrid 7B có 12 lượt sửa thành công (2 ca độc lập) và có diagnostic BGP02 181/181 (từ parent calibration, không phải kết quả chính thức). Hai bức tranh cùng tồn tại, không gộp. Nguyên nhân eBGP của fresh-choice (liên kết ID, request sửa trùng) được ghi ở Y01 và `docs/CHAN_DOAN_FRESH_CHOICE.md`; không suy ra 'agent không sửa được'.
-
-## Tỷ lệ cam kết bắt buộc (36 mục M: Y01–Y31, Y34–Y38)
-
-Tính theo trạng thái trong bảng; **không phải điểm số**. Y32–Y33 (mở rộng) không tính.
-
-| Nhóm | Mục | Xong | Một phần | Chưa có |
-|---|---|---:|---:|---:|
-| Bài toán/phạm vi | Y01–Y03 | 1 (Y03) | 2 | 0 |
-| Benchmark | Y04–Y07 | 4 | 0 | 0 |
-| Bốn nhánh & tool | Y08–Y15 | 4 (Y09, Y12, Y13, Y15) | 4 (Y08, Y10, Y11, Y14) | 0 |
-| Đánh giá & thống kê | Y16–Y21, Y34–Y37 (10) | 8 (Y16, Y17, Y18, Y20, Y34–Y37) | 2 (Y19, Y21) | 0 |
-| Môi trường/model | Y22, Y23, Y38 | 1 (Y23) | 2 (Y22, Y38) | 0 |
-| Sản phẩm nộp | Y24–Y31 | 3 (Y25, Y29, Y31) | 4 (Y24, Y26, Y27, Y30) | 1 (Y28) |
-| **Tổng** | **36** | **21 (58%)** | **14 (39%)** | **1 (3%)** |
-
-Nếu tính một nửa cho "một phần": 28/36 ≈ 78%. Con số này đo **mức hoàn thiện cơ chế và tài liệu**, không đo
-chất lượng kết quả: các chỉ số hiệu quả (A1/A2 so với B1) ở primary chưa cho thấy lợi ích tự sửa (Y34, Y35).
+Không kết luận "agent luôn tốt hơn": ở eBGP và với P1, A1 và A2 không hơn B1.

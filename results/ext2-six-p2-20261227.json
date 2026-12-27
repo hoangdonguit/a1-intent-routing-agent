@@ -1,0 +1,1266 @@
+{
+  "notes": [
+    "P2-six, 12 ca sixrouter chua model nao thay; mo ta + CI; phu luc 1h"
+  ],
+  "unit": "case (pass fraction over repeats)",
+  "seed": 539,
+  "samples": 10000,
+  "arms": {
+    "P2six": [
+      "runs/fresh-choice-ext2_six_p2-20261225-01"
+    ]
+  },
+  "counts": {
+    "P2six": {
+      "path_regression A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 24,
+          "unique_generations": 24,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.3333333333333333,
+          "max": 2,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 42,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 173709,
+          "mean_per_intent": 9650.5,
+          "median_per_intent": 8089.5
+        },
+        "output_tokens": {
+          "total": 44814,
+          "mean_per_intent": 2489.6666666666665,
+          "median_per_intent": 1961.0
+        },
+        "llm_seconds": {
+          "total": 17912.019,
+          "mean_per_intent": 995.1121643456112,
+          "median_per_intent": 737.8324148214999
+        },
+        "tool_seconds": {
+          "total": 1534.838,
+          "mean_per_intent": 85.26878265121842,
+          "median_per_intent": 59.71416343499732
+        },
+        "elapsed_seconds": {
+          "total": 19447.368,
+          "mean_per_intent": 1080.409312102664,
+          "median_per_intent": 796.6307026050054
+        }
+      },
+      "path_regression A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 10,
+          "fail": 8,
+          "environment_error": 0,
+          "rate": 0.5555555555555556
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 77,
+          "unique_generations": 77,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 3.5555555555555554,
+          "max": 5,
+          "mean_round_of_pass": 3.4,
+          "passes_after_repair": 10
+        },
+        "calls": 82,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 399384,
+          "mean_per_intent": 22188.0,
+          "median_per_intent": 23854.5
+        },
+        "output_tokens": {
+          "total": 81261,
+          "mean_per_intent": 4514.5,
+          "median_per_intent": 4794.5
+        },
+        "llm_seconds": {
+          "total": 37621.978,
+          "mean_per_intent": 2090.1098858444443,
+          "median_per_intent": 2096.609500778
+        },
+        "tool_seconds": {
+          "total": 4818.613,
+          "mean_per_intent": 267.7007041843883,
+          "median_per_intent": 286.4597944429988
+        },
+        "elapsed_seconds": {
+          "total": 42441.648,
+          "mean_per_intent": 2357.869349109324,
+          "median_per_intent": 2376.739945943482
+        }
+      },
+      "path_regression B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 63267,
+          "mean_per_intent": 3514.8333333333335,
+          "median_per_intent": 3509.0
+        },
+        "output_tokens": {
+          "total": 18243,
+          "mean_per_intent": 1013.5,
+          "median_per_intent": 994.0
+        },
+        "llm_seconds": {
+          "total": 6178.096,
+          "mean_per_intent": 343.2275561047222,
+          "median_per_intent": 325.0066959225
+        },
+        "tool_seconds": {
+          "total": 1141.863,
+          "mean_per_intent": 63.43683305083606,
+          "median_per_intent": 64.55341565300478
+        },
+        "elapsed_seconds": {
+          "total": 7320.19,
+          "mean_per_intent": 406.6771964322171,
+          "median_per_intent": 386.1284018964943
+        }
+      },
+      "static A1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 27,
+          "unique_generations": 27,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 1.5,
+          "max": 4,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 45,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 165546,
+          "mean_per_intent": 9197.0,
+          "median_per_intent": 7205.5
+        },
+        "output_tokens": {
+          "total": 41445,
+          "mean_per_intent": 2302.5,
+          "median_per_intent": 1934.0
+        },
+        "llm_seconds": {
+          "total": 13615.481,
+          "mean_per_intent": 756.4155841415555,
+          "median_per_intent": 635.857358896
+        },
+        "tool_seconds": {
+          "total": 1675.325,
+          "mean_per_intent": 93.07360070638808,
+          "median_per_intent": 60.97379782200733
+        },
+        "elapsed_seconds": {
+          "total": 15291.334,
+          "mean_per_intent": 849.5185538323907,
+          "median_per_intent": 695.5072441410011
+        }
+      },
+      "static A2": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 3,
+          "fail": 12,
+          "environment_error": 3,
+          "rate": 0.16666666666666666
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 51,
+          "unique_generations": 51,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 2.5,
+          "max": 5,
+          "mean_round_of_pass": 5.0,
+          "passes_after_repair": 3
+        },
+        "calls": 63,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 279687,
+          "mean_per_intent": 15538.166666666666,
+          "median_per_intent": 13714.0
+        },
+        "output_tokens": {
+          "total": 59763,
+          "mean_per_intent": 3320.1666666666665,
+          "median_per_intent": 2928.0
+        },
+        "llm_seconds": {
+          "total": 23745.686,
+          "mean_per_intent": 1319.2047926950554,
+          "median_per_intent": 1164.5890237630001
+        },
+        "tool_seconds": {
+          "total": 3187.882,
+          "mean_per_intent": 177.1045674767746,
+          "median_per_intent": 133.83638566800073
+        },
+        "elapsed_seconds": {
+          "total": 26934.36,
+          "mean_per_intent": 1496.3533262975543,
+          "median_per_intent": 1289.508688026981
+        }
+      },
+      "static B1": {
+        "trajectories": 18,
+        "intent_satisfaction": {
+          "pass": 0,
+          "fail": 18,
+          "environment_error": 0,
+          "rate": 0.0
+        },
+        "syntax_validity": {
+          "round0_valid": 18,
+          "round0_generations": 18,
+          "round0_rate": 1.0,
+          "unique_valid": 18,
+          "unique_generations": 18,
+          "unique_rate": 1.0
+        },
+        "repair_rounds": {
+          "mean_per_trajectory": 0.0,
+          "max": 0,
+          "mean_round_of_pass": null,
+          "passes_after_repair": 0
+        },
+        "calls": 18,
+        "no_response_rounds": 0,
+        "tokens_unavailable_calls": 0,
+        "input_tokens": {
+          "total": 56394,
+          "mean_per_intent": 3133.0,
+          "median_per_intent": 3103.0
+        },
+        "output_tokens": {
+          "total": 16851,
+          "mean_per_intent": 936.1666666666666,
+          "median_per_intent": 967.0
+        },
+        "llm_seconds": {
+          "total": 5099.236,
+          "mean_per_intent": 283.29088614222223,
+          "median_per_intent": 286.2073287265
+        },
+        "tool_seconds": {
+          "total": 1121.252,
+          "mean_per_intent": 62.29176710466709,
+          "median_per_intent": 60.883478263502184
+        },
+        "elapsed_seconds": {
+          "total": 6220.717,
+          "mean_per_intent": 345.5953729607766,
+          "median_per_intent": 344.8689082484925
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "P2six:A2-P2six:B1": {
+      "round0_input": {
+        "identical_cases": 12,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.5555555555555556,
+          "ci95": [
+            0.16666666666666666,
+            0.8888888888888888
+          ],
+          "better": 4,
+          "equal": 2,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5555555555555556,
+            "ci95": [
+              0.16666666666666666,
+              0.8888888888888888
+            ],
+            "better": 4,
+            "equal": 2,
+            "worse": 0,
+            "sign_test_p": 0.125
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.16666666666666666,
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "better": 1,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 5,
+            "mean_diff": 0.2,
+            "ci95": [
+              0.0,
+              0.6
+            ],
+            "better": 1,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "pooled_supplement": {
+          "cases": 12,
+          "mean_diff": 0.3611111111111111,
+          "ci95": [
+            0.1111111111111111,
+            0.611111111111111
+          ],
+          "better": 5,
+          "equal": 7,
+          "worse": 0,
+          "sign_test_p": 0.0625,
+          "excluding_E": {
+            "cases": 11,
+            "mean_diff": 0.3939393939393939,
+            "ci95": [
+              0.1212121212121212,
+              0.6666666666666666
+            ],
+            "better": 5,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 0.0625
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 11,
+          "mean_diff": 0.30303030303030304,
+          "ci95": [
+            0.0606060606060606,
+            0.5757575757575757
+          ],
+          "better": 4,
+          "equal": 7,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 10,
+            "mean_diff": 0.33333333333333337,
+            "ci95": [
+              0.1,
+              0.6333333333333333
+            ],
+            "better": 4,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 0.125
+          }
+        }
+      }
+    },
+    "P2six:A2-P2six:A1": {
+      "round0_input": {
+        "identical_cases": 12,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.5555555555555556,
+          "ci95": [
+            0.16666666666666666,
+            0.8888888888888888
+          ],
+          "better": 4,
+          "equal": 2,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.5555555555555556,
+            "ci95": [
+              0.16666666666666666,
+              0.8888888888888888
+            ],
+            "better": 4,
+            "equal": 2,
+            "worse": 0,
+            "sign_test_p": 0.125
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.16666666666666666,
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "better": 1,
+          "equal": 5,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 5,
+            "mean_diff": 0.2,
+            "ci95": [
+              0.0,
+              0.6
+            ],
+            "better": 1,
+            "equal": 4,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "pooled_supplement": {
+          "cases": 12,
+          "mean_diff": 0.3611111111111111,
+          "ci95": [
+            0.1111111111111111,
+            0.611111111111111
+          ],
+          "better": 5,
+          "equal": 7,
+          "worse": 0,
+          "sign_test_p": 0.0625,
+          "excluding_E": {
+            "cases": 11,
+            "mean_diff": 0.3939393939393939,
+            "ci95": [
+              0.1212121212121212,
+              0.6666666666666666
+            ],
+            "better": 5,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 0.0625
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 11,
+          "mean_diff": 0.30303030303030304,
+          "ci95": [
+            0.0606060606060606,
+            0.5757575757575757
+          ],
+          "better": 4,
+          "equal": 7,
+          "worse": 0,
+          "sign_test_p": 0.125,
+          "excluding_E": {
+            "cases": 10,
+            "mean_diff": 0.33333333333333337,
+            "ci95": [
+              0.1,
+              0.6333333333333333
+            ],
+            "better": 4,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 0.125
+          }
+        }
+      }
+    },
+    "P2six:A1-P2six:B1": {
+      "round0_input": {
+        "identical_cases": 12,
+        "different_cases": []
+      },
+      "unpaired_cases": [],
+      "scopes": {
+        "path_regression": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "static": {
+          "cases": 6,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 6,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 6,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 6,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "pooled_supplement": {
+          "cases": 12,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 12,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 12,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 12,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        },
+        "detour_only_supplement": {
+          "cases": 11,
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "equal": 11,
+          "worse": 0,
+          "sign_test_p": 1.0,
+          "excluding_E": {
+            "cases": 11,
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "better": 0,
+            "equal": 11,
+            "worse": 0,
+            "sign_test_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "cases": {
+    "extension_six_static_01": {
+      "group": "static",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_static_02": {
+      "group": "static",
+      "detour": false,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          5,
+          5,
+          5
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_static_03": {
+      "group": "static",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          3,
+          3,
+          3
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_static_04": {
+      "group": "static",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_static_05": {
+      "group": "static",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_static_06": {
+      "group": "static",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          4,
+          4,
+          4
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 3,
+        "n": 3,
+        "terminal": [
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked",
+          "mandatory_evidence_blocked"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_01": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          4,
+          4,
+          4
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_02": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repair_budget_exhausted",
+          "repair_budget_exhausted",
+          "repair_budget_exhausted"
+        ],
+        "repairs": [
+          5,
+          5,
+          5
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_03": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          4,
+          4,
+          4
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_04": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 1,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "repaired_pass",
+          "stagnated"
+        ],
+        "repairs": [
+          4,
+          4,
+          5
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_05": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    },
+    "extension_six_path_06": {
+      "group": "path_regression",
+      "detour": true,
+      "P2six:B1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "one_pass_complete",
+          "one_pass_complete",
+          "one_pass_complete"
+        ],
+        "repairs": [
+          0,
+          0,
+          0
+        ],
+        "round0_distinct_candidates": 2
+      },
+      "P2six:A1": {
+        "pass": 0,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "stagnated",
+          "stagnated",
+          "stagnated"
+        ],
+        "repairs": [
+          1,
+          1,
+          1
+        ],
+        "round0_distinct_candidates": 1
+      },
+      "P2six:A2": {
+        "pass": 3,
+        "E": 0,
+        "n": 3,
+        "terminal": [
+          "repaired_pass",
+          "repaired_pass",
+          "repaired_pass"
+        ],
+        "repairs": [
+          2,
+          2,
+          2
+        ],
+        "round0_distinct_candidates": 1
+      }
+    }
+  }
+}

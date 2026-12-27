@@ -1,0 +1,22 @@
+{
+  "declared": "2026-12-24",
+  "before_any_model_run_of_rows": [
+    "OSPF-cost-dev"
+  ],
+  "sha256": {
+    "docs/GIAO_THUC_PHU_LUC_1f.md": "ee8e2d88aa82fdb0b7b11f7e74b46105e268bf94242355b79c3c31f3c26b1380",
+    "src/a1_intent_routing/ospf_cost_feedback_v1.py": "1c5c9c507a18420bb78aac5e411d5861c82ab81bc0fddfc27ea56fb140610f6a",
+    "tests/test_ospf_cost_feedback_v1.py": "735d1838c450ea61bb4d806af3629c249f9baba1f2b97bc74e5b238fcf7796a5",
+    "ops/run_fresh_choice_ospf_cost_dev.py": "3dc6507818ef7122ed5a8d50d4e1c80086d9b703e1d0fbd1c0cc6ee25f62db16",
+    "ops/run_fresh_choice_ospf_cost_dev.sh": "887ffd349d01cec3c37e30c9453014b9590ac44d610417dacc907d822ada39c5",
+    "ops/queue_v8.sh": "c7bff00ae61ec2e47c152193467ccfdbfd0b69631d2c6b9df7a56f260e90430e",
+    "ops/stop_safe_v2.sh": "e7fa12cf4db4923892b2a849d05112791b9a77ca6ab6c2bfe1b86580f9c8aafc",
+    "ops/ext_v14.py": "8b1f2c8c7f9d49fa49fc18652eeb9733aebccf13f3d0603a130c2529cf0f9669",
+    "ops/ext_common.py": "e820c665d2b63ecde7f84ac6dd951d49b50ea8fe78db71fc93eb0bc891ddd004",
+    "src/a1_intent_routing/path_deviation_feedback_v2.py": "7734daa8e6c9336ce064f2a4ece55c50a73dae5708efe59d48d978eff60619cc",
+    "prompts/frr-system-v9-ospf-cost.txt": "f6ba5416086ed7c6342e3c1663f607e8129eea2dcb2ef9e1589044b2fd384347",
+    "prompts/frr-system-v8-path-knowledge.txt": "32afa428f14dff1805ad30108995536f970a35ae98b7cce12885b98807595cb1",
+    "results/extension-controls-v2-20261221.json": "d991d5cfefbd1e2d4ae69ca107b67754733975ac8f2d0dbe627a8e6460302973",
+    "data/extension/split-v1.json": "b71d7ac306584e1581f03c4e4a59da02b4b33f8e358412beb7cd3d998cec2098"
+  }
+}
