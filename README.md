@@ -33,7 +33,7 @@ Model Qwen2.5-14B chạy cục bộ, số lượt pass:
 | eBGP eval (6 ca) | 15/18 | 15/18 | 15/18 | 0 [−0,33; 0,33] |
 
 - Vòng tự sửa có ích khi phản hồi chỉ ra **router đi lệch đầu tiên và nút cần tới**. Phản hồi chỉ có `FAIL` hầu như không giúp.
-- Bỏ địa chỉ next hop khỏi phản hồi, A2 vẫn đạt 21/24 so với 24/24: lợi ích chính đến từ việc chỉ đúng chỗ sai.
+- Bỏ địa chỉ next hop khỏi phản hồi, A2 vẫn đạt 21/24 so với 24/24. Phản hồi rút gọn vẫn nêu router đi lệch và nút kế tiếp.
 - Đổi lại, trên holdout A2 tốn khoảng 3,2 lần thời gian và 3,8 lần token vào so với B1.
 - B0 (SyNET) giải trọn static, nhưng không hỗ trợ OSPF và eBGP trong đồ án này.
 

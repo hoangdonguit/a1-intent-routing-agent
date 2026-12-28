@@ -23,6 +23,6 @@ Cập nhật 28/12/2026. Nguồn: đề cuối kỳ `NT539.R11_DeTai_CuoiKy.pdf`
 | Ghép cặp theo ca, bootstrap 10.000 mẫu, CI 95% | `scripts/analyze_fresh_choice.py`, `compare_fresh_choice_arms.py` | Đạt | |
 | Khóa phiên bản trước đánh giá | [giao-thuc/](giao-thuc/) | Đạt | |
 | Mã nguồn và README chạy lại được | [huong-dan/tai-lap-thi-nghiem.md](huong-dan/tai-lap-thi-nghiem.md) | Một phần | Chưa dựng lại toàn bộ trên máy mới |
-| Báo cáo 6–10 trang, slide, demo | `docs/bao-cao/`, Canva, `scripts/demo_fresh_choice.py` | Đạt, chờ trình bày | Demo phát lại bằng chứng đã lưu |
+| Báo cáo 6–10 trang, slide, demo | `docs/bao-cao/`, `scripts/demo_fresh_choice.py` | Đạt, đã trình bày | Demo phát lại bằng chứng đã lưu, minh họa ở mục 4.5 của báo cáo |
 
 Không kết luận "agent luôn tốt hơn": ở eBGP và với P1, A1 và A2 không hơn B1.

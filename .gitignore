@@ -18,10 +18,6 @@ __pycache__/
 /.claude/
 /CLAUDE.md
 
-# Tài liệu nội bộ của nhóm, không công khai
-/docs/bao-cao/KichBan_ThuyetTrinh_*
-/docs/bao-cao/*_ChiTiet.docx
-
 # Tệp tạm của trình soạn thảo văn phòng
 .~lock.*#
 ~$*
